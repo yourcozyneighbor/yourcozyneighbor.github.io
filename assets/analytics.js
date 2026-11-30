@@ -1,7 +1,7 @@
 /* Your Cozy Neighbor Shop: Google Analytics 4 + click tracking.
    Set GA_ID to the property's Measurement ID (G-XXXXXXXXXX). Empty = tracking off. */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-Q1SEHXET8L';
   if (!GA_ID) return;
 
   var s = document.createElement('script');
@@ -36,24 +36,7 @@
         link_url: href,
         transport_type: 'beacon'
       });
-    } else if (a.hostname && a.hostname !== location.hostname) {
-      gtag('event', 'outbound_click', { shop: slug, link_url: href, link_text: clean(a.textContent), transport_type: 'beacon' });
     }
   }, true);
 
-  // Site search: what people look for.
-  document.addEventListener('submit', function (e) {
-    var f = e.target;
-    if (f.matches && f.matches('form.site-search')) {
-      var q = f.querySelector('input[type="search"]');
-      if (q && q.value.trim()) gtag('event', 'search', { search_term: clean(q.value), shop: slug });
-    }
-  }, true);
-  document.addEventListener('click', function (e) {
-    var r = e.target.closest && e.target.closest('.search-results a');
-    if (r) {
-      var q = document.querySelector('form.site-search input[type="search"]');
-      gtag('event', 'search_result_click', { search_term: clean(q && q.value), result: clean(r.textContent), shop: slug });
-    }
-  }, true);
 })();
