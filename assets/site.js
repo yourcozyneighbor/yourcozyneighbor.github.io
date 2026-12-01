@@ -300,3 +300,97 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     if (q0 && !finder) { input.value = q0; render(); }
   });
 })();
+
+// Quick Shop product grid: each pick becomes a tile with a colorful icon, the key line
+// ("Best for"), a fold-out for the rest, and its button. The first list of picks moves
+// up under the disclosure so shoppers see products before anything else.
+// Icons: Microsoft Fluent Emoji (MIT), stored in /assets/icons/.
+(function () {
+  var main = document.querySelector('main.content');
+  if (!main) return;
+  var lists = main.querySelectorAll('.products');
+  if (!lists.length) return;
+  var slug = location.pathname.split('/').filter(Boolean)[0] || '';
+  var ICONS = {
+    '7-brew-christmas-drinks': { peppermint: 'candy', 'butter-pecan': 'chestnut', 'chocolate-sauce': 'chocolate', 'creme-brulee': 'custard', shortbread: 'cookie', chai: 'teacup', pumps: 'lotion' },
+    'beaded-tinsel-tree': { garland: 'beads', icicles: 'sparkles', clips: 'paperclip', 'tabletop-tree': 'xmas-tree', lights: 'bulb', 'tree-skirt': 'snowflake' },
+    'christmas-kitchen': { 'velvet-bows': 'ribbon', 'removable-hooks': 'hook', 'tension-rod': 'ruler', 'faux-pine-garland': 'herb', 'timer-fairy-lights': 'bulb', 'mini-trees': 'evergreen', 'led-taper-candles': 'candle' },
+    'coffee-bar': { caddy: 'basket', 'mug-tree': 'teacup', syrup: 'honey', espresso: 'coffee', cabinet: 'ice', station: 'file-box', 'syrup-rack': 'file-cabinet', 'cup-holder': 'cup-straw', frother: 'milk', grinder: 'gear', carafe: 'teapot' },
+    'gevi-espresso': { 'dual-boiler': 'coffee', 'built-in-grinder': 'beans', 'semi-auto': 'gear', 'starter-set': 'gift' },
+    'hot-cocoa-bar': { 'bella-slow-cooker': 'pot', 'magnifique-slow-cooker': 'fondue', mugs: 'coffee', organizer: 'file-box', 'topping-jars': 'honey', 'syrup-pumps': 'lotion' },
+    'january-reset': { hangers: 'coat', 'hanging-shelves': 'tshirt', 'over-door': 'door', 'vacuum-bags': 'package', 'pantry-door': 'can', containers: 'jar', 'under-sink': 'sponge', 'cabinet-shelves': 'plate', 'over-toilet': 'toilet', 'tank-tray': 'soap' },
+    'kitchen-countertop-decor': { riser: 'wood', crock: 'cutlery', oil: 'olive', carafe: 'teapot', candles: 'candle', mats: 'yarn' },
+    'moody-bedroom': { 'bow-holders': 'ribbon', 'brass-tapers': 'candle', hurricane: 'diya', flameless: 'sparkles', 'velvet-duvet': 'bed', satin: 'zzz' },
+    'small-apartment': { rug: 'yarn', throw: 'ewe', baskets: 'basket', sconces: 'bulb', mirror: 'mirror' },
+    'small-bathroom': { 'over-toilet': 'toilet', 'tp-basket': 'paper-roll', 'rug-set': 'yarn', 'single-rug': 'footprints', 'boho-curtain': 'shower', 'ruffle-curtain': 'bathtub' },
+    'spring-bedding': { 'linen-duvet': 'bed', 'cotton-duvet': 'cloud', quilt: 'blossom', waffle: 'waffle', sheets: 'herb', shams: 'feather' },
+    'spring-decor': { tulips: 'tulip', vases: 'amphora', wreath: 'leaf', pillows: 'blossom', 'shower-linen': 'shower', 'shower-washable': 'bathtub' },
+    'sugar-cookie-latte': { 'almond-extract': 'chestnut', 'pump-bottle': 'lotion', coffee: 'beans', sprinkles: 'confetti', 'oat-milk': 'milk', frother: 'cyclone' },
+    'two-season-coffee-bar': { organizer: 'file-box', carafe: 'teapot', 'syrup-rack': 'file-cabinet', cabinet: 'plug' },
+    'valentines-porch': { wreath: 'heart-ribbon', 'door-sign': 'wave', 'porch-sign': 'wood', doormat: 'heart', garland: 'cherries', pillows: 'two-hearts' }
+  };
+  var pageIcons = ICONS[slug] || {};
+  var TINTS = ['#FBE3E1', '#E3EEF7', '#EDE6F5', '#E4F1E4', '#FFF3D6', '#E1F0E6', '#FDEBDD'];
+  var n = 0;
+
+  [].forEach.call(lists, function (list) {
+    list.classList.add('grid');
+    [].forEach.call(list.querySelectorAll('article.product'), function (p) {
+      var btns = p.querySelectorAll('a.btn');
+      var h3 = p.querySelector('h3');
+      if (!btns.length || !h3) return;
+      var first0 = btns[0];
+      var tile = document.createElement('a');
+      tile.className = 'ph';
+      tile.href = first0.href;
+      tile.target = '_blank';
+      tile.rel = first0.rel || 'nofollow sponsored noopener noreferrer';
+      tile.setAttribute('aria-label', first0.textContent.trim());
+      tile.style.setProperty('--tint', TINTS[n++ % TINTS.length]);
+      tile.innerHTML = '<span class="ic"><img src="/assets/icons/' + (pageIcons[p.id] || 'gift') +
+        '.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span>';
+
+      var body = document.createElement('div');
+      body.className = 'body';
+      body.appendChild(h3);
+      var facts = p.querySelector('ul.facts');
+      var first = facts && facts.querySelector('li');
+      if (first) {
+        var bf = document.createElement('p');
+        bf.className = 'bf';
+        bf.innerHTML = first.innerHTML;
+        first.parentNode.removeChild(first);
+        body.appendChild(bf);
+      }
+      if (facts && facts.children.length) {
+        var more = document.createElement('details');
+        more.innerHTML = '<summary>Why it works</summary>';
+        more.appendChild(facts);
+        body.appendChild(more);
+      }
+      var row = document.createElement('div');
+      row.className = 'btns';
+      [].forEach.call(btns, function (b) { row.appendChild(b); });
+      body.appendChild(row);
+      p.insertBefore(tile, p.firstChild);
+      p.appendChild(body);
+      p.classList.add('is-tile');
+    });
+  });
+
+  // Move the first set of picks (its heading, any intro line, and a tip right after it)
+  // up under the disclosure. Pages whose picks sit inside room sections stay as they are.
+  var picks = lists[0];
+  var disclosure = main.querySelector(':scope > .disclosure');
+  if (!disclosure || picks.parentNode !== main) return;
+  var head = picks.previousElementSibling;
+  var block = [];
+  while (head && head.tagName === 'P' && !head.classList.length) { block.unshift(head); head = head.previousElementSibling; }
+  if (!head || head.tagName !== 'H2') return;
+  block.unshift(head);
+  block.push(picks);
+  var tip = picks.nextElementSibling;
+  if (tip && tip.classList.contains('tip')) block.push(tip);
+  var at = disclosure;
+  block.forEach(function (el) { at.parentNode.insertBefore(el, at.nextSibling); at = el; });
+})();

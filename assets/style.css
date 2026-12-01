@@ -207,3 +207,35 @@ p{margin:0 0 14px}
 /* brand mark in header */
 .brand{display:inline-flex;align-items:center;gap:9px}
 .brand-mark{width:34px;height:32px;flex:none}
+
+/* Quick Shop product grid (cards built by site.js) */
+.products.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0 18px}
+@media(min-width:900px){.products.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.product.is-tile{display:flex;flex-direction:column;padding:0;overflow:hidden;position:relative;transition:transform .2s,box-shadow .2s}
+.product.is-tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(104,69,52,.12)}
+.product.is-tile .ph{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:var(--tint,#F4EDE2);text-decoration:none}
+.product.is-tile .ic{width:96px;height:96px;border-radius:50%;background:#FFFDF9;border:3px solid #D9CBB9;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(104,69,52,.14);transition:transform .2s}
+.product.is-tile .ph:hover .ic{transform:scale(1.07)}
+.product.is-tile .ic img{width:58px;height:58px}
+.product.is-tile:first-child .ic{border-color:#E2711D}
+.product.is-tile .num{position:absolute;top:8px;right:10px;float:none;font-size:15px;color:var(--brown);background:rgba(255,253,249,.85);border-radius:8px;padding:3px 7px}
+.product.is-tile .tag{position:absolute;top:8px;left:8px;font-size:10px;max-width:calc(100% - 64px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.product.is-tile .body{display:flex;flex-direction:column;gap:6px;flex:1;padding:12px 14px 14px}
+.product.is-tile h3{font-size:16px;line-height:1.3;margin:0}
+.product.is-tile .bf{font-size:13.5px;line-height:1.45;color:var(--muted);margin:0}
+.product.is-tile .bf b{color:var(--brown)}
+.product.is-tile details{font-size:13.5px}
+.product.is-tile summary{cursor:pointer;color:var(--brown);font-weight:600}
+.product.is-tile details .facts{margin:6px 0 0}
+.product.is-tile .btns{margin-top:auto;display:flex;flex-direction:column;gap:6px;padding-top:4px}
+.product.is-tile .btn,.product.is-tile .btn + .btn{display:block;width:100%;max-width:none;margin:0;font-size:14px;padding:11px 12px}
+@media(max-width:620px){
+  .product.is-tile .ph{aspect-ratio:auto;height:124px;padding-top:24px}
+  .product.is-tile .ic{width:72px;height:72px}
+  .product.is-tile .ic img{width:44px;height:44px}
+  .product.is-tile .body{padding:10px 10px 12px}
+  .product.is-tile h3{font-size:14.5px}
+  .product.is-tile .bf,.product.is-tile details{font-size:12.5px}
+  .product.is-tile .btn,.product.is-tile .btn + .btn{font-size:13px;padding:10px 8px}
+  .product.is-tile .tag{font-size:9px;padding:3px 7px}
+}
