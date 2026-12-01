@@ -1,16 +1,12 @@
 name: Build shop pages
 
-# Edit data/shop.json (on GitHub or locally), push, and this rebuilds the
-# pages and the search index from it, checks every pick against the shop
-# rules, and commits the result. GitHub Pages then publishes it.
+# On every push: rebuild the pages and search index from data/shop.json,
+# check every pick against the shop rules, commit, then test every page in
+# Chrome at phone and desktop size. A red run means something needs fixing.
 on:
   push:
     branches: [main]
-    paths:
-      - data/shop.json
-      - gen/**
-      - '*/index.html'
-      - index.html
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -32,6 +28,7 @@ jobs:
       - name: Rebuild pages from data/shop.json and check the rules
         run: python gen/build.py
       - name: Commit rebuilt pages
+        if: github.event_name != 'pull_request'
         run: |
           set -euo pipefail
           git add -A -- '*/index.html' index.html assets/search-index.js
@@ -42,3 +39,27 @@ jobs:
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
             commit -m "Rebuild shop pages from data/shop.json"
           git push
+
+  # Opens every page at phone and desktop size in Chrome and fails if a pick
+  # lost its label or tracking tag, the sticky button or "Show more picks"
+  # broke, the Prime box repeats, or a script errors.
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.head_ref || 'main' }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install the browser driver
+        run: npm install --no-save --no-package-lock puppeteer-core@23
+      - name: Test every page on phone and desktop
+        env:
+          CHROME: /usr/bin/google-chrome
+        run: |
+          python3 -m http.server 8766 >/dev/null 2>&1 &
+          sleep 2
+          node gen/test_pages.js

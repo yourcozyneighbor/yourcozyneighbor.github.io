@@ -24,4 +24,4 @@ Static GitHub Pages site: affiliate Quick Shop landing pages for Pinterest traff
 - `assets/analytics.js` sends GA4 `amazon_click` with shop, product and placement.
 
 ## Checking work cheaply
-Run `python gen/build.py --check` first. For layout, `gen/test_pages.js` (see its header) tests every page at phone and desktop size; use screenshots only to look at one page.
+Run `python gen/build.py --check` first. Every push runs the "Build shop pages" workflow: rebuild + rules, then `gen/test_pages.js` in Chrome on every page at phone and desktop size. Check it with `gh run list -L 2` (and `gh run view --log-failed` if red) instead of taking screenshots. Use a screenshot only to preview one page for the owner.
