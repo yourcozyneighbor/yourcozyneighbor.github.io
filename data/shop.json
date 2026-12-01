@@ -28,11 +28,12 @@
           ],
           "buttons": [
             {
-              "text": "Mix a Candy Cane Mocha →",
+              "text": "Mix your Candy Cane Mocha →",
               "href": "https://link.amazon/B06lvDO6m",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Your Candy Cane Mocha, made at home"
         },
         {
           "id": "butter-pecan",
@@ -55,11 +56,12 @@
           ],
           "buttons": [
             {
-              "text": "Make a Pecan Pie Breve →",
+              "text": "Make your Pecan Pie Breve →",
               "href": "https://link.amazon/B0iZ1AExf",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A buttery Pecan Pie Breve in your own mug"
         },
         {
           "id": "chocolate-sauce",
@@ -82,11 +84,12 @@
           ],
           "buttons": [
             {
-              "text": "Make both holiday mochas →",
+              "text": "Make your holiday mochas →",
               "href": "https://link.amazon/B04b0faRm",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "One sauce for both of your holiday mochas"
         },
         {
           "id": "creme-brulee",
@@ -109,11 +112,12 @@
           ],
           "buttons": [
             {
-              "text": "Make a Crème Brûlée Breve →",
+              "text": "Make your Crème Brûlée Breve →",
               "href": "https://link.amazon/B0gA5jPlK",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Café-style caramelized sweetness, at home"
         },
         {
           "id": "shortbread",
@@ -136,11 +140,12 @@
           ],
           "buttons": [
             {
-              "text": "Make Santa’s Cookie Mocha →",
+              "text": "Make your Santa's Cookie Mocha →",
               "href": "https://link.amazon/B0fecop0N",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Santa's Cookie Mocha, minus the drive-thru"
         },
         {
           "id": "chai",
@@ -167,7 +172,8 @@
               "href": "https://link.amazon/B0hsjanKb",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Eggnog Chai without brewing a single tea bag"
         },
         {
           "id": "pumps",
@@ -194,7 +200,8 @@
               "href": "https://link.amazon/B02BB1vtW",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Every drink tastes the same, every time"
         }
       ],
       "search": {
@@ -235,7 +242,8 @@
               "href": "https://link.amazon/B06wFeKHd",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A vintage tinsel glow on the tree you own"
         },
         {
           "id": "icicles",
@@ -262,7 +270,8 @@
               "href": "https://link.amazon/B07Q2yK0d",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "That shimmery icicle drip between your branches"
         },
         {
           "id": "clips",
@@ -289,7 +298,8 @@
               "href": "https://link.amazon/B0evFicUv",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Hang your display without a single nail hole"
         },
         {
           "id": "tabletop-tree",
@@ -316,7 +326,8 @@
               "href": "https://link.amazon/B0a4jAYSI",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "The tinsel look, even in your smallest space"
         },
         {
           "id": "lights",
@@ -343,7 +354,8 @@
               "href": "https://link.amazon/B0i8DDi8y",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A warm glow anywhere, no outlet needed"
         },
         {
           "id": "tree-skirt",
@@ -370,7 +382,8 @@
               "href": "https://link.amazon/B0hJOZEuh",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A sparkly finish that hides your tree stand"
         }
       ],
       "search": {
@@ -381,9 +394,9 @@
       }
     },
     "christmas-kitchen": {
-      "eyebrow": "Quick Shop · Seasonal &amp; Hosting",
-      "h1": "Christmas Kitchen Decor Quick Shop: 7 No-Drill Picks for Renters",
-      "lede": "Tie velvet bows to cabinet handles, dress the window with lightweight garland, or give your island a centerpiece you can lift away when it's time to cook.",
+      "eyebrow": "Christmas Kitchen Quick Shop · 7 Picks",
+      "h1": "A Festive Kitchen Without Drilling a Single Hole",
+      "lede": "Tie bows to your cabinets, dress your window and give your island a centerpiece you can lift away when it's time to cook.",
       "picks": [
         {
           "id": "velvet-bows",
@@ -407,11 +420,12 @@
           ],
           "buttons": [
             {
-              "text": "See Velvet Bow Sets",
+              "text": "Dress up your cabinets",
               "href": "https://link.amazon/B06P4aUxV",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Cabinets that look festive in 10 minutes"
         },
         {
           "id": "removable-hooks",
@@ -434,11 +448,12 @@
           ],
           "buttons": [
             {
-              "text": "See Removable Hooks",
+              "text": "Hang your bows damage-free",
               "href": "https://link.amazon/B06Ancnci",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Bows on handle-free cabinets, no damage"
         },
         {
           "id": "tension-rod",
@@ -461,11 +476,12 @@
           ],
           "buttons": [
             {
-              "text": "Compare Tension Rod Sizes",
+              "text": "Fit your window garland",
               "href": "https://link.amazon/B0hQevztK",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Garland in your window without drilling"
         },
         {
           "id": "faux-pine-garland",
@@ -488,11 +504,12 @@
           ],
           "buttons": [
             {
-              "text": "See Faux Pine Garland",
+              "text": "Green up your window",
               "href": "https://link.amazon/B00DGprEK",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Fresh-looking greenery that never sheds"
         },
         {
           "id": "timer-fairy-lights",
@@ -515,11 +532,12 @@
           ],
           "buttons": [
             {
-              "text": "Find Timer Fairy Lights",
+              "text": "Set your glow on a timer",
               "href": "https://link.amazon/B0aMZXoYm",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A cozy glow that turns on by itself"
         },
         {
           "id": "mini-trees",
@@ -542,11 +560,12 @@
           ],
           "buttons": [
             {
-              "text": "Shop Mini Tree Sets",
+              "text": "Plant your mini forest",
               "href": "https://link.amazon/B0hZ7zNZt",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A tiny forest for your island or sill"
         },
         {
           "id": "led-taper-candles",
@@ -569,11 +588,12 @@
           ],
           "buttons": [
             {
-              "text": "See LED Taper Candles",
+              "text": "Light your centerpiece safely",
               "href": "https://link.amazon/B0fV2PDe7",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Candlelight at your island, no open flame"
         }
       ],
       "search": {
@@ -944,9 +964,9 @@
       }
     },
     "gevi-espresso": {
-      "eyebrow": "Quick Shop · Kitchen &amp; Dining",
-      "h1": "Gevi Espresso Quick Shop: 4 Espresso Machines With Grinder Under $400",
-      "lede": "Café-style espresso at home without a $1,000 machine. Pick by <strong>counter space</strong> and <strong>how you take your coffee</strong>, then check today's price on Gevi.",
+      "eyebrow": "Gevi Espresso Quick Shop · 4 Machines",
+      "h1": "Your Own Café Lattes, With a Grinder, Under $400",
+      "lede": "Café-style espresso at home without a $1,000 machine. Pick by your counter space and how you take your coffee, then check today's price on Gevi.",
       "picks": [
         {
           "id": "dual-boiler",
@@ -978,10 +998,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Dual Boiler Price",
+              "text": "Check your dual boiler's price",
               "href": "https://gevi.pxf.io/bkXqGx"
             }
-          ]
+          ],
+          "win": "Lattes for two without waiting on the steam"
         },
         {
           "id": "built-in-grinder",
@@ -1012,10 +1033,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Built-In Grinder Model",
+              "text": "See your all-in-one machine",
               "href": "https://gevi.pxf.io/4a9LJZ"
             }
-          ]
+          ],
+          "win": "Fresh-ground espresso from one counter machine"
         },
         {
           "id": "semi-auto",
@@ -1046,15 +1068,16 @@
           ],
           "buttons": [
             {
-              "text": "See the Semi-Auto Machine",
+              "text": "Start your espresso practice",
               "href": "https://gevi.pxf.io/yZMOe2"
             },
             {
-              "text": "See the Burr Grinder",
+              "text": "Add your burr grinder",
               "href": "https://gevi.pxf.io/YVejqR",
               "style": "alt"
             }
-          ]
+          ],
+          "win": "Learn to pull your own perfect shot"
         },
         {
           "id": "starter-set",
@@ -1085,10 +1108,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Starter Set",
+              "text": "Start your home barista set",
               "href": "https://gevi.pxf.io/MKOkDK"
             }
-          ]
+          ],
+          "win": "Your first espresso setup on a narrow counter"
         }
       ],
       "search": {
@@ -1099,9 +1123,9 @@
       }
     },
     "hot-cocoa-bar": {
-      "eyebrow": "Quick Shop · Holiday Hosting",
-      "h1": "Hot Cocoa Bar Quick Shop: 6 Picks for a Cozy Cocoa Station",
-      "lede": "Everything for a <strong>4-zone hot cocoa bar</strong> in one place. Pick by <strong>party size</strong>, tap through to Amazon, and you're set.",
+      "eyebrow": "Hot Cocoa Bar Quick Shop · 6 Picks",
+      "h1": "The Cocoa Bar Your Guests Will Talk About",
+      "lede": "Everything for your 4-zone hot cocoa station in one place. Pick by your party size, tap through to Amazon, and you're set.",
       "picks": [
         {
           "id": "bella-slow-cooker",
@@ -1125,10 +1149,11 @@
           ],
           "buttons": [
             {
-              "text": "Check Today's Price on Amazon",
+              "text": "Keep your cocoa warm",
               "href": "https://link.amazon/B0aJaOJ8v"
             }
-          ]
+          ],
+          "win": "Warm cocoa on tap for your small crowd"
         },
         {
           "id": "magnifique-slow-cooker",
@@ -1151,10 +1176,11 @@
           ],
           "buttons": [
             {
-              "text": "See the 4-Quart on Amazon",
+              "text": "Serve your whole party",
               "href": "https://link.amazon/B09hm8Kkq"
             }
-          ]
+          ],
+          "win": "Enough cocoa for 10 mugs in one batch"
         },
         {
           "id": "mugs",
@@ -1177,10 +1203,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Mug Colors on Amazon",
+              "text": "Pick your cozy mugs",
               "href": "https://link.amazon/B0gDYe04N"
             }
-          ]
+          ],
+          "win": "Room for every marshmallow your guests pile on"
         },
         {
           "id": "organizer",
@@ -1203,10 +1230,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Size on Amazon",
+              "text": "Corral your cocoa extras",
               "href": "https://link.amazon/B09cCZWRc"
             }
-          ]
+          ],
+          "win": "Packets, spoons and stirrers in one neat spot"
         },
         {
           "id": "topping-jars",
@@ -1229,10 +1257,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Jar on Amazon",
+              "text": "Fill your topping jars",
               "href": "https://link.amazon/B00BTIcr9"
             }
-          ]
+          ],
+          "win": "Toppings your guests can see and scoop"
         },
         {
           "id": "syrup-pumps",
@@ -1255,10 +1284,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Bottle Set on Amazon",
+              "text": "Pump your syrups mess-free",
               "href": "https://link.amazon/B0dJT4fRA"
             }
-          ]
+          ],
+          "win": "Chocolate and caramel drizzle, minus the drips"
         }
       ],
       "search": {
@@ -1269,9 +1299,9 @@
       }
     },
     "january-reset": {
-      "eyebrow": "Quick Shop · January Reset",
-      "h1": "January Reset Quick Shop: 10 No-Drill Organizing Picks for Renters",
-      "lede": "New year, clearer home. The best organizing picks from my <strong>closet, kitchen and bathroom</strong> guides in one place, <strong>sorted by room</strong> and safe for rentals.",
+      "eyebrow": "January Reset Quick Shop · 10 Picks",
+      "h1": "Start Your Year in a Clearer, Calmer Home",
+      "lede": "The organizing picks from my closet, kitchen and bathroom guides in one place, sorted by room and safe for your rental.",
       "picks": [
         {
           "id": "hangers",
@@ -1295,10 +1325,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Hanger Pack",
+              "text": "Free up your closet",
               "href": "https://link.amazon/B0cGZmUBL"
             }
-          ]
+          ],
+          "win": "More room on your closet rail"
         },
         {
           "id": "hanging-shelves",
@@ -1321,10 +1352,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Hanging Organizer",
+              "text": "Add your closet shelves",
               "href": "https://link.amazon/B04GRx2bZ"
             }
-          ]
+          ],
+          "win": "Shelves in a closet that only has a rod"
         },
         {
           "id": "over-door",
@@ -1347,10 +1379,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Over-Door Organizer",
+              "text": "Use your door space",
               "href": "https://link.amazon/B0eZ7QjCV"
             }
-          ]
+          ],
+          "win": "Your scarves and hats finally have a home"
         },
         {
           "id": "vacuum-bags",
@@ -1373,10 +1406,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Vacuum Bag Set",
+              "text": "Shrink your seasonal storage",
               "href": "https://link.amazon/B00Ha77Wd"
             }
-          ]
+          ],
+          "win": "Bulky bedding shrunk down and out of sight"
         },
         {
           "id": "pantry-door",
@@ -1400,10 +1434,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Pantry Door Organizer",
+              "text": "Build your door pantry",
               "href": "https://link.amazon/B0fmQHO7G"
             }
-          ]
+          ],
+          "win": "A pantry, even in a kitchen without one"
         },
         {
           "id": "containers",
@@ -1426,10 +1461,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Container Set",
+              "text": "Seal your pantry staples",
               "href": "https://link.amazon/B00WDcma9"
             }
-          ]
+          ],
+          "win": "A pantry that looks calm every time you open it"
         },
         {
           "id": "under-sink",
@@ -1452,10 +1488,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Under-Sink Organizer",
+              "text": "Organize your under-sink",
               "href": "https://link.amazon/B0czbT6r4"
             }
-          ]
+          ],
+          "win": "Find any spray under your sink in seconds"
         },
         {
           "id": "cabinet-shelves",
@@ -1478,10 +1515,11 @@
           ],
           "buttons": [
             {
-              "text": "Check the Cabinet Shelves",
+              "text": "Double your cabinet space",
               "href": "https://link.amazon/B08tHcYtl"
             }
-          ]
+          ],
+          "win": "Plates and mugs you can reach without unstacking"
         },
         {
           "id": "over-toilet",
@@ -1505,10 +1543,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Adjustable Cabinet",
+              "text": "Add your bathroom cabinet",
               "href": "https://link.amazon/B0fFjgahf"
             }
-          ]
+          ],
+          "win": "Bathroom storage that fits around a low valve"
         },
         {
           "id": "tank-tray",
@@ -1531,10 +1570,11 @@
           ],
           "buttons": [
             {
-              "text": "Pick a Tray Color",
+              "text": "Style your tank top",
               "href": "https://link.amazon/B0byphU2L"
             }
-          ]
+          ],
+          "win": "A tidy tank top when no tower fits"
         }
       ],
       "search": {
@@ -1545,9 +1585,9 @@
       }
     },
     "kitchen-countertop-decor": {
-      "eyebrow": "Quick Shop · Kitchen & Dining",
-      "h1": "Kitchen Countertop Decor Quick Shop: 6 Picks That Look Styled and Stay Useful",
-      "lede": "Styled counters that <strong>still work on a Tuesday night</strong>. Every pick here is <strong>pretty and useful</strong>, so nothing just collects dust.",
+      "eyebrow": "Countertop Decor Quick Shop · 6 Picks",
+      "h1": "Counters That Look Styled and Still Work on a Tuesday Night",
+      "lede": "Every pick here is pretty and useful, so your counter looks finished and nothing just collects dust.",
       "picks": [
         {
           "id": "riser",
@@ -1575,10 +1615,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Wood Riser",
+              "text": "Style your counter corner",
               "href": "https://www.amazon.com/dp/B0D7HX5D98?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Oils, salt and a plant in one styled spot"
         },
         {
           "id": "crock",
@@ -1605,10 +1646,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Utensil Holders",
+              "text": "Free up your utensil drawer",
               "href": "https://www.amazon.com/dp/B0CKQNP26P?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Spatulas by the stove and a free drawer"
         },
         {
           "id": "oil",
@@ -1635,10 +1677,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Oil Dispenser",
+              "text": "Upgrade your oil bottle",
               "href": "https://www.amazon.com/dp/B0DYKXNVWJ?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A matching oil bottle instead of store labels"
         },
         {
           "id": "carafe",
@@ -1665,10 +1708,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Thermal Carafe",
+              "text": "Keep your coffee hot",
               "href": "https://link.amazon/B0hpnksRv"
             }
-          ]
+          ],
+          "win": "Coffee that stays hot for hours, no hot plate"
         },
         {
           "id": "candles",
@@ -1695,10 +1739,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Gold Holders",
+              "text": "Set your island glow",
               "href": "https://link.amazon/B0asOYuIi"
             }
-          ]
+          ],
+          "win": "A dinner-ready glow on your island"
         },
         {
           "id": "mats",
@@ -1725,10 +1770,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Kitchen Mats",
+              "text": "Cushion your cooking spot",
               "href": "https://www.amazon.com/dp/B0FMFL8KLK?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Comfy feet while you cook and wash up"
         }
       ],
       "search": {
@@ -1739,9 +1785,9 @@
       }
     },
     "moody-bedroom": {
-      "eyebrow": "Quick Shop · Bedroom",
-      "h1": "Romantic Moody Bedroom Quick Shop: 6 Picks for a Candlelit, Renter-Friendly Glow",
-      "lede": "Get the <strong>dark, romantic, candlelit look</strong> without touching your walls. Start with <strong>light and texture</strong>, then tap through to Amazon.",
+      "eyebrow": "Moody Bedroom Quick Shop · 6 Picks",
+      "h1": "Your Candlelit, Romantic Bedroom, No Paint Required",
+      "lede": "Get the dark, cozy, candlelit look without touching your walls. Start with light and texture, then tap through to Amazon.",
       "picks": [
         {
           "id": "bow-holders",
@@ -1769,10 +1815,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Bow Candle Holders",
+              "text": "Light up your nightstand",
               "href": "https://link.amazon/B0hdWn4Fg"
             }
-          ]
+          ],
+          "win": "One romantic focal point on your nightstand"
         },
         {
           "id": "brass-tapers",
@@ -1799,10 +1846,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Brass Taper Set",
+              "text": "Build your candle cluster",
               "href": "https://link.amazon/B0akk81dU"
             }
-          ]
+          ],
+          "win": "A candlelit cluster at different heights"
         },
         {
           "id": "hurricane",
@@ -1829,10 +1877,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Hurricane Holders",
+              "text": "Shield your candle flame",
               "href": "https://link.amazon/B02OO3OFQ"
             }
-          ]
+          ],
+          "win": "Candle glow near your curtains, kept safer"
         },
         {
           "id": "flameless",
@@ -1859,10 +1908,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Flameless Tapers",
+              "text": "Get your worry-free glow",
               "href": "https://www.amazon.com/dp/B08SM1N4NB?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "All the romance, none of the fire worry"
         },
         {
           "id": "velvet-duvet",
@@ -1889,10 +1939,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Velvet Duvet",
+              "text": "Dress your bed in velvet",
               "href": "https://www.amazon.com/dp/B09CT192W1?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A darker, richer room without touching paint"
         },
         {
           "id": "satin",
@@ -1919,10 +1970,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Satin Pillowcases",
+              "text": "Finish your bed in satin",
               "href": "https://link.amazon/B0hqPT7SN"
             }
-          ]
+          ],
+          "win": "A soft, hotel-like finish on your bed"
         }
       ],
       "search": {
@@ -1933,9 +1985,9 @@
       }
     },
     "small-apartment": {
-      "eyebrow": "Quick Shop · Cozy Living",
-      "h1": "Small Apartment Aesthetic Quick Shop: 5 Picks for a Cozy, Grown-Up Space",
-      "lede": "A <strong>warm, put-together apartment</strong> on a renter budget. These five pieces add <strong>light, softness and hidden storage</strong>.",
+      "eyebrow": "Small Apartment Quick Shop · 5 Picks",
+      "h1": "A Grown-Up, Cozy Apartment on a Renter Budget",
+      "lede": "Five pieces that add light, softness and hidden storage to your space, with no wiring or drilling.",
       "picks": [
         {
           "id": "rug",
@@ -1963,10 +2015,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Washable Rug",
+              "text": "Define your living area",
               "href": "https://link.amazon/B061YWQcU"
             }
-          ]
+          ],
+          "win": "A living area that feels like its own room"
         },
         {
           "id": "throw",
@@ -1993,10 +2046,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Faux Fur Throw",
+              "text": "Cozy up your sofa",
               "href": "https://link.amazon/B0eMedDbS"
             }
-          ]
+          ],
+          "win": "A plain sofa that suddenly looks styled"
         },
         {
           "id": "baskets",
@@ -2023,10 +2077,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Cube Baskets",
+              "text": "Hide your shelf clutter",
               "href": "https://link.amazon/B06wqzFOM"
             }
-          ]
+          ],
+          "win": "Visible clutter gone in four baskets"
         },
         {
           "id": "sconces",
@@ -2053,10 +2108,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Plug-In Sconces",
+              "text": "Light your dark corners",
               "href": "https://www.amazon.com/dp/B09NVN4R6F?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Warm light in dark corners, no electrician"
         },
         {
           "id": "mirror",
@@ -2083,10 +2139,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Arched Mirror",
+              "text": "Brighten your small room",
               "href": "https://www.amazon.com/dp/B0HLDTP82H?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A small room that feels bigger and brighter"
         }
       ],
       "search": {
@@ -2097,9 +2154,9 @@
       }
     },
     "small-bathroom": {
-      "eyebrow": "Quick Shop · Organization & Storage",
-      "h1": "Small Bathroom Organization Quick Shop: 6 No-Drill Picks for Renters",
-      "lede": "More storage and a <strong>softer, finished look</strong> in a tiny bathroom, with <strong>no drilling</strong>. Start with storage, then swap the textiles.",
+      "eyebrow": "Small Bathroom Quick Shop · 6 Picks",
+      "h1": "More Storage and a Finished Look in Your Tiny Bathroom",
+      "lede": "No drilling, no lost deposit. Start with storage, then swap your textiles for a softer look.",
       "picks": [
         {
           "id": "over-toilet",
@@ -2127,10 +2184,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Over-Toilet Rack",
+              "text": "Add your extra shelves",
               "href": "https://link.amazon/B0gppfa6s"
             }
-          ]
+          ],
+          "win": "Bathroom storage where you had none"
         },
         {
           "id": "tp-basket",
@@ -2157,10 +2215,11 @@
           ],
           "buttons": [
             {
-              "text": "See the TP Basket",
+              "text": "Tidy your spare rolls",
               "href": "https://link.amazon/B02B5GwGN"
             }
-          ]
+          ],
+          "win": "Spare rolls tidy and in reach"
         },
         {
           "id": "rug-set",
@@ -2187,10 +2246,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Rug Sets",
+              "text": "Match your bath rugs",
               "href": "https://link.amazon/B04wdYIgt"
             }
-          ]
+          ],
+          "win": "A matching, finished look around your tub"
         },
         {
           "id": "single-rug",
@@ -2217,10 +2277,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Bath Rug",
+              "text": "Soften your step-out",
               "href": "https://link.amazon/B0dEbpucv"
             }
-          ]
+          ],
+          "win": "Soft, non-slip steps out of your shower"
         },
         {
           "id": "boho-curtain",
@@ -2247,10 +2308,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Boho Curtain",
+              "text": "Brighten your bathroom",
               "href": "https://www.amazon.com/dp/B0CXPMJFGB?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A light, airy feel in a dark bathroom"
         },
         {
           "id": "ruffle-curtain",
@@ -2277,10 +2339,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Ruffle Curtain",
+              "text": "Give your bath a cottage look",
               "href": "https://www.amazon.com/dp/B0C773ZS2D?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A soft cottage look in minutes"
         }
       ],
       "search": {
@@ -2291,9 +2354,9 @@
       }
     },
     "spring-bedding": {
-      "eyebrow": "Quick Shop · Bedroom",
-      "h1": "Spring Bedding Quick Shop: 6 Picks for a Light, Fresh Bed",
-      "lede": "Swap heavy winter layers for <strong>breathable, light bedding</strong>. Mix one <strong>splurge</strong> with easy budget layers.",
+      "eyebrow": "Spring Bedding Quick Shop · 6 Picks",
+      "h1": "A Light, Fresh Bed You Can Sink Into This Spring",
+      "lede": "Swap your heavy winter layers for breathable bedding. Mix one splurge with easy budget layers.",
       "picks": [
         {
           "id": "linen-duvet",
@@ -2321,10 +2384,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Linen Duvet",
+              "text": "Get your linen bed",
               "href": "https://www.amazon.com/dp/B0DRFMCH7T?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "That relaxed, rumpled linen bed you keep pinning"
         },
         {
           "id": "cotton-duvet",
@@ -2351,10 +2415,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Cotton Duvet",
+              "text": "Get your linen look for less",
               "href": "https://www.amazon.com/dp/B07QK9CTXR?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "The linen look at a friendlier price"
         },
         {
           "id": "quilt",
@@ -2381,10 +2446,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Floral Quilt",
+              "text": "Add your spring color",
               "href": "https://www.amazon.com/dp/B0BPSYQ4TH?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A pop of spring color without replacing it all"
         },
         {
           "id": "waffle",
@@ -2411,10 +2477,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Waffle Blanket",
+              "text": "Layer your bed lightly",
               "href": "https://www.amazon.com/dp/B07MHM248Q?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Just-right warmth on cool spring nights"
         },
         {
           "id": "sheets",
@@ -2441,10 +2508,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Percale Sheets",
+              "text": "Sleep cooler tonight",
               "href": "https://www.amazon.com/dp/B07RY59C3W?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Cool, crisp sleep for hot sleepers"
         },
         {
           "id": "shams",
@@ -2471,10 +2539,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Linen Shams",
+              "text": "Add your linen texture",
               "href": "https://www.amazon.com/dp/B094MZ8LP4?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Linen texture without buying a full set"
         }
       ],
       "search": {
@@ -2485,9 +2554,9 @@
       }
     },
     "spring-decor": {
-      "eyebrow": "Quick Shop · Home Decor",
-      "h1": "Spring Decor Quick Shop: 6 Easy Swaps to Freshen Your Home",
-      "lede": "A <strong>fresh spring look in an afternoon</strong>. These swaps are <strong>easy to store</strong> and come out again every year.",
+      "eyebrow": "Spring Decor Quick Shop · 6 Picks",
+      "h1": "Your Home, Fresh for Spring in One Afternoon",
+      "lede": "Easy swaps that store flat and come back out every year.",
       "picks": [
         {
           "id": "tulips",
@@ -2515,10 +2584,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Faux Tulips",
+              "text": "Bring your tulips home",
               "href": "https://www.amazon.com/dp/B08R94QC6H?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Spring flowers that never droop or wilt"
         },
         {
           "id": "vases",
@@ -2545,10 +2615,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Vase Set",
+              "text": "Style your shelves",
               "href": "https://www.amazon.com/dp/B09ZL23DWT?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Styled shelves and a pretty table in minutes"
         },
         {
           "id": "wreath",
@@ -2575,10 +2646,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Eucalyptus Wreath",
+              "text": "Refresh your front door",
               "href": "https://www.amazon.com/dp/B08QFBHYZC?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A fresh front door from spring into summer"
         },
         {
           "id": "pillows",
@@ -2605,10 +2677,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Pillow Covers",
+              "text": "Swap your pillow covers",
               "href": "https://www.amazon.com/dp/B0FSKTN4HX?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A spring sofa in a five-minute swap"
         },
         {
           "id": "shower-linen",
@@ -2635,10 +2708,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Linen Curtain",
+              "text": "Calm your bathroom",
               "href": "https://www.amazon.com/dp/B0FMK8SVDK?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A calm, neutral bathroom for the season"
         },
         {
           "id": "shower-washable",
@@ -2665,10 +2739,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Washable Curtain",
+              "text": "Simplify your shower curtain",
               "href": "https://www.amazon.com/dp/B0BHS61H1N?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A shower curtain you can just toss in the wash"
         }
       ],
       "search": {
@@ -2709,7 +2784,8 @@
               "href": "https://link.amazon/B0iUg3ZZu",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "That sugar cookie flavor, in your own syrup"
         },
         {
           "id": "pump-bottle",
@@ -2736,7 +2812,8 @@
               "href": "https://link.amazon/B0cpDB0R6",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Pour your latte syrup in one tidy pump"
         },
         {
           "id": "coffee",
@@ -2759,7 +2836,8 @@
               "href": "https://link.amazon/B0hve0dB4",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A strong latte base from the brewer you own"
         },
         {
           "id": "sprinkles",
@@ -2786,7 +2864,8 @@
               "href": "https://link.amazon/B0cKV8SXi",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A festive finish your latte deserves"
         },
         {
           "id": "oat-milk",
@@ -2813,7 +2892,8 @@
               "href": "https://link.amazon/B00hZk0MR",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Your creamy dairy-free version, done right"
         },
         {
           "id": "frother",
@@ -2840,7 +2920,8 @@
               "href": "https://link.amazon/B0gVKmm5S",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Café-style foam without a steam wand"
         }
       ],
       "search": {
@@ -2851,9 +2932,9 @@
       }
     },
     "two-season-coffee-bar": {
-      "eyebrow": "Quick Shop · Kitchen &amp; Dining",
-      "h1": "Two-Season Coffee Bar Quick Shop: 4 Picks for Cocoa and Coffee",
-      "lede": "Set up one corner for hot cocoa in December, then swap in your coffee gear in January. Start with the pieces that fit your space.",
+      "eyebrow": "Two-Season Coffee Bar Quick Shop · 4 Picks",
+      "h1": "One Corner, Cocoa in December, Coffee in January",
+      "lede": "Set up your cocoa bar for the holidays, then swap in your coffee gear in January. Start with the pieces that fit your space.",
       "picks": [
         {
           "id": "organizer",
@@ -2877,11 +2958,12 @@
           ],
           "buttons": [
             {
-              "text": "View on Amazon",
+              "text": "Stack your station up",
               "href": "https://link.amazon/B02bk7aTj",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Mugs and toppings without the counter crowding"
         },
         {
           "id": "carafe",
@@ -2904,11 +2986,12 @@
           ],
           "buttons": [
             {
-              "text": "View on Amazon",
+              "text": "Serve your cocoa and coffee",
               "href": "https://link.amazon/B05cTc1WA",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Serve cocoa now and coffee later from one pot"
         },
         {
           "id": "syrup-rack",
@@ -2931,11 +3014,12 @@
           ],
           "buttons": [
             {
-              "text": "View on Amazon",
+              "text": "Organize your syrups and pods",
               "href": "https://link.amazon/B00VjDD3q",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "Toppings, syrups and pods each in their place"
         },
         {
           "id": "cabinet",
@@ -2958,11 +3042,12 @@
           ],
           "buttons": [
             {
-              "text": "View on Amazon",
+              "text": "Build your coffee corner",
               "href": "https://link.amazon/B0bWQxeqf",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
-          ]
+          ],
+          "win": "A cocoa-and-coffee station off your kitchen counter"
         }
       ],
       "search": {
@@ -2973,9 +3058,9 @@
       }
     },
     "valentines-porch": {
-      "eyebrow": "Quick Shop · Seasonal & Hosting",
-      "h1": "Valentine's Front Door Quick Shop: 6 Picks for a Sweet Porch",
-      "lede": "A <strong>welcoming Valentine's porch</strong> in one order. Start with the door, then add <strong>one layer at a time</strong>.",
+      "eyebrow": "Valentine's Porch Quick Shop · 6 Picks",
+      "h1": "A Sweet Front Door That Welcomes Every Guest",
+      "lede": "Your Valentine's porch in one order. Start with your door, then add one layer at a time.",
       "picks": [
         {
           "id": "wreath",
@@ -3003,10 +3088,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Wreath",
+              "text": "Dress your front door",
               "href": "https://www.amazon.com/dp/B0DJ6Q2F2W?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A front door your guests notice first"
         },
         {
           "id": "door-sign",
@@ -3033,10 +3119,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Door Sign",
+              "text": "Hang your welcome sign",
               "href": "https://www.amazon.com/dp/B0CLCG31NY?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A sweet door update for a small spend"
         },
         {
           "id": "porch-sign",
@@ -3063,10 +3150,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Porch Sign",
+              "text": "Fill your porch corner",
               "href": "https://www.amazon.com/dp/B0CNRHHNMW?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "The empty spot by your door, filled"
         },
         {
           "id": "doormat",
@@ -3093,10 +3181,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Heart Doormat",
+              "text": "Finish your doorstep",
               "href": "https://www.amazon.com/dp/B09B468MYC?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A finished look right at your threshold"
         },
         {
           "id": "garland",
@@ -3123,10 +3212,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Garland",
+              "text": "Frame your door in hearts",
               "href": "https://www.amazon.com/dp/B0CMZ9YC95?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "Your door framed in hearts and berries"
         },
         {
           "id": "pillows",
@@ -3153,10 +3243,11 @@
           ],
           "buttons": [
             {
-              "text": "See the Pillow Covers",
+              "text": "Swap in your heart pillows",
               "href": "https://www.amazon.com/dp/B0FYNYW479?tag=conradotropaj-20"
             }
-          ]
+          ],
+          "win": "A Valentine bench or chair in a quick swap"
         }
       ],
       "search": {
