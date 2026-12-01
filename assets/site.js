@@ -394,3 +394,115 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   var at = disclosure;
   block.forEach(function (el) { at.parentNode.insertBefore(el, at.nextSibling); at = el; });
 })();
+
+/* ---------- Quick Shop funnel (all shop pages) ----------
+   Goal: the reader sees picks on the first screen and every exit points to Amazon.
+   - short disclosure line (full text one tap away)
+   - "pick by your space" chips right under the headline
+   - optional reader-is-the-hero headline per pick (data-win on the article)
+   - "Opens on Amazon" under each pick's buttons
+   - first 3 picks shown, the rest behind "Show more picks"
+   - guide link only once, at the bottom
+   - one sticky button to the top pick on Amazon */
+(function () {
+  var main = document.querySelector('main.content');
+  if (!main || !main.querySelector('.products')) return;
+  document.body.classList.add('is-shop');
+
+  // 1. Short disclosure, full text in a fold-out.
+  var disc = main.querySelector(':scope > .disclosure');
+  if (disc) {
+    var full = disc.innerHTML;
+    disc.innerHTML = '<span><b>Affiliate links:</b> I earn from qualifying Amazon purchases, at no extra cost to you.</span>' +
+      '<details><summary>How I pick</summary><p>' + full + '</p></details>';
+    disc.classList.add('is-short');
+  }
+
+  // 2. "Pick by your space" chips under the headline.
+  var hero = main.querySelector('.hero');
+  var picker = main.querySelector('.picker');
+  if (hero && picker) {
+    var ph = picker.previousElementSibling;
+    if (ph && ph.tagName === 'H2') ph.parentNode.removeChild(ph);
+    picker.classList.add('chips');
+    [].forEach.call(picker.querySelectorAll('.pick'), function (c) {
+      var st = c.querySelector('strong');
+      if (st) { c.title = c.textContent.replace(st.textContent, '').trim(); c.textContent = st.textContent; }
+    });
+    var lede = hero.querySelector('.lede');
+    (lede || hero.querySelector('h1')).insertAdjacentElement('afterend', picker);
+  }
+
+  // 3 + 4. Hero headline per pick and the Amazon note under its buttons.
+  [].forEach.call(main.querySelectorAll('article.product'), function (p) {
+    var body = p.querySelector('.body') || p;
+    var h3 = body.querySelector('h3');
+    var win = p.getAttribute('data-win');
+    if (win && h3 && !body.querySelector('.win')) {
+      var w = document.createElement('p');
+      w.className = 'win';
+      w.textContent = win;
+      h3.parentNode.insertBefore(w, h3);
+      h3.classList.add('pname');
+    }
+    var row = body.querySelector('.btns');
+    var amz = row && row.querySelector('a[href*="amazon"], a[href*="amzn"]');
+    if (amz && !body.querySelector('.via')) {
+      var v = document.createElement('p');
+      v.className = 'via';
+      v.textContent = 'Opens on Amazon';
+      row.insertAdjacentElement('afterend', v);
+    }
+  });
+
+  // 5. Show the first 3 picks; fold the rest of that list behind a button.
+  var first = main.querySelector('.products');
+  if (first && !first.closest('.room-sec')) {
+    var items = [].slice.call(first.querySelectorAll(':scope > article.product'));
+    if (items.length > 4) {
+      var rest = items.slice(3);
+      first.classList.add('top3');
+      rest.forEach(function (el) { el.hidden = true; });
+      var more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'btn alt more-picks';
+      more.textContent = 'Show ' + rest.length + ' more picks';
+      more.addEventListener('click', function () {
+        rest.forEach(function (el) { el.hidden = false; });
+        more.remove();
+      });
+      first.insertAdjacentElement('afterend', more);
+      // A chip or link that points at a folded pick opens the fold first.
+      function reveal() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        var t = id && document.getElementById(id);
+        if (t && t.hidden && rest.indexOf(t) > -1) { more.click(); t.scrollIntoView(); }
+      }
+      window.addEventListener('hashchange', reveal);
+      reveal();
+    }
+  }
+
+  // 6. Guide link once, at the very end of the page content.
+  var guides = [].slice.call(main.querySelectorAll('.guide'));
+  if (guides.length > 1) guides.slice(0, -1).forEach(function (g) { g.remove(); });
+  else if (guides.length === 1) main.appendChild(guides[0]);
+
+  // 7. One sticky button: the top pick, on Amazon.
+  var sticky = document.querySelector('.sticky');
+  var top = main.querySelector('article.product:not([hidden])');
+  var topBtn = top && top.querySelector('.btns a.btn, a.btn');
+  if (sticky && topBtn) {
+    var t = top.querySelector('.win') || top.querySelector('h3');
+    sticky.innerHTML = '';
+    var a = document.createElement('a');
+    a.className = 'btn';
+    a.href = topBtn.href;
+    a.rel = topBtn.rel || 'sponsored nofollow noopener';
+    a.target = '_blank';
+    a.innerHTML = '<span>' + topBtn.textContent.trim() + '</span><small>Top pick · Opens on Amazon</small>';
+    if (t) a.setAttribute('aria-label', topBtn.textContent.trim() + ': ' + t.textContent.trim() + ' (opens on Amazon)');
+    sticky.appendChild(a);
+    sticky.classList.add('is-one');
+  }
+})();
