@@ -283,3 +283,16 @@ p{margin:0 0 14px}
   .products.grid.top3 > .product.is-tile:nth-child(3) .ph{flex:0 0 38%;aspect-ratio:auto;height:auto;padding-top:24px}
 }
 @media(max-width:899px){.products.grid.top3 > .product.is-tile:nth-child(3) .body{padding-right:44px}}
+/* home: top picks row + link to the full shop */
+.product.is-tile .more-link{font-size:12.5px;text-align:center;margin-top:2px}
+.home-hero + h2#trending{margin-top:30px}
+#trending + .disclosure{font-size:12.5px;padding:8px 12px;margin:0 0 6px}
+/* slider: fade the old caption out before the new one fades in */
+.slide .slide-cap{opacity:0;transition:opacity .25s ease}
+.slide.is-active .slide-cap{opacity:1;transition:opacity .4s ease .45s}
+/* phones: picks before the shop slider (the Quick Shops grid below covers browsing) */
+@media(max-width:620px){
+  .home-hero > div:nth-child(2){display:none}
+  .home-hero .ctas{flex-wrap:nowrap}
+  .home-hero .ctas .btn{flex:1;padding:11px 10px;font-size:14.5px}
+}

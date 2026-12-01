@@ -347,7 +347,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
       tile.rel = first0.rel || 'nofollow sponsored noopener noreferrer';
       tile.setAttribute('aria-label', first0.textContent.trim());
       tile.style.setProperty('--tint', TINTS[n++ % TINTS.length]);
-      tile.innerHTML = '<span class="ic"><img src="/assets/icons/' + (pageIcons[p.id] || 'gift') +
+      tile.innerHTML = '<span class="ic"><img src="/assets/icons/' + (p.getAttribute('data-icon') || pageIcons[p.id] || 'gift') +
         '.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span>';
 
       var body = document.createElement('div');
@@ -407,10 +407,11 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
 (function () {
   var main = document.querySelector('main.content');
   if (!main || !main.querySelector('.products')) return;
-  document.body.classList.add('is-shop');
+  var isShop = !!main.querySelector(':scope > .hero');
+  if (isShop) document.body.classList.add('is-shop');
 
   // 1. Short disclosure, full text in a fold-out.
-  var disc = main.querySelector(':scope > .disclosure');
+  var disc = isShop && main.querySelector(':scope > .disclosure');
   if (disc) {
     var full = disc.innerHTML;
     disc.innerHTML = '<span><b>Affiliate links:</b> I earn from qualifying Amazon purchases, at no extra cost to you.</span>' +
@@ -421,7 +422,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   // 2. "Pick by your space" chips under the headline.
   var hero = main.querySelector('.hero');
   var picker = main.querySelector('.picker');
-  if (hero && picker) {
+  if (isShop && hero && picker) {
     var ph = picker.previousElementSibling;
     if (ph && ph.tagName === 'H2') ph.parentNode.removeChild(ph);
     picker.classList.add('chips');
@@ -453,7 +454,11 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
       v.textContent = 'Opens on Amazon';
       row.insertAdjacentElement('afterend', v);
     }
+    var ml = p.querySelector(':scope > .more-link');
+    if (ml) body.appendChild(ml);
   });
+
+  if (!isShop) return;
 
   // 5. Show the first 3 picks; fold the rest of that list behind a button.
   var first = main.querySelector('.products');
