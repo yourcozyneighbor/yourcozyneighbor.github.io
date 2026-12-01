@@ -1,0 +1,44 @@
+name: Build shop pages
+
+# Edit data/shop.json (on GitHub or locally), push, and this rebuilds the
+# pages and the search index from it, checks every pick against the shop
+# rules, and commits the result. GitHub Pages then publishes it.
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/shop.json
+      - gen/**
+      - '*/index.html'
+      - index.html
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-shop
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild pages from data/shop.json and check the rules
+        run: python gen/build.py
+      - name: Commit rebuilt pages
+        run: |
+          set -euo pipefail
+          git add -A -- '*/index.html' index.html assets/search-index.js
+          if git diff --cached --quiet; then
+            echo "Pages already match data/shop.json."
+            exit 0
+          fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
+            commit -m "Rebuild shop pages from data/shop.json"
+          git push

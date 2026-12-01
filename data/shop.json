@@ -1,0 +1,3318 @@
+{
+  "_about": "Edit picks and shop headlines here, then run: python gen/build.py",
+  "shops": {
+    "7-brew-christmas-drinks": {
+      "eyebrow": "Quick Shop · Kitchen &amp; Dining",
+      "h1": "Make Your Favorite 7 Brew Christmas Drinks at Home",
+      "lede": "Stock your coffee bar for five holiday copycat drinks, from Candy Cane Mocha to Eggnog Chai.",
+      "picks": [
+        {
+          "id": "peppermint",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Torani Peppermint Syrup",
+          "facts": [
+            [
+              "Best for:",
+              "Candy Cane Mochas and other mint-chocolate drinks."
+            ],
+            [
+              "Check before you buy:",
+              "Check the bottle size and whether it’s regular or sugar-free."
+            ],
+            [
+              "Honest drawback:",
+              "Mint can overpower the chocolate if you pour too much."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Mix a Candy Cane Mocha →",
+              "href": "https://link.amazon/B06lvDO6m",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "butter-pecan",
+          "num": "02",
+          "label": "Nutty Favorite",
+          "name": "Torani Butter Pecan Syrup",
+          "facts": [
+            [
+              "Best for:",
+              "Pecan Pie Breves with a buttery, nutty flavor."
+            ],
+            [
+              "Check before you buy:",
+              "Read the ingredient and allergen label if serving anyone with a nut allergy."
+            ],
+            [
+              "Honest drawback:",
+              "A full bottle is a bigger commitment for one drink."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Make a Pecan Pie Breve →",
+              "href": "https://link.amazon/B0iZ1AExf",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "chocolate-sauce",
+          "num": "03",
+          "label": "2-in-1 Base",
+          "name": "Ghirardelli Chocolate Sauce",
+          "facts": [
+            [
+              "Best for:",
+              "Making both holiday mochas with one sauce."
+            ],
+            [
+              "Check before you buy:",
+              "Check the bottle size and storage directions after opening."
+            ],
+            [
+              "Honest drawback:",
+              "Thick sauce takes more stirring to blend into a cold drink."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Make both holiday mochas →",
+              "href": "https://link.amazon/B04b0faRm",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "creme-brulee",
+          "num": "04",
+          "label": "Caramel Note",
+          "name": "Crème Brûlée Syrup",
+          "facts": [
+            [
+              "Best for:",
+              "Giving your Crème Brûlée Breve a caramelized flavor."
+            ],
+            [
+              "Check before you buy:",
+              "Check whether it includes a pump and how much it dispenses."
+            ],
+            [
+              "Honest drawback:",
+              "The syrup adds sweetness along with flavor."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Make a Crème Brûlée Breve →",
+              "href": "https://link.amazon/B0gA5jPlK",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "shortbread",
+          "num": "05",
+          "label": "Cookie Flavor",
+          "name": "Torani Shortbread Syrup",
+          "facts": [
+            [
+              "Best for:",
+              "Giving Santa’s Cookie Mocha a buttery cookie note."
+            ],
+            [
+              "Check before you buy:",
+              "Confirm it’s the shortbread flavor and check the ingredient label."
+            ],
+            [
+              "Honest drawback:",
+              "A heavy pour of chocolate sauce can mask the cookie flavor."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Make Santa’s Cookie Mocha →",
+              "href": "https://link.amazon/B0fecop0N",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "chai",
+          "num": "06",
+          "label": "No-Brew Shortcut",
+          "name": "Chai Concentrate",
+          "facts": [
+            [
+              "Best for:",
+              "Making Eggnog Chai without brewing and spicing your own tea."
+            ],
+            [
+              "Check before you buy:",
+              "Check the mixing ratio, sweetness, and caffeine information."
+            ],
+            [
+              "Honest drawback:",
+              "A presweetened concentrate gives you less control over sweetness."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Mix your Eggnog Chai →",
+              "href": "https://link.amazon/B0hsjanKb",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "pumps",
+          "num": "07",
+          "label": "Pour Helper",
+          "name": "Torani 0.25 oz Syrup Pumps",
+          "facts": [
+            [
+              "Best for:",
+              "Keeping syrup portions consistent across drinks."
+            ],
+            [
+              "Check before you buy:",
+              "Match the pump to your bottle neck and confirm the 0.25 oz output."
+            ],
+            [
+              "Honest drawback:",
+              "Pumps add height under low cabinets."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Measure your syrup by the pump →",
+              "href": "https://link.amazon/B02BB1vtW",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "7 Brew Christmas Drinks",
+        "s": "Kitchen & Dining",
+        "d": "Stock your coffee bar for five holiday copycat drinks, from Candy Cane Mocha to Eggnog Chai.",
+        "i": "https://images.unsplash.com/photo-1765210861464-600be1eba023?w=1600&h=900&fit=crop&q=80"
+      }
+    },
+    "beaded-tinsel-tree": {
+      "eyebrow": "Quick Shop · Seasonal &amp; Hosting",
+      "h1": "Give Your Christmas Tree a Beaded-Tinsel Glow",
+      "lede": "Build a vintage holiday look on the tree you have, or start with a tabletop tree in a small rental.",
+      "picks": [
+        {
+          "id": "garland",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Beaded Tinsel Garland",
+          "facts": [
+            [
+              "Best for:",
+              "Draping loose, sparkly swags on a tree you already own."
+            ],
+            [
+              "Check before you buy:",
+              "Measure the span you want to drape and check the strand length."
+            ],
+            [
+              "Honest drawback:",
+              "Long strands can tangle during removal or storage."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Drape your tree in beaded tinsel →",
+              "href": "https://link.amazon/B06wFeKHd",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "icicles",
+          "num": "02",
+          "label": "Finishing Touch",
+          "name": "Tinsel Icicle Strands",
+          "facts": [
+            [
+              "Best for:",
+              "Getting the guide’s icicle-drip effect between branches."
+            ],
+            [
+              "Check before you buy:",
+              "Check the strand length and where the ends will hang."
+            ],
+            [
+              "Honest drawback:",
+              "Loose strands may shed and are a poor fit where pets can reach them."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Add an icicle finish to your tree →",
+              "href": "https://link.amazon/B07Q2yK0d",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "clips",
+          "num": "03",
+          "label": "No-Nail Hack",
+          "name": "Clear Removable Decorating Clips",
+          "facts": [
+            [
+              "Best for:",
+              "Hanging lightweight decor on a wall or window without nails."
+            ],
+            [
+              "Check before you buy:",
+              "Check rated weight, compatible surfaces, and removal instructions."
+            ],
+            [
+              "Honest drawback:",
+              "Adhesive can lift paint on an incompatible finish."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Hang your display without nails →",
+              "href": "https://link.amazon/B0evFicUv",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "tabletop-tree",
+          "num": "04",
+          "label": "Small Space",
+          "name": "2-Foot Tabletop Tree",
+          "facts": [
+            [
+              "Best for:",
+              "Styling the look on a table or shelf."
+            ],
+            [
+              "Check before you buy:",
+              "Check assembled height, base width, and whether lights are included."
+            ],
+            [
+              "Honest drawback:",
+              "A small tree has fewer branches to spread out heavier decorations."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Style a tree in a small space →",
+              "href": "https://link.amazon/B0a4jAYSI",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "lights",
+          "num": "05",
+          "label": "No Outlet Needed",
+          "name": "Battery Warm White Fairy Lights",
+          "facts": [
+            [
+              "Best for:",
+              "Lighting a tabletop tree or window away from an outlet."
+            ],
+            [
+              "Check before you buy:",
+              "Check lit length, battery requirements, and the indoor or outdoor rating."
+            ],
+            [
+              "Honest drawback:",
+              "The battery pack needs a place to sit where you can reach the switch."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light up your display →",
+              "href": "https://link.amazon/B0i8DDi8y",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "tree-skirt",
+          "num": "06",
+          "label": "Final Layer",
+          "name": "Tinsel Tree Skirt",
+          "facts": [
+            [
+              "Best for:",
+              "Adding sparkle and covering your tree stand."
+            ],
+            [
+              "Check before you buy:",
+              "Measure the stand and floor clearance. Check the skirt diameter and center opening."
+            ],
+            [
+              "Honest drawback:",
+              "The skirt adds another layer to store after the holidays."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Finish the base of your tree →",
+              "href": "https://link.amazon/B0hJOZEuh",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Beaded Tinsel Christmas Tree",
+        "s": "Seasonal & Hosting",
+        "d": "Build a vintage holiday look on the tree you have, or start with a tabletop tree in a small rental.",
+        "i": "https://images.unsplash.com/photo-1607670783743-4132d134b122?w=1600&h=900&fit=crop&q=80"
+      }
+    },
+    "christmas-kitchen": {
+      "eyebrow": "Quick Shop · Seasonal &amp; Hosting",
+      "h1": "Christmas Kitchen Decor Quick Shop: 7 No-Drill Picks for Renters",
+      "lede": "Tie velvet bows to cabinet handles, dress the window with lightweight garland, or give your island a centerpiece you can lift away when it's time to cook.",
+      "picks": [
+        {
+          "id": "velvet-bows",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Velvet Christmas Bows With Wired Tails",
+          "facts": [
+            [
+              "Best for:",
+              "Cabinets with handles you can tie bows around."
+            ],
+            [
+              "Why it works:",
+              "Long tails tie around handles, and wired edges help the bows hold their shape."
+            ],
+            [
+              "Check before you buy:",
+              "Count your handles before choosing a pack. Keep velvet away from the stove and mixer."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See Velvet Bow Sets",
+              "href": "https://link.amazon/B06P4aUxV",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "removable-hooks",
+          "num": "02",
+          "label": "Handle-Free Cabinets",
+          "name": "Clear Removable Adhesive Hooks",
+          "facts": [
+            [
+              "Best for:",
+              "Hanging bows on cabinet doors without handles."
+            ],
+            [
+              "Why it works:",
+              "Small clear hooks give the bows a place to hang without drilling."
+            ],
+            [
+              "Check before you buy:",
+              "Confirm the finish is compatible, test a hidden spot and follow the package removal directions."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See Removable Hooks",
+              "href": "https://link.amazon/B06Ancnci",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "tension-rod",
+          "num": "03",
+          "label": "Window Setup",
+          "name": "Short Adjustable Tension Rod",
+          "facts": [
+            [
+              "Best for:",
+              "Hanging garland inside a window frame or between two solid surfaces."
+            ],
+            [
+              "Why it works:",
+              "The rod stays in place by pressure and comes down when the season ends."
+            ],
+            [
+              "Check before you buy:",
+              "Measure the inside width and check the rod's load limit before adding greenery."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Compare Tension Rod Sizes",
+              "href": "https://link.amazon/B0hQevztK",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "faux-pine-garland",
+          "num": "04",
+          "label": "Window or Shelf",
+          "name": "Lightweight Faux Pine Garland",
+          "facts": [
+            [
+              "Best for:",
+              "Dressing a tension rod or an open shelf."
+            ],
+            [
+              "Why it works:",
+              "Lightweight greenery can wrap around the rod or tuck behind items on a shelf."
+            ],
+            [
+              "Check before you buy:",
+              "Check length and weight for the opening. Heavy garland can make a tension rod slip."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See Faux Pine Garland",
+              "href": "https://link.amazon/B00DGprEK",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "timer-fairy-lights",
+          "num": "05",
+          "label": "Cord-Free Glow",
+          "name": "Battery Fairy Lights With Timer",
+          "facts": [
+            [
+              "Best for:",
+              "Adding glow to a window garland or island tray."
+            ],
+            [
+              "Why it works:",
+              "A battery pack keeps the setup cord-free, and the timer handles the evening switch-on."
+            ],
+            [
+              "Check before you buy:",
+              "Check which batteries it takes and where the battery pack will sit."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Find Timer Fairy Lights",
+              "href": "https://link.amazon/B0aMZXoYm",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "mini-trees",
+          "num": "06",
+          "label": "Island or Sill",
+          "name": "Mini Bottle Brush Trees",
+          "facts": [
+            [
+              "Best for:",
+              "Adding height to a small island tray or windowsill."
+            ],
+            [
+              "Why it works:",
+              "A few heights make a compact arrangement feel finished."
+            ],
+            [
+              "Check before you buy:",
+              "Check the base widths so they fit your tray. Some sets shed bristles."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Shop Mini Tree Sets",
+              "href": "https://link.amazon/B0hZ7zNZt",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "led-taper-candles",
+          "num": "07",
+          "label": "Island Glow",
+          "name": "Flameless LED Taper Candles",
+          "facts": [
+            [
+              "Best for:",
+              "Adding candlelight to an island centerpiece."
+            ],
+            [
+              "Why it works:",
+              "LED tapers give the tray a candlelit look without an open flame."
+            ],
+            [
+              "Check before you buy:",
+              "Confirm the taper diameter fits your holders and check the battery requirements."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See LED Taper Candles",
+              "href": "https://link.amazon/B0fV2PDe7",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Christmas Kitchen Decor",
+        "s": "Seasonal & Hosting",
+        "d": "7 no-drill picks for cabinets, windows and kitchen islands.",
+        "i": "https://images.unsplash.com/photo-1767464950959-c8a3e73da778?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "coffee-bar": {
+      "eyebrow": "Coffee Bar Quick Shop · 11 Picks",
+      "h1": "Your Coffee-Shop Morning, on Half a Counter",
+      "lede": "Renter-friendly picks so <strong>your coffee corner</strong> is ready before you're fully awake. Start with the space you have.",
+      "picks": [
+        {
+          "id": "caddy",
+          "win": "Wipe your whole counter in one lift",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Coffee Bar Caddy",
+          "facts": [
+            [
+              "Best for:",
+              "Cups, lids and sweeteners that are spread across the counter."
+            ],
+            [
+              "Why it works:",
+              "A divided tray keeps everything grouped in one spot that's easy to lift and wipe around."
+            ],
+            [
+              "Check before you buy:",
+              "Your counter depth, the caddy size and compartment sizes."
+            ],
+            [
+              "Skip it if:",
+              "You already own a tray that fits beside your machine."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Clear your counter",
+              "href": "https://link.amazon/B011RpEjx"
+            }
+          ]
+        },
+        {
+          "id": "mug-tree",
+          "win": "Your favorite mug, always within reach",
+          "num": "02",
+          "label": "Space Saver",
+          "name": "Compact Mug Tree",
+          "facts": [
+            [
+              "Best for:",
+              "Small counters where mugs are eating up prep space."
+            ],
+            [
+              "Why it works:",
+              "Everyday mugs stay within reach while the counter stays clear."
+            ],
+            [
+              "Check before you buy:",
+              "Base stability, hook spacing and clearance under your cabinets."
+            ],
+            [
+              "Skip it if:",
+              "Your mugs live in a cabinet right above the machine."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Keep your mugs in reach",
+              "href": "https://link.amazon/B00ysiTQ6"
+            }
+          ]
+        },
+        {
+          "id": "syrup",
+          "win": "Pour your café order at home",
+          "num": "03",
+          "label": "Matching Pick",
+          "name": "Glass Syrup Dispensers",
+          "facts": [
+            [
+              "Best for:",
+              "Daily syrup drinkers who want one tidy, matching row."
+            ],
+            [
+              "Why it works:",
+              "Clear bottles with pumps and simple labels make flavors easy to grab and refill."
+            ],
+            [
+              "Check before you buy:",
+              "Pump fit, bottle height under your cabinets and cleaning instructions."
+            ],
+            [
+              "Skip it if:",
+              "You drink your coffee black."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set up your syrup bar",
+              "href": "https://link.amazon/B0hjxtRzI"
+            }
+          ]
+        },
+        {
+          "id": "espresso",
+          "win": "Café lattes without the café line",
+          "num": "04",
+          "label": "Optional Upgrade",
+          "name": "An Espresso Machine That Fits Your Counter",
+          "facts": [
+            [
+              "Best for:",
+              "Turning a styled corner into a working latte station."
+            ],
+            [
+              "Three to compare:",
+              "The <strong>HiBREW H10B Lite</strong> is a compact, budget-friendly start with 20-bar pressure and a milk frother. The <strong>Breville Bambino</strong> has one of the smallest footprints. The <strong>Breville Barista Express</strong> adds a built-in grinder but needs more height and depth."
+            ],
+            [
+              "Check before you buy:",
+              "Width, depth, height under cabinets (with room to fill the tank), steam wand clearance and a nearby outlet."
+            ],
+            [
+              "Skip it if:",
+              "You mostly drink drip coffee or your counter can't spare the depth."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your latte mornings",
+              "href": "https://link.amazon/B07WFGE1A"
+            },
+            {
+              "text": "Find your perfect machine",
+              "href": "https://link.amazon/B0b3sNviG",
+              "style": "alt"
+            }
+          ]
+        },
+        {
+          "id": "cabinet",
+          "win": "A real coffee bar, even with zero counter space",
+          "num": "05",
+          "label": "No Counter Space",
+          "name": "Astergrain Coffee Bar Cabinet With Fridge Space",
+          "facts": [
+            [
+              "Best for:",
+              "A coffee-by-day, wine-by-night bar in a dining nook or living room."
+            ],
+            [
+              "Why it works:",
+              "Wine glass racks, a fluted sliding door, a built-in charging station for your machine and an open bay for a mini fridge (19.69\" W x 19.29\" D x 33.27\" H)."
+            ],
+            [
+              "Drawback to know:",
+              "It's 42.5 inches wide and needs assembly. Measure your wall and your mini fridge first."
+            ],
+            [
+              "Skip it if:",
+              "You only have counter space, not wall space."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Build your coffee corner",
+              "href": "https://link.amazon/B0hazixNS"
+            }
+          ]
+        },
+        {
+          "id": "station",
+          "win": "Mugs, pods and matcha in one neat footprint",
+          "num": "06",
+          "label": "Creator Pick",
+          "name": "BeeCoAoo 2-Tier Coffee Station Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "Mugs, pods and a matcha set in one footprint."
+            ],
+            [
+              "Why it works:",
+              "Wood and acrylic tiers add height so the counter stays clear."
+            ],
+            [
+              "Check before you buy:",
+              "Height under your cabinets."
+            ],
+            [
+              "Skip it if:",
+              "You only own two mugs."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Stack your station up",
+              "href": "https://link.amazon/B0aKpFMdP"
+            }
+          ]
+        },
+        {
+          "id": "syrup-rack",
+          "win": "Every syrup and pod in one tidy tower",
+          "num": "07",
+          "label": "Creator Pick",
+          "name": "YUHFERA 3-Tier Syrup Rack With K-Cup Drawer",
+          "facts": [
+            [
+              "Best for:",
+              "Syrup lovers with a pod machine."
+            ],
+            [
+              "Why it works:",
+              "Three tiers for bottles plus a pull-out drawer for pods."
+            ],
+            [
+              "Check before you buy:",
+              "Bottle sizes that fit each tier."
+            ],
+            [
+              "Skip it if:",
+              "You use a drip or espresso machine only."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Organize your syrups and pods",
+              "href": "https://link.amazon/B08LXLA0u"
+            }
+          ]
+        },
+        {
+          "id": "cup-holder",
+          "win": "To-go cups ready the moment guests arrive",
+          "num": "08",
+          "label": "Creator Pick",
+          "name": "SIUNY Coffee Cup and Lid Holder",
+          "facts": [
+            [
+              "Best for:",
+              "Hosting or a to-go coffee setup."
+            ],
+            [
+              "Why it works:",
+              "Compartments keep disposable cups and lids stacked and dust-free."
+            ],
+            [
+              "Check before you buy:",
+              "Cup sizes it fits."
+            ],
+            [
+              "Skip it if:",
+              "You only use real mugs."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Ready your cup station",
+              "href": "https://link.amazon/B01yNqyfg"
+            }
+          ]
+        },
+        {
+          "id": "frother",
+          "win": "Foamy lattes, no steam wand needed",
+          "num": "09",
+          "label": "Creator Pick",
+          "name": "AirChef Milk Frother With Hanging Hook",
+          "facts": [
+            [
+              "Best for:",
+              "Lattes without a steam wand."
+            ],
+            [
+              "Why it works:",
+              "Variable speeds and a hook so it hangs on a mug tree."
+            ],
+            [
+              "Check before you buy:",
+              "Charging type."
+            ],
+            [
+              "Skip it if:",
+              "Your machine already has a wand."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Froth your own lattes",
+              "href": "https://link.amazon/B0gG4N5iV"
+            }
+          ]
+        },
+        {
+          "id": "grinder",
+          "win": "Fresher coffee from your own beans",
+          "num": "10",
+          "label": "Creator Pick",
+          "name": "Neretva Stainless Steel Coffee Grinder",
+          "facts": [
+            [
+              "Best for:",
+              "Fresher coffee from whole beans."
+            ],
+            [
+              "Why it works:",
+              "Adjustable, anti-static design with low retention. Espresso version available."
+            ],
+            [
+              "Check before you buy:",
+              "Grind range for your brew method."
+            ],
+            [
+              "Skip it if:",
+              "You buy pre-ground coffee."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Grind your beans fresh",
+              "href": "https://www.amazon.com/dp/B0DF28H1RD?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "carafe",
+          "win": "Hot coffee for everyone, no burner needed",
+          "num": "11",
+          "label": "Creator Pick",
+          "name": "GiNT 51 oz Thermal Coffee Carafe",
+          "facts": [
+            [
+              "Best for:",
+              "Weekend pots and hosting."
+            ],
+            [
+              "Why it works:",
+              "Double-walled steel keeps coffee hot without a burner."
+            ],
+            [
+              "Check before you buy:",
+              "Capacity and lid style."
+            ],
+            [
+              "Skip it if:",
+              "You brew single cups."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Keep your coffee hot",
+              "href": "https://link.amazon/B0hpnksRv"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Coffee Bar",
+        "s": "Kitchen & Dining",
+        "d": "11 picks for a small-kitchen coffee station, from caddy to grinder.",
+        "i": "https://images.unsplash.com/photo-1600424804969-3fce0c50da35?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "gevi-espresso": {
+      "eyebrow": "Quick Shop · Kitchen &amp; Dining",
+      "h1": "Gevi Espresso Quick Shop: 4 Espresso Machines With Grinder Under $400",
+      "lede": "Café-style espresso at home without a $1,000 machine. Pick by <strong>counter space</strong> and <strong>how you take your coffee</strong>, then check today's price on Gevi.",
+      "picks": [
+        {
+          "id": "dual-boiler",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Gevi Dual Boiler Espresso Machine With Grinder (ECMF0)",
+          "facts": [
+            [
+              "Best for:",
+              "Latte and cappuccino drinkers who make more than one drink at a time."
+            ],
+            [
+              "Why it works:",
+              "Grinder, brewer and milk frother in one machine. The double boiler brews and steams at once, so back-to-back lattes feel easy."
+            ],
+            [
+              "Price check:",
+              "$339.99 on gevi.com as of Nov 24 (listed regular price $449.99)."
+            ],
+            [
+              "Drawback to know:",
+              "The biggest pick here: 27.9 pounds, 16.9 inches deep, and a 1-liter tank you'll refill more often."
+            ],
+            [
+              "Skip it if:",
+              "Your counter is shallower than 18 inches or you rarely drink milk-based coffee."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Dual Boiler Price",
+              "href": "https://gevi.pxf.io/bkXqGx"
+            }
+          ]
+        },
+        {
+          "id": "built-in-grinder",
+          "num": "02",
+          "label": "Best Value",
+          "name": "Gevi 20 Bar Espresso Machine With Built-In Grinder (ECMI0)",
+          "facts": [
+            [
+              "Best for:",
+              "Fresh-ground espresso without a second appliance on the counter."
+            ],
+            [
+              "Why it works:",
+              "Beans in the top, espresso out the bottom: 30 grind settings, PID temperature control, a 58mm portafilter, steam wand and hot water, all 11.5 inches wide."
+            ],
+            [
+              "Price check:",
+              "$275.99 on gevi.com as of Nov 24 (listed regular price $349.99), with a 2.3-liter tank."
+            ],
+            [
+              "Drawback to know:",
+              "Built-in grinders are noisy, and at 16.5 inches it's the tallest pick. Check your cabinet clearance."
+            ],
+            [
+              "Skip it if:",
+              "You make coffee while others are still sleeping."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Built-In Grinder Model",
+              "href": "https://gevi.pxf.io/4a9LJZ"
+            }
+          ]
+        },
+        {
+          "id": "semi-auto",
+          "num": "03",
+          "label": "For Learners",
+          "name": "Gevi 20 Bar Semi-Automatic With OPV (ECMN0) + Gevi Burr Grinder",
+          "facts": [
+            [
+              "Best for:",
+              "Beginners who want to learn what makes a good shot."
+            ],
+            [
+              "Why it works:",
+              "The touch display shows pressure, time and temperature as you brew, and the OPV valve holds pressure at 9 to 12 bar. Pair it with the 35-setting burr grinder."
+            ],
+            [
+              "Price check:",
+              "Machine $271.99 + grinder $69.99 on gevi.com as of Nov 24, so about $341.98 together."
+            ],
+            [
+              "Drawback to know:",
+              "Two appliances and two plugs. The grinder adds about 4.7 inches of width."
+            ],
+            [
+              "Skip it if:",
+              "You want one-touch coffee. The built-in grinder model is simpler."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Semi-Auto Machine",
+              "href": "https://gevi.pxf.io/yZMOe2"
+            },
+            {
+              "text": "See the Burr Grinder",
+              "href": "https://gevi.pxf.io/YVejqR",
+              "style": "alt"
+            }
+          ]
+        },
+        {
+          "id": "starter-set",
+          "num": "04",
+          "label": "Smallest Footprint",
+          "name": "Gevi Espresso Barista Starter Set With Steam Wand &amp; Grinder",
+          "facts": [
+            [
+              "Best for:",
+              "Narrow counters, first-time espresso makers and gift-givers."
+            ],
+            [
+              "Why it works:",
+              "A compact machine just 5.5 inches wide and 12 inches tall, with pre-infusion and a pressure gauge, plus the same 35-setting burr grinder."
+            ],
+            [
+              "Price check:",
+              "$189.98 for the set on gevi.com as of Nov 24 (listed regular price $299.98)."
+            ],
+            [
+              "Drawback to know:",
+              "51mm portafilter instead of 58mm and a 34-ounce tank, so it's built for smaller batches."
+            ],
+            [
+              "Skip it if:",
+              "You host often and make several milk drinks in a row."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Starter Set",
+              "href": "https://gevi.pxf.io/MKOkDK"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Gevi Espresso",
+        "s": "Kitchen & Dining",
+        "d": "4 espresso machines with grinder under $400, sorted by counter space.",
+        "i": "https://images.unsplash.com/photo-1707241358597-bafcc8a8e73d?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "hot-cocoa-bar": {
+      "eyebrow": "Quick Shop · Holiday Hosting",
+      "h1": "Hot Cocoa Bar Quick Shop: 6 Picks for a Cozy Cocoa Station",
+      "lede": "Everything for a <strong>4-zone hot cocoa bar</strong> in one place. Pick by <strong>party size</strong>, tap through to Amazon, and you're set.",
+      "picks": [
+        {
+          "id": "bella-slow-cooker",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "bella 1.5-Quart Slow Cooker",
+          "facts": [
+            [
+              "Best for:",
+              "4 or fewer guests."
+            ],
+            [
+              "Why it works:",
+              "Keeps cocoa warm off the stove with 3 heat settings. The removable stoneware pot makes cleanup quick."
+            ],
+            [
+              "Drawback to know:",
+              "Holds about four 8-oz mugs per batch, so it won't serve a crowd."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check Today's Price on Amazon",
+              "href": "https://link.amazon/B0aJaOJ8v"
+            }
+          ]
+        },
+        {
+          "id": "magnifique-slow-cooker",
+          "num": "02",
+          "label": "Size-Up Pick",
+          "name": "MAGNIFIQUE 4-Quart Clay Pot Slow Cooker",
+          "facts": [
+            [
+              "Best for:",
+              "About 10 mugs in one batch."
+            ],
+            [
+              "Why it works:",
+              "Low, High and Warm settings, plus a timer that switches to Keep Warm on its own. The dishwasher-safe clay pot comes in Oatmeal or Olive and looks nice left out."
+            ],
+            [
+              "Drawback to know:",
+              "Newer listing with only a few reviews so far. Clay needs gentle handling, so don't set the hot pot on a cold, wet surface."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the 4-Quart on Amazon",
+              "href": "https://link.amazon/B09hm8Kkq"
+            }
+          ]
+        },
+        {
+          "id": "mugs",
+          "num": "03",
+          "label": "Topping Lovers",
+          "name": "Morandi 18-Oz Ceramic Mugs, Set of 6",
+          "facts": [
+            [
+              "Best for:",
+              "Guests who pile on the marshmallows."
+            ],
+            [
+              "Why it works:",
+              "An 18-oz mug fits a full 8-oz pour plus toppings without overflowing. A matching set makes the station look put together."
+            ],
+            [
+              "Drawback to know:",
+              "Big mugs take counter space, and six won't cover ten guests. Mismatched mugs you already own work fine too."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Mug Colors on Amazon",
+              "href": "https://link.amazon/B0gDYe04N"
+            }
+          ]
+        },
+        {
+          "id": "organizer",
+          "num": "04",
+          "label": "Budget Pick",
+          "name": "Coffee Station Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "Corralling packets, spoons and stirrers."
+            ],
+            [
+              "Why it works:",
+              "Everything lands in one tidy zone, so guests stop asking where the spoons are."
+            ],
+            [
+              "Drawback to know:",
+              "It's made for coffee supplies, so big topping jars may not fit. A tray or basket you already own can do the same job."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Size on Amazon",
+              "href": "https://link.amazon/B09cCZWRc"
+            }
+          ]
+        },
+        {
+          "id": "topping-jars",
+          "num": "05",
+          "label": "Small-Counter Pick",
+          "name": "15-Oz Glass Topping Jar",
+          "facts": [
+            [
+              "Best for:",
+              "Marshmallows and crushed peppermint."
+            ],
+            [
+              "Why it works:",
+              "Guests see what's inside and scoop without digging through a bag, and nothing spills if someone bumps the counter."
+            ],
+            [
+              "Drawback to know:",
+              "Holds just under 2 cups, so keep refills nearby. One jar per topping adds up, and clean jars you already have work too."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Jar on Amazon",
+              "href": "https://link.amazon/B00BTIcr9"
+            }
+          ]
+        },
+        {
+          "id": "syrup-pumps",
+          "num": "06",
+          "label": "Less Mess",
+          "name": "Syrup Pump Bottles",
+          "facts": [
+            [
+              "Best for:",
+              "Chocolate and caramel syrup."
+            ],
+            [
+              "Why it works:",
+              "Clean, controlled pours with no sticky rings. The wet-topping zone ends up looking like a little café."
+            ],
+            [
+              "Drawback to know:",
+              "Thick sauces may not pump as easily as thin coffee syrup. Skip it if your syrups already come in squeeze bottles."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Bottle Set on Amazon",
+              "href": "https://link.amazon/B0dJT4fRA"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Hot Cocoa Bar",
+        "s": "Seasonal & Hosting",
+        "d": "6 picks for a 4-zone cocoa station, sized for 4 or 10 guests.",
+        "i": "https://images.unsplash.com/photo-1577819445935-e773c99f8412?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "january-reset": {
+      "eyebrow": "Quick Shop · January Reset",
+      "h1": "January Reset Quick Shop: 10 No-Drill Organizing Picks for Renters",
+      "lede": "New year, clearer home. The best organizing picks from my <strong>closet, kitchen and bathroom</strong> guides in one place, <strong>sorted by room</strong> and safe for rentals.",
+      "picks": [
+        {
+          "id": "hangers",
+          "num": "01",
+          "label": "Start Here",
+          "top": true,
+          "name": "Amazon Basics Slim Velvet Hangers",
+          "facts": [
+            [
+              "Best for:",
+              "Swapping bulky hangers for more rail space."
+            ],
+            [
+              "Why it works:",
+              "A slim profile and velvet finish grip garments. Start with the shirts and blouses that slide off your current hangers."
+            ],
+            [
+              "Drawback to know:",
+              "A 100-pack is a lot if you share a narrow rail. Unused hangers still take up space."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Hanger Pack",
+              "href": "https://link.amazon/B0cGZmUBL"
+            }
+          ]
+        },
+        {
+          "id": "hanging-shelves",
+          "num": "02",
+          "label": "Shelf Maker",
+          "name": "YOUDENOVA Six-Shelf Hanging Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "Making shelf space where there is only a rod."
+            ],
+            [
+              "Why it works:",
+              "Six open fabric shelves hang from your existing rail, giving folded shirts and knits a visible home."
+            ],
+            [
+              "Drawback to know:",
+              "It uses some rail width and needs clear height underneath."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Hanging Organizer",
+              "href": "https://link.amazon/B04GRx2bZ"
+            }
+          ]
+        },
+        {
+          "id": "over-door",
+          "num": "03",
+          "label": "Door Space",
+          "name": "HOMELUX THEORY 6-Tier Over-Door Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "Scarves, hats and spare totes with nowhere to go."
+            ],
+            [
+              "Why it works:",
+              "Six fabric tiers put small items within reach without taking any shelf space."
+            ],
+            [
+              "Drawback to know:",
+              "Full pockets stick out into the closet, and the hooks need a gap above the door."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Over-Door Organizer",
+              "href": "https://link.amazon/B0eZ7QjCV"
+            }
+          ]
+        },
+        {
+          "id": "vacuum-bags",
+          "num": "04",
+          "label": "Holiday Pack-Away",
+          "name": "ETENWOLF 20-Combo Vacuum Storage Bags",
+          "facts": [
+            [
+              "Best for:",
+              "Bulky bedding and seasonal clothes you only need part of the year."
+            ],
+            [
+              "Why it works:",
+              "20 mixed-size bags plus a wireless pump. Group items first, then compress them flat."
+            ],
+            [
+              "Drawback to know:",
+              "Getting one item out means resealing the bag. Check garment care labels before compressing."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Vacuum Bag Set",
+              "href": "https://link.amazon/B00Ha77Wd"
+            }
+          ]
+        },
+        {
+          "id": "pantry-door",
+          "num": "05",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Freexployer 8-Tier Pantry Door Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "Small kitchens with no pantry, or a pantry that's already full."
+            ],
+            [
+              "Why it works:",
+              "Eight adjustable baskets give you a tall column of shelving (about 72.6\" H x 17.1\" W x 5.1\" D) without using a cabinet."
+            ],
+            [
+              "Drawback to know:",
+              "It's about 5 inches deep, so check that your door still closes once it's loaded."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Pantry Door Organizer",
+              "href": "https://link.amazon/B0fmQHO7G"
+            }
+          ]
+        },
+        {
+          "id": "containers",
+          "num": "06",
+          "label": "Pantry Staple",
+          "name": "Vtopmart Airtight Food Storage Containers, 24 Pieces",
+          "facts": [
+            [
+              "Best for:",
+              "Cereal, pasta, flour, rice and snacks living in half-rolled bags."
+            ],
+            [
+              "Why it works:",
+              "Uniform, stackable containers turn a messy shelf into neat rows, and clear sides show when you're running low."
+            ],
+            [
+              "Drawback to know:",
+              "24 pieces is a lot for a tiny kitchen. Decant only what you use weekly."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Container Set",
+              "href": "https://link.amazon/B00WDcma9"
+            }
+          ]
+        },
+        {
+          "id": "under-sink",
+          "num": "07",
+          "label": "Space Saver",
+          "name": "Kitstorack L-Shaped 2-Tier Pull-Out Under-Sink Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "Sprays, sponges and soap refills crowded around the drain pipe."
+            ],
+            [
+              "Why it works:",
+              "The L shape wraps around plumbing, with two sliding tiers in each unit (about 11.8\" W x 15.9\" D)."
+            ],
+            [
+              "Drawback to know:",
+              "Measure between your pipes and the cabinet frame first. Adhesive pads may leave residue in a rental."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Under-Sink Organizer",
+              "href": "https://link.amazon/B0czbT6r4"
+            }
+          ]
+        },
+        {
+          "id": "cabinet-shelves",
+          "num": "08",
+          "label": "Double the Shelf",
+          "name": "X-cosrack Expandable Cabinet Shelves, Set of 2",
+          "facts": [
+            [
+              "Best for:",
+              "Plates, bowls, mugs and cans stacked too high to reach."
+            ],
+            [
+              "Why it works:",
+              "Each shelf expands to fit the cabinet width and the two can stack, so one shelf becomes two or three without tools."
+            ],
+            [
+              "Drawback to know:",
+              "Measure inside width and height. A riser that's too tall makes the top layer hard to reach."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check the Cabinet Shelves",
+              "href": "https://link.amazon/B08tHcYtl"
+            }
+          ]
+        },
+        {
+          "id": "over-toilet",
+          "num": "09",
+          "label": "Top Pick",
+          "top": true,
+          "name": "UTEX Over-the-Toilet Storage Cabinet",
+          "facts": [
+            [
+              "Best for:",
+              "Bathrooms with a low water valve."
+            ],
+            [
+              "Why it works:",
+              "An adjustable bottom crossbar works around different tank and pipe setups, with 34 inches of clearance, two doors and adjustable shelves."
+            ],
+            [
+              "Drawback to know:",
+              "At 27 inches wide it needs the most open wall, and it's engineered wood, so wipe up splashes fast."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Adjustable Cabinet",
+              "href": "https://link.amazon/B0fFjgahf"
+            }
+          ]
+        },
+        {
+          "id": "tank-tray",
+          "num": "10",
+          "label": "No-Fit Backup",
+          "name": "Lixple Toilet Tank Tray",
+          "facts": [
+            [
+              "Best for:",
+              "Bathrooms where no tower fits."
+            ],
+            [
+              "Why it works:",
+              "At 13 x 6.5 inches it sits on most tank lids, with mesh rails, rubber feet and no assembly. Comes in 5 colors."
+            ],
+            [
+              "Drawback to know:",
+              "The MDF base isn't waterproof, and you'll move it every time you open the tank."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Pick a Tray Color",
+              "href": "https://link.amazon/B0byphU2L"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "January Reset",
+        "s": "January Reset",
+        "d": "10 no-drill organizing picks for the closet, kitchen and bathroom.",
+        "i": "https://images.unsplash.com/photo-1783094269553-919ffaf8cbae?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "kitchen-countertop-decor": {
+      "eyebrow": "Quick Shop · Kitchen & Dining",
+      "h1": "Kitchen Countertop Decor Quick Shop: 6 Picks That Look Styled and Stay Useful",
+      "lede": "Styled counters that <strong>still work on a Tuesday night</strong>. Every pick here is <strong>pretty and useful</strong>, so nothing just collects dust.",
+      "picks": [
+        {
+          "id": "riser",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "16\" Acacia Wood Riser Pedestal",
+          "facts": [
+            [
+              "Best for:",
+              "Grouping oils, salt and a small plant into one styled spot."
+            ],
+            [
+              "Why it works:",
+              "A riser turns loose bottles into a vignette and makes wiping the counter easier."
+            ],
+            [
+              "Check before you buy:",
+              "Length against the space beside your stove."
+            ],
+            [
+              "Skip it if:",
+              "Your counter is under 18 inches deep."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Wood Riser",
+              "href": "https://www.amazon.com/dp/B0D7HX5D98?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "crock",
+          "num": "02",
+          "label": "Everyday Use",
+          "name": "LE TAUCI Ceramic Utensil Holders (Set of 2)",
+          "facts": [
+            [
+              "Best for:",
+              "Freeing up a drawer and keeping spatulas by the stove."
+            ],
+            [
+              "Why it works:",
+              "Two heavy ceramic crocks split long and short tools. Highly rated by buyers."
+            ],
+            [
+              "Check before you buy:",
+              "Height under your upper cabinets with tools inside."
+            ],
+            [
+              "Skip it if:",
+              "You keep only a few utensils."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Utensil Holders",
+              "href": "https://www.amazon.com/dp/B0CKQNP26P?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "oil",
+          "num": "03",
+          "label": "Matching Pick",
+          "name": "Brighter Barns Glass Olive Oil Dispenser",
+          "facts": [
+            [
+              "Best for:",
+              "Replacing mismatched store bottles on the counter."
+            ],
+            [
+              "Why it works:",
+              "A clear glass bottle with a pour spout looks tidy and refills easily. Also works for syrups."
+            ],
+            [
+              "Check before you buy:",
+              "Capacity and whether the spout comes apart for washing."
+            ],
+            [
+              "Skip it if:",
+              "Your counter gets direct sun all day. Light shortens oil life."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Oil Dispenser",
+              "href": "https://www.amazon.com/dp/B0DYKXNVWJ?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "carafe",
+          "num": "04",
+          "label": "Coffee Corner",
+          "name": "GiNT 51 oz Stainless Thermal Coffee Carafe",
+          "facts": [
+            [
+              "Best for:",
+              "Keeping a full pot hot for hours without a hot plate."
+            ],
+            [
+              "Why it works:",
+              "Double-walled vacuum steel. It looks clean enough to leave out."
+            ],
+            [
+              "Check before you buy:",
+              "Capacity and lid style."
+            ],
+            [
+              "Skip it if:",
+              "You only brew single cups."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Thermal Carafe",
+              "href": "https://link.amazon/B0hpnksRv"
+            }
+          ]
+        },
+        {
+          "id": "candles",
+          "num": "05",
+          "label": "Warm Accent",
+          "name": "HUEFP Gold Taper Candle Holders (6 Pack)",
+          "facts": [
+            [
+              "Best for:",
+              "A dinner-ready counter or island centerpiece."
+            ],
+            [
+              "Why it works:",
+              "Mixed heights in gold add warmth next to wood and ceramic."
+            ],
+            [
+              "Check before you buy:",
+              "Candle fit and how far they sit from the stove."
+            ],
+            [
+              "Skip it if:",
+              "Your counter is mostly prep space."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Gold Holders",
+              "href": "https://link.amazon/B0asOYuIi"
+            }
+          ]
+        },
+        {
+          "id": "mats",
+          "num": "06",
+          "label": "Comfort Pick",
+          "name": "Arenarug Cushioned Kitchen Mats (2 Pcs)",
+          "facts": [
+            [
+              "Best for:",
+              "Sink and stove standing spots."
+            ],
+            [
+              "Why it works:",
+              "Anti-fatigue cushioning in decorative prints, so comfort and style come in one buy."
+            ],
+            [
+              "Check before you buy:",
+              "Mat sizes against your floor and pattern colors."
+            ],
+            [
+              "Skip it if:",
+              "Your kitchen door swings over the mat spot."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Kitchen Mats",
+              "href": "https://www.amazon.com/dp/B0FMFL8KLK?tag=conradotropaj-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Kitchen Countertop Decor",
+        "s": "Kitchen & Dining",
+        "d": "6 counter picks that look styled and stay useful.",
+        "i": "https://images.unsplash.com/photo-1556909211-36987daf7b4d?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "moody-bedroom": {
+      "eyebrow": "Quick Shop · Bedroom",
+      "h1": "Romantic Moody Bedroom Quick Shop: 6 Picks for a Candlelit, Renter-Friendly Glow",
+      "lede": "Get the <strong>dark, romantic, candlelit look</strong> without touching your walls. Start with <strong>light and texture</strong>, then tap through to Amazon.",
+      "picks": [
+        {
+          "id": "bow-holders",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Nacidooka Bow Taper Candle Holders (Set of 2)",
+          "facts": [
+            [
+              "Best for:",
+              "A nightstand or dresser that needs one romantic focal point."
+            ],
+            [
+              "Why it works:",
+              "Two heights with a handmade metal bow detail, in gold or black. A weighted base with a felt pad helps prevent tipping."
+            ],
+            [
+              "Check before you buy:",
+              "Taper diameter fit and the finish you want."
+            ],
+            [
+              "Skip it if:",
+              "You prefer a clean, minimal look with no ornament."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Bow Candle Holders",
+              "href": "https://link.amazon/B0hdWn4Fg"
+            }
+          ]
+        },
+        {
+          "id": "brass-tapers",
+          "num": "02",
+          "label": "Cluster Look",
+          "name": "Apsvwys Brass Gold Taper Holders (Set of 6)",
+          "facts": [
+            [
+              "Best for:",
+              "Grouping candles at different heights on a dresser or windowsill."
+            ],
+            [
+              "Why it works:",
+              "Six holders let you build the layered candle cluster you see in moody bedroom pins."
+            ],
+            [
+              "Check before you buy:",
+              "Heights in the set and whether they hold standard tapers."
+            ],
+            [
+              "Skip it if:",
+              "You only have room for one or two candles."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Brass Taper Set",
+              "href": "https://link.amazon/B0akk81dU"
+            }
+          ]
+        },
+        {
+          "id": "hurricane",
+          "num": "03",
+          "label": "Safer Flame",
+          "name": "Rowfad Hurricane Glass Candle Holders",
+          "facts": [
+            [
+              "Best for:",
+              "Pillar candles near curtains or bedding."
+            ],
+            [
+              "Why it works:",
+              "A glass chimney on a gold metal base keeps the flame enclosed and adds height."
+            ],
+            [
+              "Check before you buy:",
+              "The inner diameter against the pillar candles you own."
+            ],
+            [
+              "Skip it if:",
+              "You will only use flameless candles."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Hurricane Holders",
+              "href": "https://link.amazon/B02OO3OFQ"
+            }
+          ]
+        },
+        {
+          "id": "flameless",
+          "num": "04",
+          "label": "Renter-Safe",
+          "name": "Homemory Real Wax Flameless Taper Candles With Remote",
+          "facts": [
+            [
+              "Best for:",
+              "Renters, pets, kids and anyone who falls asleep with candles on."
+            ],
+            [
+              "Why it works:",
+              "Real-wax LED tapers with a remote and timer give the candle look and flicker with no open flame. Thousands of buyer reviews."
+            ],
+            [
+              "Check before you buy:",
+              "Height (about 9.6 in), battery type and that they fit your holders."
+            ],
+            [
+              "Skip it if:",
+              "You want real wax scent and drips."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Flameless Tapers",
+              "href": "https://www.amazon.com/dp/B08SM1N4NB?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "velvet-duvet",
+          "num": "05",
+          "label": "Biggest Impact",
+          "name": "Olive Green Velvet Duvet Cover Set (Queen)",
+          "facts": [
+            [
+              "Best for:",
+              "Making the whole room read darker without paint."
+            ],
+            [
+              "Why it works:",
+              "The bed is the largest surface in the room. Deep velvet adds color and soft sheen in one swap. 3 pieces with zipper and corner ties."
+            ],
+            [
+              "Check before you buy:",
+              "Size, color in daylight photos and care instructions."
+            ],
+            [
+              "Skip it if:",
+              "You sleep hot. Velvet is warm."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Velvet Duvet",
+              "href": "https://www.amazon.com/dp/B09CT192W1?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "satin",
+          "num": "06",
+          "label": "Finishing Touch",
+          "name": "Blissford Satin Pillowcases With Zipper",
+          "facts": [
+            [
+              "Best for:",
+              "Adding a soft glow and a hotel-like finish to the bed."
+            ],
+            [
+              "Why it works:",
+              "Satin catches candlelight, and the zipper keeps pillows tucked in. This is the Slate Blue color, a soft dark tone."
+            ],
+            [
+              "Check before you buy:",
+              "Pillow size (standard, queen, king) and color."
+            ],
+            [
+              "Skip it if:",
+              "You prefer crisp cotton."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Satin Pillowcases",
+              "href": "https://link.amazon/B0hqPT7SN"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Romantic Moody Bedroom",
+        "s": "Bedroom",
+        "d": "6 picks for a candlelit, renter-friendly bedroom.",
+        "i": "https://images.unsplash.com/photo-1694068907461-d41001a74a9e?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "small-apartment": {
+      "eyebrow": "Quick Shop · Cozy Living",
+      "h1": "Small Apartment Aesthetic Quick Shop: 5 Picks for a Cozy, Grown-Up Space",
+      "lede": "A <strong>warm, put-together apartment</strong> on a renter budget. These five pieces add <strong>light, softness and hidden storage</strong>.",
+      "picks": [
+        {
+          "id": "rug",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "HOMFINE Washable Modern Area Rug",
+          "facts": [
+            [
+              "Best for:",
+              "Defining a living area in a studio or open room."
+            ],
+            [
+              "Why it works:",
+              "Machine-washable with geometric styles in several sizes."
+            ],
+            [
+              "Check before you buy:",
+              "Size (front legs of the sofa should sit on it) and washer capacity."
+            ],
+            [
+              "Skip it if:",
+              "You need a thick, plush pile."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Washable Rug",
+              "href": "https://link.amazon/B061YWQcU"
+            }
+          ]
+        },
+        {
+          "id": "throw",
+          "num": "02",
+          "label": "Cozy Layer",
+          "name": "HOMFINE Fluffy Faux Fur Throw",
+          "facts": [
+            [
+              "Best for:",
+              "Making a plain sofa or bed look styled."
+            ],
+            [
+              "Why it works:",
+              "Bubble texture adds softness in one easy layer."
+            ],
+            [
+              "Check before you buy:",
+              "Color and size (50x60 and up)."
+            ],
+            [
+              "Skip it if:",
+              "You prefer flat-weave throws."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Faux Fur Throw",
+              "href": "https://link.amazon/B0eMedDbS"
+            }
+          ]
+        },
+        {
+          "id": "baskets",
+          "num": "03",
+          "label": "Hidden Storage",
+          "name": "HAKELPOK Foldable Wicker Cube Baskets (4 Pack)",
+          "facts": [
+            [
+              "Best for:",
+              "Cube shelves full of visible clutter."
+            ],
+            [
+              "Why it works:",
+              "Warm wicker texture hides cables, mail and remotes. They fold flat when not in use."
+            ],
+            [
+              "Check before you buy:",
+              "Your cube size (these are 12 in)."
+            ],
+            [
+              "Skip it if:",
+              "Your shelves are 11 in or less."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Cube Baskets",
+              "href": "https://link.amazon/B06wqzFOM"
+            }
+          ]
+        },
+        {
+          "id": "sconces",
+          "num": "04",
+          "label": "No Wiring",
+          "name": "Dimmable Plug-In Wall Sconces (Set of 2)",
+          "facts": [
+            [
+              "Best for:",
+              "Dark corners and bedside light without a hardwired fixture."
+            ],
+            [
+              "Why it works:",
+              "Fabric shades with a plug-in cord and dimmer give soft, layered light."
+            ],
+            [
+              "Check before you buy:",
+              "Cord length to your outlet and whether you can use removable hooks."
+            ],
+            [
+              "Skip it if:",
+              "Your lease bans any wall mounting."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Plug-In Sconces",
+              "href": "https://www.amazon.com/dp/B09NVN4R6F?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "num": "05",
+          "label": "Space Trick",
+          "name": "DUMOS Arched Full-Length Mirror With Stand",
+          "facts": [
+            [
+              "Best for:",
+              "Bouncing light around a small room."
+            ],
+            [
+              "Why it works:",
+              "Freestanding, so there is no drilling. The arch reads more high-end than a rectangle."
+            ],
+            [
+              "Check before you buy:",
+              "Height and the floor space the stand needs."
+            ],
+            [
+              "Skip it if:",
+              "You have no free wall or corner."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Arched Mirror",
+              "href": "https://www.amazon.com/dp/B0HLDTP82H?tag=conradotropaj-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Small Apartment Aesthetic",
+        "s": "Cozy Living",
+        "d": "5 picks for light, softness and hidden storage.",
+        "i": "https://images.unsplash.com/photo-1502672023488-70e25813eb80?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "small-bathroom": {
+      "eyebrow": "Quick Shop · Organization & Storage",
+      "h1": "Small Bathroom Organization Quick Shop: 6 No-Drill Picks for Renters",
+      "lede": "More storage and a <strong>softer, finished look</strong> in a tiny bathroom, with <strong>no drilling</strong>. Start with storage, then swap the textiles.",
+      "picks": [
+        {
+          "id": "over-toilet",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Holjbbskn 3-Tier Over-the-Toilet Storage",
+          "facts": [
+            [
+              "Best for:",
+              "Bathrooms with a pedestal sink and zero cabinet space."
+            ],
+            [
+              "Why it works:",
+              "Three stainless shelves use the wall above the toilet with no screws in the wall."
+            ],
+            [
+              "Check before you buy:",
+              "Toilet width and tank height against the rack dimensions."
+            ],
+            [
+              "Skip it if:",
+              "A window or vent sits right above your toilet."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Over-Toilet Rack",
+              "href": "https://link.amazon/B0gppfa6s"
+            }
+          ]
+        },
+        {
+          "id": "tp-basket",
+          "num": "02",
+          "label": "Quick Fix",
+          "name": "Lixple Toilet Paper Basket",
+          "facts": [
+            [
+              "Best for:",
+              "Spare rolls and a small candle on the tank lid."
+            ],
+            [
+              "Why it works:",
+              "A tank-top tray and basket in one keeps spares in reach and tidy."
+            ],
+            [
+              "Check before you buy:",
+              "Tank lid depth and color option (black or brown gold)."
+            ],
+            [
+              "Skip it if:",
+              "You store spares under the sink."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the TP Basket",
+              "href": "https://link.amazon/B02B5GwGN"
+            }
+          ]
+        },
+        {
+          "id": "rug-set",
+          "num": "03",
+          "label": "Matching Set",
+          "name": "Findosom Bathroom Rug Sets (3 or 5 Piece)",
+          "facts": [
+            [
+              "Best for:",
+              "A matching look for the tub, toilet and sink."
+            ],
+            [
+              "Why it works:",
+              "Absorbent, non-slip sets in several sizes and seasonal prints."
+            ],
+            [
+              "Check before you buy:",
+              "Piece sizes and washing instructions."
+            ],
+            [
+              "Skip it if:",
+              "You prefer one large rug."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Rug Sets",
+              "href": "https://link.amazon/B04wdYIgt"
+            }
+          ]
+        },
+        {
+          "id": "single-rug",
+          "num": "04",
+          "label": "Bestseller",
+          "name": "Gorilla Grip Bathroom Rug",
+          "facts": [
+            [
+              "Best for:",
+              "One soft, grippy rug by the tub."
+            ],
+            [
+              "Why it works:",
+              "Rubber grip backing and plush shag. A long-running buyer favorite."
+            ],
+            [
+              "Check before you buy:",
+              "Size and color."
+            ],
+            [
+              "Skip it if:",
+              "You want a full matching set."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Bath Rug",
+              "href": "https://link.amazon/B0dEbpucv"
+            }
+          ]
+        },
+        {
+          "id": "boho-curtain",
+          "num": "05",
+          "label": "Easy Refresh",
+          "name": "TURKIO Boho Fabric Shower Curtain",
+          "facts": [
+            [
+              "Best for:",
+              "A light, airy look in a dark bathroom."
+            ],
+            [
+              "Why it works:",
+              "Woven boho texture in white and soft colors. The biggest visual swap for the money."
+            ],
+            [
+              "Check before you buy:",
+              "Width (36 or 72 in) and length."
+            ],
+            [
+              "Skip it if:",
+              "You need an extra-long curtain."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Boho Curtain",
+              "href": "https://www.amazon.com/dp/B0CXPMJFGB?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "ruffle-curtain",
+          "num": "06",
+          "label": "Farmhouse Look",
+          "name": "Seasonwood Ruffle Shower Curtain",
+          "facts": [
+            [
+              "Best for:",
+              "A soft farmhouse or cottage bathroom."
+            ],
+            [
+              "Why it works:",
+              "Ruffled fabric with button details in black, white or beige."
+            ],
+            [
+              "Check before you buy:",
+              "Color and size options."
+            ],
+            [
+              "Skip it if:",
+              "You prefer a clean, flat curtain."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Ruffle Curtain",
+              "href": "https://www.amazon.com/dp/B0C773ZS2D?tag=conradotropaj-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Small Bathroom Organization",
+        "s": "Organization",
+        "d": "6 no-drill storage and refresh picks for renters.",
+        "i": "https://images.unsplash.com/photo-1696987007764-7f8b85dd3033?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "spring-bedding": {
+      "eyebrow": "Quick Shop · Bedroom",
+      "h1": "Spring Bedding Quick Shop: 6 Picks for a Light, Fresh Bed",
+      "lede": "Swap heavy winter layers for <strong>breathable, light bedding</strong>. Mix one <strong>splurge</strong> with easy budget layers.",
+      "picks": [
+        {
+          "id": "linen-duvet",
+          "num": "01",
+          "label": "Splurge",
+          "top": true,
+          "name": "SONORO KATE 100% French Linen Duvet Cover Set",
+          "facts": [
+            [
+              "Best for:",
+              "The relaxed, rumpled linen look that pins love."
+            ],
+            [
+              "Why it works:",
+              "Pure French linen breathes well and softens with every wash."
+            ],
+            [
+              "Check before you buy:",
+              "Size, color and that you are fine with natural wrinkles."
+            ],
+            [
+              "Skip it if:",
+              "You want a crisp, smooth bed."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Linen Duvet",
+              "href": "https://www.amazon.com/dp/B0DRFMCH7T?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "cotton-duvet",
+          "num": "02",
+          "label": "Budget Pick",
+          "name": "MooMee Washed Cotton Duvet Cover Set",
+          "facts": [
+            [
+              "Best for:",
+              "The linen look at a lower price."
+            ],
+            [
+              "Why it works:",
+              "Washed cotton with a soft, lived-in texture and thousands of reviews."
+            ],
+            [
+              "Check before you buy:",
+              "Size and color."
+            ],
+            [
+              "Skip it if:",
+              "You want real linen fiber."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Cotton Duvet",
+              "href": "https://www.amazon.com/dp/B07QK9CTXR?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "quilt",
+          "num": "03",
+          "label": "Pattern Pick",
+          "name": "Sage Green Floral Quilt Set (Queen)",
+          "facts": [
+            [
+              "Best for:",
+              "A spring color without replacing everything."
+            ],
+            [
+              "Why it works:",
+              "A lightweight 3-piece quilt in sage florals, reversible for two looks."
+            ],
+            [
+              "Check before you buy:",
+              "Size and drop over the bed sides."
+            ],
+            [
+              "Skip it if:",
+              "You prefer solid colors."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Floral Quilt",
+              "href": "https://www.amazon.com/dp/B0BPSYQ4TH?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "waffle",
+          "num": "04",
+          "label": "Light Layer",
+          "name": "Bedsure 100% Cotton Waffle Weave Blanket",
+          "facts": [
+            [
+              "Best for:",
+              "Cool spring nights when a comforter is too much."
+            ],
+            [
+              "Why it works:",
+              "Breathable waffle texture adds depth at the foot of the bed."
+            ],
+            [
+              "Check before you buy:",
+              "Size and color."
+            ],
+            [
+              "Skip it if:",
+              "You run cold."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Waffle Blanket",
+              "href": "https://www.amazon.com/dp/B07MHM248Q?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "sheets",
+          "num": "05",
+          "label": "Foundation",
+          "name": "Organic Cotton Percale Sheet Set",
+          "facts": [
+            [
+              "Best for:",
+              "Hot sleepers who like a cool, crisp feel."
+            ],
+            [
+              "Why it works:",
+              "Percale weave stays breathable. Tens of thousands of reviews."
+            ],
+            [
+              "Check before you buy:",
+              "Mattress depth against pocket depth."
+            ],
+            [
+              "Skip it if:",
+              "You prefer silky sateen."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Percale Sheets",
+              "href": "https://www.amazon.com/dp/B07RY59C3W?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "shams",
+          "num": "06",
+          "label": "Finishing Touch",
+          "name": "ATLINIA 100% Flax Linen Pillow Shams",
+          "facts": [
+            [
+              "Best for:",
+              "Adding linen texture without buying a full set."
+            ],
+            [
+              "Why it works:",
+              "Pure flax linen in grey, rust and other easy spring colors."
+            ],
+            [
+              "Check before you buy:",
+              "Pillow size and color."
+            ],
+            [
+              "Skip it if:",
+              "You already went all-in on the linen duvet."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Linen Shams",
+              "href": "https://www.amazon.com/dp/B094MZ8LP4?tag=conradotropaj-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Spring Bedding",
+        "s": "Bedroom",
+        "d": "6 breathable bedding picks, from splurge to budget.",
+        "i": "https://images.unsplash.com/photo-1606796913825-2b02883605e9?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "spring-decor": {
+      "eyebrow": "Quick Shop · Home Decor",
+      "h1": "Spring Decor Quick Shop: 6 Easy Swaps to Freshen Your Home",
+      "lede": "A <strong>fresh spring look in an afternoon</strong>. These swaps are <strong>easy to store</strong> and come out again every year.",
+      "picks": [
+        {
+          "id": "tulips",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Real-Touch Faux Tulips (15 Pcs)",
+          "facts": [
+            [
+              "Best for:",
+              "Spring flowers that never droop."
+            ],
+            [
+              "Why it works:",
+              "Latex real-touch petals look convincing up close. Over a thousand reviews."
+            ],
+            [
+              "Check before you buy:",
+              "Color and stem length for your vase."
+            ],
+            [
+              "Skip it if:",
+              "You prefer fresh flowers."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Faux Tulips",
+              "href": "https://www.amazon.com/dp/B08R94QC6H?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "vases",
+          "num": "02",
+          "label": "Styling Pick",
+          "name": "Beige Ceramic Vase Set (3)",
+          "facts": [
+            [
+              "Best for:",
+              "Shelves, mantels and the dining table."
+            ],
+            [
+              "Why it works:",
+              "Three heights in a matte neutral that works year round."
+            ],
+            [
+              "Check before you buy:",
+              "Vase heights and opening size."
+            ],
+            [
+              "Skip it if:",
+              "You want clear glass."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Vase Set",
+              "href": "https://www.amazon.com/dp/B09ZL23DWT?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "wreath",
+          "num": "03",
+          "label": "Front Door",
+          "name": "20\" Eucalyptus Wreath",
+          "facts": [
+            [
+              "Best for:",
+              "A spring-into-summer door."
+            ],
+            [
+              "Why it works:",
+              "Soft green eucalyptus lasts all season. Thousands of reviews."
+            ],
+            [
+              "Check before you buy:",
+              "Size and whether your door gets harsh sun."
+            ],
+            [
+              "Skip it if:",
+              "You want bright flowers."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Eucalyptus Wreath",
+              "href": "https://www.amazon.com/dp/B08QFBHYZC?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "pillows",
+          "num": "04",
+          "label": "Quick Swap",
+          "name": "Floral Daisy Embroidered Pillow Covers",
+          "facts": [
+            [
+              "Best for:",
+              "Swapping winter pillows for spring in minutes."
+            ],
+            [
+              "Why it works:",
+              "Embroidered daisies add texture, not just print."
+            ],
+            [
+              "Check before you buy:",
+              "Insert size (18x18)."
+            ],
+            [
+              "Skip it if:",
+              "Your sofa already has a busy pattern."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Pillow Covers",
+              "href": "https://www.amazon.com/dp/B0FSKTN4HX?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "shower-linen",
+          "num": "05",
+          "label": "Bathroom Refresh",
+          "name": "Seasonwood Linen Shower Curtain",
+          "facts": [
+            [
+              "Best for:",
+              "A calm, neutral spring bathroom."
+            ],
+            [
+              "Why it works:",
+              "Linen-look fabric in extra-long and small sizes."
+            ],
+            [
+              "Check before you buy:",
+              "Size for your tub or stall."
+            ],
+            [
+              "Skip it if:",
+              "You want color."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Linen Curtain",
+              "href": "https://www.amazon.com/dp/B0FMK8SVDK?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "shower-washable",
+          "num": "06",
+          "label": "Easy Care",
+          "name": "TURKIO Machine-Washable Boho Shower Curtain",
+          "facts": [
+            [
+              "Best for:",
+              "Busy bathrooms that need a curtain you can just wash."
+            ],
+            [
+              "Why it works:",
+              "Textured boho fabric that goes straight in the washer."
+            ],
+            [
+              "Check before you buy:",
+              "Size and color."
+            ],
+            [
+              "Skip it if:",
+              "You already picked the linen curtain."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Washable Curtain",
+              "href": "https://www.amazon.com/dp/B0BHS61H1N?tag=conradotropaj-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Spring Decor",
+        "s": "Home Decor",
+        "d": "6 easy spring swaps you can reuse every year.",
+        "i": "https://images.unsplash.com/photo-1613203668578-25318e167595?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "sugar-cookie-latte": {
+      "eyebrow": "Quick Shop · Kitchen &amp; Dining",
+      "h1": "Make Your Sugar Cookie Latte at Home",
+      "lede": "Make a Starbucks-inspired latte in your own kitchen with homemade syrup, strong coffee, and an optional handheld frother.",
+      "picks": [
+        {
+          "id": "almond-extract",
+          "num": "01",
+          "label": "Key Flavor",
+          "top": true,
+          "name": "Almond Extract",
+          "facts": [
+            [
+              "Best for:",
+              "Giving homemade sugar cookie syrup its almond note."
+            ],
+            [
+              "Check before you buy:",
+              "Check whether it’s pure or imitation, and read the allergen label."
+            ],
+            [
+              "Honest drawback:",
+              "Too much extract can overpower the syrup."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Make your sugar cookie syrup →",
+              "href": "https://link.amazon/B0iUg3ZZu",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "pump-bottle",
+          "num": "02",
+          "label": "Pour Helper",
+          "name": "Glass Pump Bottle",
+          "facts": [
+            [
+              "Best for:",
+              "Dispensing homemade syrup for repeat lattes."
+            ],
+            [
+              "Check before you buy:",
+              "Check the capacity, cleaning instructions, and fit where you’ll store it."
+            ],
+            [
+              "Honest drawback:",
+              "The pump adds another piece to clean between batches."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set up your syrup bottle →",
+              "href": "https://link.amazon/B0cpDB0R6",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "coffee",
+          "num": "03",
+          "label": "Strong Base",
+          "name": "Light-Roast Coffee",
+          "facts": [
+            [
+              "Best for:",
+              "Making a strong base with the coffee brewer you already own."
+            ],
+            [
+              "Check before you buy:",
+              "Choose whole bean or a grind that suits your brewing method."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Brew your latte base →",
+              "href": "https://link.amazon/B0hve0dB4",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "sprinkles",
+          "num": "04",
+          "label": "Festive Topping",
+          "name": "Sprinkles",
+          "facts": [
+            [
+              "Best for:",
+              "Finishing hot or iced lattes with a festive topping."
+            ],
+            [
+              "Check before you buy:",
+              "Check the ingredient label and package size."
+            ],
+            [
+              "Honest drawback:",
+              "Some sprinkles bleed color on foam, so add them just before serving."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Finish your latte with sprinkles →",
+              "href": "https://link.amazon/B0cKV8SXi",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "oat-milk",
+          "num": "05",
+          "label": "Dairy-Free",
+          "name": "Barista Oat Milk",
+          "facts": [
+            [
+              "Best for:",
+              "Making the oat-milk version of the latte."
+            ],
+            [
+              "Check before you buy:",
+              "Confirm it’s the barista version and check the ingredients and added sugar."
+            ],
+            [
+              "Honest drawback:",
+              "Foam texture can vary by brand."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Make your latte with oat milk →",
+              "href": "https://link.amazon/B00hZk0MR",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "frother",
+          "num": "06",
+          "label": "No Wand Needed",
+          "name": "AirChef Handheld Milk Frother",
+          "facts": [
+            [
+              "Best for:",
+              "Making milk foam without an espresso machine’s steam wand."
+            ],
+            [
+              "Check before you buy:",
+              "Check how it’s powered, what’s included, and how to clean the whisk."
+            ],
+            [
+              "Honest drawback:",
+              "The frother creates foam. For a hot latte, heat the milk separately."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Froth your milk at home →",
+              "href": "https://link.amazon/B0gVKmm5S",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Sugar Cookie Latte",
+        "s": "Kitchen & Dining",
+        "d": "Make a Starbucks-inspired latte in your own kitchen with homemade syrup, strong coffee, and an optional handheld frother.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgHwb_XnmWy5KD36uopO9Bf2GUDUtOOlGlbt2YoIUWEzo8rYmZMTniW7gNULZIDIsM8wwY5lNLU0W1UwuD1DybqaYaMsYLeC-vNjsvvDPJxJuyw9V39qf8_Qx704afr944vLVVY3rp2i0epTj0JofLjnE5q8aB9aMK4dAXjUBTTF5EvMJP_B01T_tdsLVT/s1600-rw/2398.png"
+      }
+    },
+    "two-season-coffee-bar": {
+      "eyebrow": "Quick Shop · Kitchen &amp; Dining",
+      "h1": "Two-Season Coffee Bar Quick Shop: 4 Picks for Cocoa and Coffee",
+      "lede": "Set up one corner for hot cocoa in December, then swap in your coffee gear in January. Start with the pieces that fit your space.",
+      "picks": [
+        {
+          "id": "organizer",
+          "num": "01",
+          "label": "Small Counter",
+          "top": true,
+          "name": "BeeCoAoo 2-Tier Coffee Station Organizer",
+          "facts": [
+            [
+              "Best for:",
+              "A small counter where mugs and toppings compete for space."
+            ],
+            [
+              "How to use it twice:",
+              "Stack cocoa mugs and toppings in December. Use the tiers for mugs, pods or coffee tools in January."
+            ],
+            [
+              "Check before you buy:",
+              "Check its footprint and the clearance under your upper cabinets."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "View on Amazon",
+              "href": "https://link.amazon/B02bk7aTj",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "carafe",
+          "num": "02",
+          "label": "Serve and Brew",
+          "name": "GiNT 51 oz Stainless Steel Thermal Coffee Carafe",
+          "facts": [
+            [
+              "Best for:",
+              "Serving cocoa or brewed coffee from one container."
+            ],
+            [
+              "How to use it twice:",
+              "Serve a batch of cocoa in December and use it for brewed coffee in January."
+            ],
+            [
+              "Check before you buy:",
+              "Check the capacity against your usual batch size and follow the listing’s care instructions."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "View on Amazon",
+              "href": "https://link.amazon/B05cTc1WA",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "syrup-rack",
+          "num": "03",
+          "label": "Toppings and Syrups",
+          "name": "YUHFERA 3-Tier Syrup Rack with K-Cup Drawer",
+          "facts": [
+            [
+              "Best for:",
+              "Giving toppings, syrups or coffee pods their own spot."
+            ],
+            [
+              "How to use it twice:",
+              "Use the tiers as a cocoa topping tower, then switch to coffee syrups and use the drawer for K-Cups."
+            ],
+            [
+              "Check before you buy:",
+              "Check the shelf clearance against the height of your bottles or jars."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "View on Amazon",
+              "href": "https://link.amazon/B00VjDD3q",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        },
+        {
+          "id": "cabinet",
+          "num": "04",
+          "label": "Dedicated Station",
+          "name": "ASDHVCCO 31.5-Inch Coffee Bar Cabinet with Charging Station and LED",
+          "facts": [
+            [
+              "Best for:",
+              "A dedicated cocoa or coffee station away from the kitchen counter."
+            ],
+            [
+              "How to use it twice:",
+              "Use the cabinet as a cocoa serving surface in December, then set up your coffee gear there in January."
+            ],
+            [
+              "Check before you buy:",
+              "Measure the floor space and check outlet access and appliance clearance before buying."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "View on Amazon",
+              "href": "https://link.amazon/B0bWQxeqf",
+              "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Two-Season Coffee Bar",
+        "s": "Kitchen & Dining",
+        "d": "4 pieces for a December cocoa bar and a January coffee station.",
+        "i": "https://images.unsplash.com/photo-1577819445935-e773c99f8412?auto=format&fit=crop&w=160&q=80"
+      }
+    },
+    "valentines-porch": {
+      "eyebrow": "Quick Shop · Seasonal & Hosting",
+      "h1": "Valentine's Front Door Quick Shop: 6 Picks for a Sweet Porch",
+      "lede": "A <strong>welcoming Valentine's porch</strong> in one order. Start with the door, then add <strong>one layer at a time</strong>.",
+      "picks": [
+        {
+          "id": "wreath",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "20\" Valentine's Day Wreath",
+          "facts": [
+            [
+              "Best for:",
+              "The front door, the first thing guests see."
+            ],
+            [
+              "Why it works:",
+              "A full 20-inch size reads clearly from the street. Strong buyer ratings."
+            ],
+            [
+              "Check before you buy:",
+              "Door width and whether your storm door closes over it."
+            ],
+            [
+              "Skip it if:",
+              "Your door is fully exposed to rain."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Wreath",
+              "href": "https://www.amazon.com/dp/B0DJ6Q2F2W?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "door-sign",
+          "num": "02",
+          "label": "Budget Pick",
+          "name": "Happy Valentine's Day Welcome Door Sign",
+          "facts": [
+            [
+              "Best for:",
+              "A quick, low-cost door update."
+            ],
+            [
+              "Why it works:",
+              "A 12-inch round sign with over a thousand reviews."
+            ],
+            [
+              "Check before you buy:",
+              "Hanger type and size."
+            ],
+            [
+              "Skip it if:",
+              "You already chose the wreath."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Door Sign",
+              "href": "https://www.amazon.com/dp/B0CLCG31NY?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "porch-sign",
+          "num": "03",
+          "label": "Statement Piece",
+          "name": "Tall Wooden Valentine's Porch Sign",
+          "facts": [
+            [
+              "Best for:",
+              "Filling the space beside the door."
+            ],
+            [
+              "Why it works:",
+              "A tall standing sign that can carry into spring."
+            ],
+            [
+              "Check before you buy:",
+              "Height and whether it needs a stand or lean."
+            ],
+            [
+              "Skip it if:",
+              "Your porch is very narrow."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Porch Sign",
+              "href": "https://www.amazon.com/dp/B0CNRHHNMW?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "doormat",
+          "num": "04",
+          "label": "Grounding Layer",
+          "name": "Calloway Mills Heart Doormat",
+          "facts": [
+            [
+              "Best for:",
+              "Finishing the look at the threshold."
+            ],
+            [
+              "Why it works:",
+              "Classic red heart design in a standard 17 x 29 size."
+            ],
+            [
+              "Check before you buy:",
+              "Door clearance over the mat."
+            ],
+            [
+              "Skip it if:",
+              "You layer rugs and need a bigger base."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Heart Doormat",
+              "href": "https://www.amazon.com/dp/B09B468MYC?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "garland",
+          "num": "05",
+          "label": "Door Frame",
+          "name": "Winlyn Red Heart and Berry Garland",
+          "facts": [
+            [
+              "Best for:",
+              "Framing the door or wrapping a railing."
+            ],
+            [
+              "Why it works:",
+              "Burgundy berries and red hearts read romantic, not childish."
+            ],
+            [
+              "Check before you buy:",
+              "Length (5.2 ft) and how you will hang it without nails."
+            ],
+            [
+              "Skip it if:",
+              "You prefer a minimal look."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Garland",
+              "href": "https://www.amazon.com/dp/B0CMZ9YC95?tag=conradotropaj-20"
+            }
+          ]
+        },
+        {
+          "id": "pillows",
+          "num": "06",
+          "label": "Bench Swap",
+          "name": "ARGOOFG Heart Pillow Covers (18x18)",
+          "facts": [
+            [
+              "Best for:",
+              "A porch bench or entryway chair."
+            ],
+            [
+              "Why it works:",
+              "Covers swap over the inserts you already own."
+            ],
+            [
+              "Check before you buy:",
+              "Insert size and if your porch is covered."
+            ],
+            [
+              "Skip it if:",
+              "Your seating sits in the rain."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "See the Pillow Covers",
+              "href": "https://www.amazon.com/dp/B0FYNYW479?tag=conradotropaj-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Valentine's Front Door",
+        "s": "Seasonal & Hosting",
+        "d": "6 picks for a sweet, nail-free front porch.",
+        "i": "https://images.unsplash.com/photo-1649868147300-2354e1d9989f?auto=format&fit=crop&w=160&q=75"
+      }
+    },
+    "home": {
+      "picks": [
+        {
+          "id": "t-caddy",
+          "icon": "basket",
+          "win": "Wipe your whole counter in one lift",
+          "label": "Coffee Bar",
+          "name": "Coffee Bar Caddy",
+          "facts": [
+            [
+              "Best for:",
+              "Cups, lids and sweeteners that are spread across the counter."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Clear your counter",
+              "href": "https://link.amazon/B011RpEjx"
+            }
+          ],
+          "more": {
+            "text": "See all Coffee Bar picks ›",
+            "href": "/coffee-bar/"
+          },
+          "inline_facts": true
+        },
+        {
+          "id": "t-bella",
+          "icon": "pot",
+          "win": "Warm cocoa on tap for your guests",
+          "label": "Hot Cocoa Bar",
+          "name": "bella 1.5-Quart Slow Cooker",
+          "facts": [
+            [
+              "Best for:",
+              "Hosting 4 or fewer guests."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Keep your cocoa warm",
+              "href": "https://link.amazon/B0aJaOJ8v"
+            }
+          ],
+          "more": {
+            "text": "See all Hot Cocoa Bar picks ›",
+            "href": "/hot-cocoa-bar/"
+          },
+          "inline_facts": true
+        },
+        {
+          "id": "t-bows",
+          "icon": "ribbon",
+          "win": "A festive kitchen without drilling a hole",
+          "label": "Christmas Kitchen",
+          "name": "Velvet Christmas Bows With Wired Tails",
+          "facts": [
+            [
+              "Best for:",
+              "Cabinets with handles you can tie bows around."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Dress up your cabinets",
+              "href": "https://link.amazon/B06P4aUxV"
+            }
+          ],
+          "more": {
+            "text": "See all Christmas Kitchen picks ›",
+            "href": "/christmas-kitchen/"
+          },
+          "inline_facts": true
+        },
+        {
+          "id": "t-hangers",
+          "icon": "coat",
+          "win": "More room on your closet rail",
+          "label": "January Reset",
+          "name": "Amazon Basics Slim Velvet Hangers",
+          "facts": [
+            [
+              "Best for:",
+              "Swapping bulky hangers for more rail space."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Free up your closet",
+              "href": "https://link.amazon/B0cGZmUBL"
+            }
+          ],
+          "more": {
+            "text": "See all January Reset picks ›",
+            "href": "/january-reset/"
+          },
+          "inline_facts": true
+        },
+        {
+          "id": "t-over-toilet",
+          "icon": "toilet",
+          "win": "Bathroom storage where you had none",
+          "label": "Small Bathroom",
+          "name": "Holjbbskn 3-Tier Over-the-Toilet Storage",
+          "facts": [
+            [
+              "Best for:",
+              "Bathrooms with a pedestal sink and zero cabinet space."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Add your extra shelves",
+              "href": "https://link.amazon/B0gppfa6s"
+            }
+          ],
+          "more": {
+            "text": "See all Small Bathroom picks ›",
+            "href": "/small-bathroom/"
+          },
+          "inline_facts": true
+        },
+        {
+          "id": "t-bow-candles",
+          "icon": "candle",
+          "win": "A candlelit glow for your nightstand",
+          "label": "Moody Bedroom",
+          "name": "Nacidooka Bow Taper Candle Holders (Set of 2)",
+          "facts": [
+            [
+              "Best for:",
+              "A nightstand or dresser that needs one romantic focal point."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light up your nightstand",
+              "href": "https://link.amazon/B0hdWn4Fg"
+            }
+          ],
+          "more": {
+            "text": "See all Moody Bedroom picks ›",
+            "href": "/moody-bedroom/"
+          },
+          "inline_facts": true
+        }
+      ]
+    }
+  }
+}
