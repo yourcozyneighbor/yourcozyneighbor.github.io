@@ -296,3 +296,8 @@ p{margin:0 0 14px}
   .home-hero .ctas{flex-wrap:nowrap}
   .home-hero .ctas .btn{flex:1;padding:11px 10px;font-size:14.5px}
 }
+/* labels are soft chips; the Amazon buttons are the only bold color on a pick */
+.product.is-tile .tag{background:rgba(255,253,249,.94);color:var(--brown);border:1px solid var(--line);box-shadow:0 1px 3px rgba(47,42,37,.08)}
+.product.is-tile .tag.top{color:var(--amber);border-color:var(--amber)}
+.product.is-tile .btns .btn:not(.alt),.sticky.is-one .btn{background:var(--amber);box-shadow:0 3px 10px rgba(184,90,18,.25)}
+.product.is-tile .btns .btn:not(.alt):hover,.sticky.is-one .btn:hover{filter:brightness(1.07)}
