@@ -408,6 +408,9 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   var main = document.querySelector('main.content');
   if (!main || !main.querySelector('.products')) return;
   var isShop = !!main.querySelector(':scope > .hero');
+  function whereTo(href) {
+    return /amazon\.|amzn\.to|link\.amazon/.test(href) ? 'Opens on Amazon' : "Opens on the brand's site";
+  }
   if (isShop) document.body.classList.add('is-shop');
 
   // 1. Short disclosure, full text in a fold-out.
@@ -447,11 +450,11 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
       h3.classList.add('pname');
     }
     var row = body.querySelector('.btns');
-    var amz = row && row.querySelector('a[href*="amazon"], a[href*="amzn"]');
-    if (amz && !body.querySelector('.via')) {
+    var out = row && row.querySelector('a[href^="http"]');
+    if (out && !body.querySelector('.via')) {
       var v = document.createElement('p');
       v.className = 'via';
-      v.textContent = 'Opens on Amazon';
+      v.textContent = whereTo(out.href);
       row.insertAdjacentElement('afterend', v);
     }
     var ml = p.querySelector(':scope > .more-link');
@@ -505,8 +508,8 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     a.href = topBtn.href;
     a.rel = topBtn.rel || 'sponsored nofollow noopener';
     a.target = '_blank';
-    a.innerHTML = '<span>' + topBtn.textContent.trim() + '</span><small>Top pick · Opens on Amazon</small>';
-    if (t) a.setAttribute('aria-label', topBtn.textContent.trim() + ': ' + t.textContent.trim() + ' (opens on Amazon)');
+    a.innerHTML = '<span>' + topBtn.textContent.trim() + '</span><small>Top pick · ' + whereTo(topBtn.href) + '</small>';
+    if (t) a.setAttribute('aria-label', topBtn.textContent.trim() + ': ' + t.textContent.trim() + ' (' + whereTo(topBtn.href).toLowerCase() + ')');
     sticky.appendChild(a);
     sticky.classList.add('is-one');
   }
