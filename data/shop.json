@@ -3489,6 +3489,404 @@
         "i": "https://images.unsplash.com/photo-1792979789223-b4d407f1ddf6?auto=format&fit=crop&w=160&q=75"
       }
     },
+    "renter-smart-home": {
+      "eyebrow": "Renter Smart Home Quick Shop · 12 Picks",
+      "h1": "Your Smarter Rental, No Drill Required",
+      "lede": "The plug-in picks from my <a href=\"https://www.yourcozyneighbor.com/2026/10/no-drill-renter-smart-home-under-100.html\" rel=\"noopener\" target=\"_blank\">no-drill renter smart home</a> guide and the <a href=\"https://www.yourcozyneighbor.com/2026/09/hub-free-smart-kitchen-appliances.html\" rel=\"noopener\" target=\"_blank\">hub-free smart kitchen</a> roundup. Start with one lamp, then add only what solves a real daily annoyance.",
+      "search": {
+        "n": "Renter Smart Home",
+        "s": "Cozy Living",
+        "d": "12 no-drill smart plugs, lights, sensors and kitchen helpers.",
+        "i": "https://images.unsplash.com/photo-1794259917072-2fcc07f1ba93?auto=format&fit=crop&w=160&q=75"
+      },
+      "picks": [
+        {
+          "id": "smart-plugs",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Kasa Smart Plug Ultra Mini",
+          "icon": "plug",
+          "facts": [
+            [
+              "Best for:",
+              "A table or floor lamp you want on at dusk and off at bedtime."
+            ],
+            [
+              "Why it works:",
+              "It sits between the outlet and the lamp, so nothing gets rewired and nothing gets mounted. When you move, it comes out of the wall with you."
+            ],
+            [
+              "Check before you buy:",
+              "The plug's electrical rating, that your router has a 2.4 GHz network, and how many come in the pack."
+            ],
+            [
+              "Skip it if:",
+              "You want to control heaters or other high-draw appliances. Check the rating and the appliance manual first."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Schedule your favorite lamp",
+              "href": "https://www.amazon.com/dp/B091FXQQMQ?tag=ycnblog-20"
+            }
+          ],
+          "win": "Put your lamp on a schedule tonight"
+        },
+        {
+          "id": "smart-bulbs",
+          "num": "02",
+          "label": "Easy Win",
+          "name": "Kasa Smart Light Bulbs",
+          "icon": "bulb",
+          "facts": [
+            [
+              "Best for:",
+              "Lamps you already love, in a bedroom or living room."
+            ],
+            [
+              "Why it works:",
+              "Screw them into a compatible lamp and set brightness or a wind-down schedule from your phone. Put the old bulbs in a drawer for move-out day."
+            ],
+            [
+              "Check before you buy:",
+              "Socket size, bulb size against the lampshade, and whether you want dimming or color."
+            ],
+            [
+              "Skip it if:",
+              "The lamp sits on a wall switch people flip off. The bulb needs power to listen."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Soften your evening lamps",
+              "href": "https://www.amazon.com/dp/B08TB6VXFL?tag=ycnblog-20"
+            }
+          ],
+          "win": "Warm evening light from lamps you own"
+        },
+        {
+          "id": "robot-vacuum",
+          "num": "03",
+          "label": "Big Time Saver",
+          "name": "Roborock Robot Vacuum",
+          "icon": "cyclone",
+          "facts": [
+            [
+              "Best for:",
+              "Pet hair and crumbs on hard floors and low rugs."
+            ],
+            [
+              "Why it works:",
+              "It runs on a schedule while you're at work, so the daily sweep stops being your job. Room maps let you skip spaces from your phone."
+            ],
+            [
+              "Check before you buy:",
+              "Whether this listing includes a self-empty base, the base's footprint near an outlet, and the cost of replacement bags or filters."
+            ],
+            [
+              "Skip it if:",
+              "Your floors stay covered in cords, toys or thick shag rugs."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Hand off your daily sweep",
+              "href": "https://www.amazon.com/dp/B0GTLY9Z1K?tag=ycnblog-20"
+            }
+          ],
+          "win": "Floors handled while you're out"
+        },
+        {
+          "id": "light-strip",
+          "num": "04",
+          "label": "Ambient Glow",
+          "name": "Kasa Smart LED Light Strip",
+          "icon": "sparkles",
+          "facts": [
+            [
+              "Best for:",
+              "Under a cabinet, behind a TV or along a bookshelf."
+            ],
+            [
+              "Why it works:",
+              "It adds light where a renter can't add a fixture, and it runs off a plug-in power supply."
+            ],
+            [
+              "Check before you buy:",
+              "Strip length, where the power cord will reach, and how the adhesive behaves on your surface."
+            ],
+            [
+              "Skip it if:",
+              "Your only spot is freshly painted drywall. Test the adhesive somewhere hidden first."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light up your shelf",
+              "href": "https://www.amazon.com/dp/B09BG9B2JQ?tag=ycnblog-20"
+            }
+          ],
+          "win": "A soft glow under your shelves"
+        },
+        {
+          "id": "smart-display",
+          "num": "05",
+          "label": "Hands-Free",
+          "name": "Amazon Echo Show 5",
+          "icon": "file-box",
+          "facts": [
+            [
+              "Best for:",
+              "Recipe followers and anyone who juggles more than one kitchen timer."
+            ],
+            [
+              "Why it works:",
+              "Ask for a timer or a conversion with flour on your hands, and glance at the screen instead of scrolling your phone."
+            ],
+            [
+              "Check before you buy:",
+              "Counter space near an outlet, the privacy and microphone settings, and how loud your range hood runs."
+            ],
+            [
+              "Skip it if:",
+              "You mostly cook from memory and a phone stand already does the job."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Free up your messy hands",
+              "href": "https://www.amazon.com/dp/B09B2SBHQK?tag=ycnblog-20"
+            }
+          ],
+          "win": "Timers and recipes without touching your phone"
+        },
+        {
+          "id": "echo-dot",
+          "num": "06",
+          "label": "Voice Add-On",
+          "name": "Amazon Echo Dot Max",
+          "icon": "gear",
+          "facts": [
+            [
+              "Best for:",
+              "Turning plugs and bulbs on or off by voice after they're set up."
+            ],
+            [
+              "Why it works:",
+              "It sits on a shelf, so there's nothing to mount, and it can run the routines you already built in the app."
+            ],
+            [
+              "Check before you buy:",
+              "That your plugs and bulbs list Alexa support, and the exact model you're getting."
+            ],
+            [
+              "Skip it if:",
+              "Your phone app already does everything you need. Start with a plug and a bulb first."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Add voice to your setup",
+              "href": "https://www.amazon.com/dp/B0D6SZKGT4?tag=ycnblog-20"
+            }
+          ],
+          "win": "Voice control once your basics work"
+        },
+        {
+          "id": "leak-sensors",
+          "num": "07",
+          "label": "Peace of Mind",
+          "name": "YoLink Water Leak Sensor Kit",
+          "icon": "bathtub",
+          "facts": [
+            [
+              "Best for:",
+              "Under the sink, behind the toilet or next to the washer."
+            ],
+            [
+              "Why it works:",
+              "Small sensors sit on the floor where leaks start and send an alert to your phone, so you can call your landlord early."
+            ],
+            [
+              "Check before you buy:",
+              "Whether this bundle includes the YoLink hub it needs, which alerts it sends, and how many sensors are in the box."
+            ],
+            [
+              "Skip it if:",
+              "You don't want another app or hub in your setup."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Guard your floors from leaks",
+              "href": "https://www.amazon.com/dp/B084WYB8PM?tag=ycnblog-20"
+            }
+          ],
+          "win": "An early alert before a leak spreads"
+        },
+        {
+          "id": "multi-cooker",
+          "num": "08",
+          "label": "Dinner Helper",
+          "name": "Wi-Fi Multi-Cooker",
+          "icon": "pot",
+          "facts": [
+            [
+              "Best for:",
+              "Weeknights when you get home at a different time every day."
+            ],
+            [
+              "Why it works:",
+              "App controls let you check the cook or switch to keep-warm when you're running late."
+            ],
+            [
+              "Check before you buy:",
+              "Which functions work from the app, the pot size for your household, and the manufacturer's food-safety guidance for delayed starts."
+            ],
+            [
+              "Skip it if:",
+              "You already own a multi-cooker with a timer that covers your routine."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your dinner from the couch",
+              "href": "https://www.amazon.com/dp/B0863JB424?tag=ycnblog-20"
+            }
+          ],
+          "win": "Dinner that waits on your schedule"
+        },
+        {
+          "id": "probe-thermometer",
+          "num": "09",
+          "label": "No Guessing",
+          "name": "Wireless Multi-Probe Smart Thermometer",
+          "icon": "fondue",
+          "facts": [
+            [
+              "Best for:",
+              "Roasts, chicken and grilling when you're cooking sides at the same time."
+            ],
+            [
+              "Why it works:",
+              "Probes watch the temperature for you and your phone alerts you, so you're not opening the oven to check."
+            ],
+            [
+              "Check before you buy:",
+              "How many probes come in the box, the wireless range, battery or charging needs, and the heat rating."
+            ],
+            [
+              "Skip it if:",
+              "You rarely cook meat, or an instant-read thermometer already does enough."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Stop guessing your roast",
+              "href": "https://www.amazon.com/dp/B08KZR4F23?tag=ycnblog-20"
+            }
+          ],
+          "win": "Know when dinner is done"
+        },
+        {
+          "id": "kitchen-scale",
+          "num": "10",
+          "label": "Baker's Pick",
+          "name": "Etekcity Smart Nutrition Kitchen Scale",
+          "icon": "cutlery",
+          "facts": [
+            [
+              "Best for:",
+              "Bread, baking and meal prep where grams matter."
+            ],
+            [
+              "Why it works:",
+              "Weighing beats cups for consistent results, and the app can log what you measure."
+            ],
+            [
+              "Check before you buy:",
+              "Which features need the app and an account, and the platform size against your mixing bowl."
+            ],
+            [
+              "Skip it if:",
+              "You rarely bake. A basic digital scale covers most of the same job."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Weigh your next bake",
+              "href": "https://www.amazon.com/dp/B09HLZV4H9?tag=ycnblog-20"
+            }
+          ],
+          "win": "Measure your recipes by weight"
+        },
+        {
+          "id": "air-fryer",
+          "num": "11",
+          "label": "Preset Pick",
+          "name": "Smart Air Fryer",
+          "icon": "ice",
+          "facts": [
+            [
+              "Best for:",
+              "New air-fryer users who want a starting point for common foods."
+            ],
+            [
+              "Why it works:",
+              "Presets set the time and temperature so you can start the basket and turn to a side dish."
+            ],
+            [
+              "Check before you buy:",
+              "Basket size, counter depth, and which features actually need Wi-Fi."
+            ],
+            [
+              "Skip it if:",
+              "Your current air fryer works fine. Wi-Fi alone isn't a reason to replace it."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Speed up your weeknights",
+              "href": "https://www.amazon.com/dp/B0C33CHG99?tag=ycnblog-20"
+            }
+          ],
+          "win": "Weeknight presets that cut the guesswork"
+        },
+        {
+          "id": "combi-oven",
+          "num": "12",
+          "label": "Space Reclaimer",
+          "name": "App-Connected Countertop Combi Oven",
+          "icon": "custard",
+          "facts": [
+            [
+              "Best for:",
+              "Small kitchens storing an air fryer, toaster oven and dehydrator they barely use."
+            ],
+            [
+              "Why it works:",
+              "One unit covers several cooking modes, so you can donate the single-use boxes and get a shelf back."
+            ],
+            [
+              "Check before you buy:",
+              "Width, depth and clearance under your upper cabinets, plus the cooking modes this exact model lists."
+            ],
+            [
+              "Skip it if:",
+              "You regularly cook for a crowd. It doesn't replace a full-size oven."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Clear your appliance shelf",
+              "href": "https://www.amazon.com/dp/B0C8WN349L?tag=ycnblog-20"
+            }
+          ],
+          "win": "One oven where three appliances lived"
+        }
+      ]
+    },
     "home": {
       "picks": [
         {
