@@ -1125,7 +1125,7 @@
     "hot-cocoa-bar": {
       "eyebrow": "Hot Cocoa Bar Quick Shop · 6 Picks",
       "h1": "The Cocoa Bar Your Guests Will Talk About",
-      "lede": "Everything for your 4-zone hot cocoa station in one place. Pick by your party size, tap through to Amazon, and you're set.",
+      "lede": "Everything for your 4-zone hot cocoa station in one place. Pick by your party size, tap through to Amazon, and you're set. Making simmer pot jars too? Pair this page with my <a href=\"https://www.yourcozyneighbor.com/2026/10/no-dehydrator-simmer-pot-gift-jars.html\" rel=\"noopener\" target=\"_blank\">DIY Simmer Pot Gifts</a> post.",
       "picks": [
         {
           "id": "bella-slow-cooker",
@@ -1170,8 +1170,12 @@
               "Low, High and Warm settings, plus a timer that switches to Keep Warm on its own. The dishwasher-safe clay pot comes in Oatmeal or Olive and looks nice left out."
             ],
             [
+              "Bonus use:",
+              "After the party it can hold a simmer pot on Low. Follow the manual, keep the water topped up and don't leave it unattended."
+            ],
+            [
               "Drawback to know:",
-              "Newer listing with only a few reviews so far. Clay needs gentle handling, so don't set the hot pot on a cold, wet surface."
+              "Clay needs gentle handling, so don't set the hot pot on a cold, wet surface."
             ]
           ],
           "buttons": [
@@ -1641,7 +1645,7 @@
     "kitchen-countertop-decor": {
       "eyebrow": "Countertop Decor Quick Shop · 6 Picks",
       "h1": "Counters That Look Styled and Still Work on a Tuesday Night",
-      "lede": "Every pick here is pretty and useful, so your counter looks finished and nothing just collects dust.",
+      "lede": "Every pick here is pretty and useful, so your counter looks finished and nothing just collects dust. These are the counter pieces behind my post <a href=\"https://www.yourcozyneighbor.com/2026/11/early-black-friday-finds-under-100.html\" rel=\"noopener\" target=\"_blank\">6 Small-Space Kitchen and Cleaning Finds That Earn Their Spot</a>.",
       "picks": [
         {
           "id": "riser",
@@ -1670,7 +1674,7 @@
           "buttons": [
             {
               "text": "Style your counter corner",
-              "href": "https://www.amazon.com/dp/B0D7HX5D98?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B0D7HX5D98?tag=ycnblog-20"
             }
           ],
           "win": "Oils, salt and a plant in one styled spot"
@@ -1687,7 +1691,7 @@
             ],
             [
               "Why it works:",
-              "Two heavy ceramic crocks split long and short tools. Highly rated by buyers."
+              "Two heavy ceramic crocks split long and short tools."
             ],
             [
               "Check before you buy:",
@@ -1701,7 +1705,7 @@
           "buttons": [
             {
               "text": "Free up your utensil drawer",
-              "href": "https://www.amazon.com/dp/B0CKQNP26P?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B0CKQNP26P?tag=ycnblog-20"
             }
           ],
           "win": "Spatulas by the stove and a free drawer"
@@ -1732,7 +1736,7 @@
           "buttons": [
             {
               "text": "Upgrade your oil bottle",
-              "href": "https://www.amazon.com/dp/B0DYKXNVWJ?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B0DYKXNVWJ?tag=ycnblog-20"
             }
           ],
           "win": "A matching oil bottle instead of store labels"
@@ -1825,7 +1829,7 @@
           "buttons": [
             {
               "text": "Cushion your cooking spot",
-              "href": "https://www.amazon.com/dp/B0FMFL8KLK?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B0FMFL8KLK?tag=ycnblog-20"
             }
           ],
           "win": "Comfy feet while you cook and wash up"
@@ -2309,7 +2313,7 @@
         {
           "id": "single-rug",
           "num": "04",
-          "label": "Bestseller",
+          "label": "Non-Slip Pick",
           "name": "Gorilla Grip Bathroom Rug",
           "facts": [
             [
@@ -2318,7 +2322,7 @@
             ],
             [
               "Why it works:",
-              "Rubber grip backing and plush shag. A long-running buyer favorite."
+              "Rubber grip backing and plush shag."
             ],
             [
               "Check before you buy:",
