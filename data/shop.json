@@ -3315,6 +3315,180 @@
         "i": "https://images.unsplash.com/photo-1649868147300-2354e1d9989f?auto=format&fit=crop&w=160&q=75"
       }
     },
+    "halloween-front-door": {
+      "eyebrow": "Halloween Front Door Quick Shop · 5 Picks",
+      "h1": "Your Elegant Halloween Door, Made in One Afternoon",
+      "lede": "Everything for the wreath in my <a href=\"https://www.yourcozyneighbor.com/2026/09/easy-diy-halloween-wreath-front-door.html\" rel=\"noopener\" target=\"_blank\">Easy DIY Halloween Wreath</a> tutorial: a grapevine base, a few stems, one bow and one spooky detail. Check your craft bin first and grab only what you're missing.",
+      "picks": [
+        {
+          "id": "grapevine-base",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Worown Natural Grapevine Wreath",
+          "icon": "wood",
+          "facts": [
+            [
+              "Best for:",
+              "Building a 14- to 18-inch front door wreath from scratch."
+            ],
+            [
+              "Why it works:",
+              "Woven vines give floral wire plenty to grip, and the bare sections you leave showing look natural, not unfinished."
+            ],
+            [
+              "Check before you buy:",
+              "Diameter and depth against your door, and whether a storm door closes over it."
+            ],
+            [
+              "Skip it if:",
+              "You already have a sturdy wreath base from another season."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your wreath base",
+              "href": "https://www.amazon.com/dp/B0B5T1DJGK?tag=ycnblog-20"
+            }
+          ],
+          "win": "A sturdy base that shapes your whole wreath"
+        },
+        {
+          "id": "faux-stems",
+          "num": "02",
+          "label": "Color Pick",
+          "name": "Sggvecsy Artificial Decorative Stems",
+          "icon": "herb",
+          "facts": [
+            [
+              "Best for:",
+              "A small cluster across about one-third of the ring."
+            ],
+            [
+              "Why it works:",
+              "Three to five coordinating stems bring the season in without crowding the grapevine. Black, muted orange and cream mix easily."
+            ],
+            [
+              "Check before you buy:",
+              "Colors, stem lengths, quantity and how easily they bend to follow the curve."
+            ],
+            [
+              "Skip it if:",
+              "You have leftover fall stems in a similar palette."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Pick your wreath colors",
+              "href": "https://www.amazon.com/dp/B0F87VB756?tag=ycnblog-20"
+            }
+          ],
+          "win": "Halloween color without burying the vines"
+        },
+        {
+          "id": "wired-ribbon",
+          "num": "03",
+          "label": "Focal Bow",
+          "name": "TONIFUL Wired Ribbon",
+          "icon": "ribbon",
+          "facts": [
+            [
+              "Best for:",
+              "One bow as your wreath's focal point."
+            ],
+            [
+              "Why it works:",
+              "The wire edge lets you reshape full loops after the wreath goes up, and soft ribbon balances the rough grapevine."
+            ],
+            [
+              "Check before you buy:",
+              "Width, material and spool length. Pick a color that goes with your stems."
+            ],
+            [
+              "Skip it if:",
+              "You're using a premade bow."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Tie your statement bow",
+              "href": "https://www.amazon.com/dp/B0CBMTRDKZ?tag=ycnblog-20"
+            }
+          ],
+          "win": "A full bow that holds its loops"
+        },
+        {
+          "id": "floral-wire",
+          "num": "04",
+          "label": "Trim Kit",
+          "name": "BOENFU Wire Cutters",
+          "icon": "paperclip",
+          "facts": [
+            [
+              "Best for:",
+              "Trimming faux stems to different lengths and snipping floral wire."
+            ],
+            [
+              "Why it works:",
+              "A sharp cutter trims wired stems cleanly, so your cluster follows the curve instead of sticking straight out."
+            ],
+            [
+              "Check before you buy:",
+              "Whether floral wire is included. If it isn't, add a spool so you can secure each stem."
+            ],
+            [
+              "Skip it if:",
+              "You already own sturdy wire cutters."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Trim your stems cleanly",
+              "href": "https://www.amazon.com/dp/B07C5PM8L4?tag=ycnblog-20"
+            }
+          ],
+          "win": "Clean cuts on stems and wire"
+        },
+        {
+          "id": "accent",
+          "num": "05",
+          "label": "Finishing Touch",
+          "name": "AYGXU Halloween Accent Decorations",
+          "icon": "sparkles",
+          "facts": [
+            [
+              "Best for:",
+              "A bat, spider or mini pumpkin tucked near the bow."
+            ],
+            [
+              "Why it works:",
+              "One small seasonal piece gives your wreath its personality without turning it into a crowded display."
+            ],
+            [
+              "Check before you buy:",
+              "What the set includes and the piece sizes against your wreath. You don't have to use every piece."
+            ],
+            [
+              "Skip it if:",
+              "Your craft bin already has a bat or two."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Add your Halloween accent",
+              "href": "https://www.amazon.com/dp/B0F6V5YMRL?tag=ycnblog-20"
+            }
+          ],
+          "win": "One spooky detail that says Halloween"
+        }
+      ],
+      "search": {
+        "n": "Halloween Front Door",
+        "s": "Seasonal & Hosting",
+        "d": "5 supplies for an elegant DIY Halloween wreath.",
+        "i": "https://images.unsplash.com/photo-1792979789223-b4d407f1ddf6?auto=format&fit=crop&w=160&q=75"
+      }
+    },
     "home": {
       "picks": [
         {
