@@ -1299,7 +1299,7 @@
       }
     },
     "january-reset": {
-      "eyebrow": "January Reset Quick Shop · 10 Picks",
+      "eyebrow": "January Reset Quick Shop · 12 Picks",
       "h1": "Start Your Year in a Clearer, Calmer Home",
       "lede": "The organizing picks from my closet, kitchen and bathroom guides in one place, sorted by room and safe for your rental.",
       "picks": [
@@ -1522,8 +1522,62 @@
           "win": "Plates and mugs you can reach without unstacking"
         },
         {
-          "id": "over-toilet",
+          "id": "shelf-risers",
           "num": "09",
+          "label": "Stack Saver",
+          "name": "SONGMICS Cabinet Organizer Shelves, Set of 2",
+          "facts": [
+            [
+              "Best for:",
+              "12- to 15-inch cabinets with one crowded stack of mugs, cans or spices."
+            ],
+            [
+              "Why it works:",
+              "The two shelves are slightly different sizes, so they stack, nest or sit in an L shape. The listing rates each for up to 33 lb."
+            ],
+            [
+              "Skip it if:",
+              "Your shelf gap is too short for two layers. Some buyers also mention wobble or screw holes that don't line up."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Use your cabinet's empty space",
+              "href": "https://www.amazon.com/dp/B07XMBSGKZ?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Use the empty space above your mugs"
+        },
+        {
+          "id": "lid-organizer",
+          "num": "10",
+          "label": "Lid Fix",
+          "name": "YouCopia StoraLid Container Lid Organizer, Large",
+          "facts": [
+            [
+              "Best for:",
+              "18-inch base cabinets or deep drawers where food-container lids pile up."
+            ],
+            [
+              "Why it works:",
+              "Five adjustable dividers keep lids upright, and built-in handles slide the whole tray out. It holds lids up to 9 inches wide (about 10.4\" D x 13.2\" W x 3.3\" H)."
+            ],
+            [
+              "Skip it if:",
+              "Most of your lids are wider than 9 inches. Some buyers find the dividers too flexible to hold a single lid upright."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Tame your lid pile",
+              "href": "https://www.amazon.com/dp/B07FNRXFTD?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Find the right lid on the first try"
+        },
+        {
+          "id": "over-toilet",
+          "num": "11",
           "label": "Top Pick",
           "top": true,
           "name": "UTEX Over-the-Toilet Storage Cabinet",
@@ -1551,7 +1605,7 @@
         },
         {
           "id": "tank-tray",
-          "num": "10",
+          "num": "12",
           "label": "No-Fit Backup",
           "name": "Lixple Toilet Tank Tray",
           "facts": [
@@ -1580,7 +1634,7 @@
       "search": {
         "n": "January Reset",
         "s": "January Reset",
-        "d": "10 no-drill organizing picks for the closet, kitchen and bathroom.",
+        "d": "12 no-drill organizing picks for the closet, kitchen and bathroom.",
         "i": "https://images.unsplash.com/photo-1783094269553-919ffaf8cbae?auto=format&fit=crop&w=160&q=75"
       }
     },

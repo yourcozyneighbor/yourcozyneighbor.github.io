@@ -318,7 +318,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     'coffee-bar': { caddy: 'basket', 'mug-tree': 'teacup', syrup: 'honey', espresso: 'coffee', cabinet: 'ice', station: 'file-box', 'syrup-rack': 'file-cabinet', 'cup-holder': 'cup-straw', frother: 'milk', grinder: 'gear', carafe: 'teapot' },
     'gevi-espresso': { 'dual-boiler': 'coffee', 'built-in-grinder': 'beans', 'semi-auto': 'gear', 'starter-set': 'gift' },
     'hot-cocoa-bar': { 'bella-slow-cooker': 'pot', 'magnifique-slow-cooker': 'fondue', mugs: 'coffee', organizer: 'file-box', 'topping-jars': 'honey', 'syrup-pumps': 'lotion' },
-    'january-reset': { hangers: 'coat', 'hanging-shelves': 'tshirt', 'over-door': 'door', 'vacuum-bags': 'package', 'pantry-door': 'can', containers: 'jar', 'under-sink': 'sponge', 'cabinet-shelves': 'plate', 'over-toilet': 'toilet', 'tank-tray': 'soap' },
+    'january-reset': { hangers: 'coat', 'hanging-shelves': 'tshirt', 'over-door': 'door', 'vacuum-bags': 'package', 'pantry-door': 'can', containers: 'jar', 'under-sink': 'sponge', 'cabinet-shelves': 'plate', 'shelf-risers': 'teacup', 'lid-organizer': 'pot', 'over-toilet': 'toilet', 'tank-tray': 'soap' },
     'kitchen-countertop-decor': { riser: 'wood', crock: 'cutlery', oil: 'olive', carafe: 'teapot', candles: 'candle', mats: 'yarn' },
     'moody-bedroom': { 'bow-holders': 'ribbon', 'brass-tapers': 'candle', hurricane: 'diya', flameless: 'sparkles', 'velvet-duvet': 'bed', satin: 'zzz' },
     'small-apartment': { rug: 'yarn', throw: 'ewe', baskets: 'basket', sconces: 'bulb', mirror: 'mirror' },
