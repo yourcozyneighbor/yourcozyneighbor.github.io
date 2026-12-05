@@ -3887,6 +3887,148 @@
         }
       ]
     },
+    "pots-and-pans": {
+      "eyebrow": "Pots and Pans Quick Shop · 4 Picks",
+      "h1": "Your Pans, Easy to Grab and Easy to Keep",
+      "lede": "The storage and care picks behind <a href=\"https://www.yourcozyneighbor.com/2026/09/how-to-organize-pots-and-pans-small-kitchen.html\" rel=\"noopener\" target=\"_blank\">how to organize pots and pans in a small kitchen</a> and <a href=\"https://www.yourcozyneighbor.com/2026/09/how-to-clean-stainless-steel-pans.html\" rel=\"noopener\" target=\"_blank\">how to clean stainless steel pans</a>. Measure your cabinet first, then fix the stack that annoys you most.",
+      "search": {
+        "n": "Pots and Pans",
+        "s": "Kitchen",
+        "d": "No-drill pan racks, cabinet shelves, a pull-out and a stainless cleanser.",
+        "i": "https://images.unsplash.com/photo-1676907229752-ac14b0152b92?auto=format&fit=crop&w=160&q=75"
+      },
+      "picks": [
+        {
+          "id": "pan-rack",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Simple Houseware Expandable Pan Rack",
+          "icon": "pot",
+          "facts": [
+            [
+              "Best for:",
+              "Frying pans, lids, sheet pans and cutting boards stacked in a lower cabinet."
+            ],
+            [
+              "Why it works:",
+              "It stretches from about 12 to 22 inches wide, and wire dividers hold each pan on its edge, so you slide one out without lifting a stack."
+            ],
+            [
+              "Honest drawback:",
+              "The listing title says 10 compartments, but it ships with 9 wire dividers, so you get up to 8 slots."
+            ],
+            [
+              "Skip it if:",
+              "You own two or three pans that already nest neatly."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Stand your pans up",
+              "href": "https://link.amazon/B0hlE4sBS"
+            }
+          ],
+          "win": "Grab one pan without moving the rest"
+        },
+        {
+          "id": "cabinet-shelves",
+          "num": "02",
+          "label": "Stack Splitter",
+          "name": "X-cosrack Expandable Cabinet Shelves, Set of 2",
+          "icon": "plate",
+          "facts": [
+            [
+              "Best for:",
+              "Splitting one tall cabinet into two levels, with pots below and lids or small pans above."
+            ],
+            [
+              "Why it works:",
+              "Each shelf expands to fit the cabinet width, so you stop nesting everything into one wobbly tower. No tools needed."
+            ],
+            [
+              "Measure first:",
+              "Inside width and height, plus your tallest pot with its handle. A shelf set too low makes the bottom layer hard to reach."
+            ],
+            [
+              "Skip it if:",
+              "Your cabinet already has an adjustable shelf at the right height."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Split your pot stack in two",
+              "href": "https://link.amazon/B08tHcYtl"
+            }
+          ],
+          "win": "Pots on the bottom, lids on top"
+        },
+        {
+          "id": "pull-out",
+          "num": "03",
+          "label": "Slide-Out Help",
+          "name": "Kitstorack L-Shaped 2-Tier Pull-Out Organizer, 2-Pack",
+          "icon": "file-cabinet",
+          "facts": [
+            [
+              "Best for:",
+              "Small saucepans, lids and baking tins in a deep base cabinet, or around pipes under the sink."
+            ],
+            [
+              "Why it works:",
+              "Two sliding tiers in each unit (about 11.8 inches wide by 15.9 inches deep) pull toward you, so nothing gets lost at the back."
+            ],
+            [
+              "Honest drawback:",
+              "It's sized for small cookware, not a big stockpot. Adhesive pads may leave residue in a rental, so test a small spot."
+            ],
+            [
+              "Skip it if:",
+              "Your cabinet is narrower than about 24 inches and you want both units side by side."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Slide your small pans out",
+              "href": "https://link.amazon/B0czbT6r4"
+            }
+          ],
+          "win": "Bring the back of your cabinet forward"
+        },
+        {
+          "id": "cleanser",
+          "num": "04",
+          "label": "Shine Keeper",
+          "name": "Bar Keepers Friend Powder Cleanser",
+          "icon": "sponge",
+          "facts": [
+            [
+              "Best for:",
+              "Rainbow heat tint, cloudy water spots and stubborn brown rings on uncoated stainless steel."
+            ],
+            [
+              "Why it works:",
+              "It's a mild cleanser you make into a paste, so you lift marks without hard scrubbing. Follow the label for contact time and rinse well."
+            ],
+            [
+              "Use with care:",
+              "Wear gloves if your skin is sensitive, and check your cookware's care guide first."
+            ],
+            [
+              "Skip it if:",
+              "Your pan has a nonstick or ceramic-coated cooking surface."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Bring back your pan's shine",
+              "href": "https://www.amazon.com/dp/B07JGH35XZ?tag=ycnblog-20"
+            }
+          ],
+          "win": "Clean pans worth giving a good spot"
+        }
+      ]
+    },
     "home": {
       "picks": [
         {
