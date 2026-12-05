@@ -469,6 +469,13 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     if (ml) body.appendChild(ml);
   });
 
+  // Home page: same slim Prime line and one-per-row picks on phones as the shops.
+  if (!isShop && main.querySelector('.home-hero')) {
+    document.body.classList.add('is-home');
+    var homePrime = main.querySelector('.prime-inline');
+    if (homePrime) homePrime.classList.add('is-compact');
+  }
+
   if (!isShop) return;
 
   // 5. Show the first 3 picks; fold the rest of that list behind a button.

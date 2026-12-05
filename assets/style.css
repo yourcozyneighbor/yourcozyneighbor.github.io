@@ -317,16 +317,16 @@ p{margin:0 0 14px}
 }
 /* phones: one pick per row, picture left and text right, so names are never cut off */
 @media(max-width:620px){
-  .is-shop .products.grid{grid-template-columns:1fr;gap:10px}
-  .is-shop .products.grid > .product.is-tile,
-  .is-shop .products.grid.top3 > .product.is-tile:nth-child(3){grid-column:auto;flex-direction:row}
-  .is-shop .products.grid > .product.is-tile .ph,
-  .is-shop .products.grid.top3 > .product.is-tile:nth-child(3) .ph{flex:0 0 34%;aspect-ratio:auto;height:auto;min-height:150px;padding-top:22px}
-  .is-shop .products.grid > .product.is-tile .ph.has-photo{padding-top:0}
-  .is-shop .products.grid > .product.is-tile .body{padding:10px 12px 12px;padding-right:12px}
-  .is-shop .products.grid > .product.is-tile .num{left:calc(34% - 34px);right:auto;top:auto;bottom:8px}
-  .is-shop .products.grid > .product.is-tile .tag{max-width:calc(34% - 14px)}
-  .is-shop .products.grid > .product.is-tile .win{font-size:15.5px}
+  :is(.is-shop,.is-home) .products.grid{grid-template-columns:1fr;gap:10px}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile,
+  :is(.is-shop,.is-home) .products.grid.top3 > .product.is-tile:nth-child(3){grid-column:auto;flex-direction:row}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile .ph,
+  :is(.is-shop,.is-home) .products.grid.top3 > .product.is-tile:nth-child(3) .ph{flex:0 0 34%;aspect-ratio:auto;height:auto;min-height:150px;padding-top:22px}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile .ph.has-photo{padding-top:0}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile .body{padding:10px 12px 12px;padding-right:12px}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile .num{left:calc(34% - 34px);right:auto;top:auto;bottom:8px}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile .tag{max-width:calc(34% - 14px)}
+  :is(.is-shop,.is-home) .products.grid > .product.is-tile .win{font-size:15.5px}
 }
 /* Prime trial: one slim line after the picks */
 .prime-inline.is-compact{margin:22px 0}
@@ -344,3 +344,17 @@ p{margin:0 0 14px}
 .prime-inline.is-compact .prime-split ~ .fine{display:none}
 /* desktop: shorter picture area so the first row of buttons sits on the first screen */
 @media(min-width:621px){.is-shop .product.is-tile .ph:not(.has-photo){aspect-ratio:auto;height:130px}}
+/* home: one slim Prime line (no sidebar box), no floating finder bubble over the picks */
+.is-home .layout > .side{display:none!important}
+.is-home .layout > .content > .prime-inline{display:block!important}
+@media(min-width:1240px){.is-home .layout{grid-template-columns:205px minmax(0,1fr);max-width:1160px}}
+.is-home .finder-launch{display:none!important}
+.is-home .product.is-tile .more-link{text-align:left}
+@media(min-width:621px){.is-home .product.is-tile .ph{aspect-ratio:auto;height:130px}}
+@media(max-width:620px){
+  .is-home .home-hero{padding-top:14px;gap:14px}
+  .is-home .home-hero h1{font-size:25px}
+  .is-home .home-hero .lede{font-size:15px;line-height:1.5;margin-top:8px}
+  .is-home .home-hero .ctas{margin-top:12px}
+  .is-home #trending{margin:22px 0 8px}
+}
