@@ -965,8 +965,8 @@
     },
     "gevi-espresso": {
       "eyebrow": "Gevi Espresso Quick Shop · 4 Machines",
-      "h1": "Your Own Café Lattes, With a Grinder, Under $400",
-      "lede": "Café-style espresso at home without a $1,000 machine. Pick by your counter space and how you take your coffee, then check today's price on Gevi.",
+      "h1": "Your Own Café Lattes, With a Grinder Built In",
+      "lede": "Café-style espresso at home from one compact setup. Pick by your counter space and how you take your coffee, then check today's details on Gevi.",
       "picks": [
         {
           "id": "dual-boiler",
@@ -984,10 +984,6 @@
               "Grinder, brewer and milk frother in one machine. The double boiler brews and steams at once, so back-to-back lattes feel easy."
             ],
             [
-              "Price check:",
-              "$339.99 on gevi.com as of Nov 24 (listed regular price $449.99)."
-            ],
-            [
               "Drawback to know:",
               "The biggest pick here: 27.9 pounds, 16.9 inches deep, and a 1-liter tank you'll refill more often."
             ],
@@ -998,7 +994,7 @@
           ],
           "buttons": [
             {
-              "text": "Check your dual boiler's price",
+              "text": "Pour your lattes for two",
               "href": "https://gevi.pxf.io/bkXqGx"
             }
           ],
@@ -1019,8 +1015,8 @@
               "Beans in the top, espresso out the bottom: 30 grind settings, PID temperature control, a 58mm portafilter, steam wand and hot water, all 11.5 inches wide."
             ],
             [
-              "Price check:",
-              "$275.99 on gevi.com as of Nov 24 (listed regular price $349.99), with a 2.3-liter tank."
+              "Good to know:",
+              "It has a 2.3-liter water tank, so you refill less often."
             ],
             [
               "Drawback to know:",
@@ -1052,10 +1048,6 @@
             [
               "Why it works:",
               "The touch display shows pressure, time and temperature as you brew, and the OPV valve holds pressure at 9 to 12 bar. Pair it with the 35-setting burr grinder."
-            ],
-            [
-              "Price check:",
-              "Machine $271.99 + grinder $69.99 on gevi.com as of Nov 24, so about $341.98 together."
             ],
             [
               "Drawback to know:",
@@ -1094,10 +1086,6 @@
               "A compact machine just 5.5 inches wide and 12 inches tall, with pre-infusion and a pressure gauge, plus the same 35-setting burr grinder."
             ],
             [
-              "Price check:",
-              "$189.98 for the set on gevi.com as of Nov 24 (listed regular price $299.98)."
-            ],
-            [
               "Drawback to know:",
               "51mm portafilter instead of 58mm and a 34-ounce tank, so it's built for smaller batches."
             ],
@@ -1118,7 +1106,7 @@
       "search": {
         "n": "Gevi Espresso",
         "s": "Kitchen & Dining",
-        "d": "4 espresso machines with grinder under $400, sorted by counter space.",
+        "d": "4 espresso machines with grinder, sorted by counter space.",
         "i": "https://images.unsplash.com/photo-1707241358597-bafcc8a8e73d?auto=format&fit=crop&w=160&q=75"
       }
     },
@@ -2043,7 +2031,7 @@
       }
     },
     "small-apartment": {
-      "eyebrow": "Small Apartment Quick Shop · 5 Picks",
+      "eyebrow": "Small Apartment Quick Shop · 6 Picks",
       "h1": "A Grown-Up, Cozy Apartment on a Renter Budget",
       "lede": "Five pieces that add light, softness and hidden storage to your space, with no wiring or drilling.",
       "picks": [
@@ -2202,6 +2190,38 @@
             }
           ],
           "win": "A small room that feels bigger and brighter"
+        },
+        {
+          "id": "pillow-covers",
+          "num": "06",
+          "label": "Pattern Starter",
+          "icon": "feather",
+          "name": "MIULEE Chenille Pillow Covers 20x20, 4-Pack",
+          "win": "A pattern mix your sofa can carry",
+          "facts": [
+            [
+              "Best for:",
+              "Starting a stripe or plaid mix with small pieces instead of a big patterned surface."
+            ],
+            [
+              "Why it works:",
+              "Four 20-inch covers let you repeat one color across the sofa, which is what keeps mixed patterns from looking busy."
+            ],
+            [
+              "Check before you buy:",
+              "The actual color, fabric details, care instructions and whether inserts are included."
+            ],
+            [
+              "Skip it if:",
+              "Your sofa already has two or three patterned pillows you like."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your pattern mix",
+              "href": "https://link.amazon/B0b3EyJZt"
+            }
+          ]
         }
       ],
       "search": {
@@ -4026,6 +4046,212 @@
             }
           ],
           "win": "Clean pans worth giving a good spot"
+        }
+      ]
+    },
+    "cozy-fireplace": {
+      "eyebrow": "Cozy Fireplace Quick Shop · 6 Picks",
+      "h1": "Your Mantel, Glowing and Cozy by Sundown",
+      "lede": "The mantel picks behind <a href=\"https://www.yourcozyneighbor.com/2026/09/fall-fireplace-mantel-checklist.html\" rel=\"noopener\" target=\"_blank\">the fall fireplace mantel checklist</a>, <a href=\"https://www.yourcozyneighbor.com/2026/10/electric-fireplace-vs-faux-mantel-ideas-post.html\" rel=\"noopener\" target=\"_blank\">electric fireplace inserts vs. faux mantels</a> and <a href=\"https://www.yourcozyneighbor.com/2026/10/renter-friendly-fireplace-surround-ideas.html\" rel=\"noopener\" target=\"_blank\">renter-friendly fireplace surrounds</a>. Shop your home first, then fill only the roles you're missing.",
+      "search": {
+        "n": "Cozy Fireplace",
+        "s": "Home Decor",
+        "d": "6 mantel picks: flameless glow, garland, stems, pumpkins and a hearth basket.",
+        "i": "https://images.unsplash.com/photo-1570749587042-398de2c95b16?auto=format&fit=crop&w=160&q=75"
+      },
+      "picks": [
+        {
+          "id": "flameless-candles",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "icon": "candle",
+          "name": "Flameless Candles With a Timer",
+          "win": "Evening glow with no flame near your decor",
+          "facts": [
+            [
+              "Best for:",
+              "A mantel with dried stems, garland or books on it."
+            ],
+            [
+              "Why it works:",
+              "You get a real-looking glow with no flame beside dry decor. Set the timer once and the mantel lights itself every evening."
+            ],
+            [
+              "Honest drawback:",
+              "Cheaper sets can look plasticky up close and go through batteries."
+            ],
+            [
+              "Skip it if:",
+              "Your mantel has no dry decor and you'll stay in the room with real candles."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set your mantel's evening glow",
+              "href": "https://link.amazon/B08BNkbMK"
+            }
+          ]
+        },
+        {
+          "id": "garland",
+          "num": "02",
+          "label": "Soft Line",
+          "icon": "leaf",
+          "name": "Faux Eucalyptus Garland",
+          "win": "A soft line across your bare mantel edge",
+          "facts": [
+            [
+              "Best for:",
+              "A bare, straight mantel edge that looks stiff."
+            ],
+            [
+              "Why it works:",
+              "Garland does the most visual work for the least effort, and eucalyptus carries straight into winter decor."
+            ],
+            [
+              "Honest drawback:",
+              "Heavier garland needs sturdier removable hooks, so check the weight rating on yours."
+            ],
+            [
+              "Skip it if:",
+              "Your mantel is very shallow or already busy."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Soften your mantel edge",
+              "href": "https://link.amazon/B08F8c9Hq"
+            }
+          ]
+        },
+        {
+          "id": "dried-stems",
+          "num": "03",
+          "label": "Height Helper",
+          "icon": "sheaf",
+          "name": "Natural-Toned Dried Stems",
+          "win": "Height for your mantel without the weight",
+          "facts": [
+            [
+              "Best for:",
+              "Empty vases and a mantel where everything sits at one height."
+            ],
+            [
+              "Why it works:",
+              "Pampas, wheat or dried hydrangea stems add a tall layer without adding bulk, and natural tones sit calmly with cream and rust."
+            ],
+            [
+              "Use with care:",
+              "Dried stems can burn, so keep any real flame at least 1 foot away."
+            ],
+            [
+              "Skip it if:",
+              "Your vases already hold branches or you light real candles on the mantel."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Add height to your mantel",
+              "href": "https://link.amazon/B0eK0sGVD"
+            }
+          ]
+        },
+        {
+          "id": "faux-pumpkins",
+          "num": "04",
+          "label": "Reuse Pick",
+          "icon": "fallen-leaf",
+          "name": "Neutral Faux Pumpkins",
+          "win": "Fall color you'll pull out every year",
+          "facts": [
+            [
+              "Best for:",
+              "Fall color you'll reuse every year."
+            ],
+            [
+              "Why it works:",
+              "Real pumpkins break down faster in warm rooms. Faux ones carry you from September through Thanksgiving."
+            ],
+            [
+              "Honest drawback:",
+              "They can look artificial up close, so mix in one real pumpkin."
+            ],
+            [
+              "Skip it if:",
+              "You love a fresh harvest look each year."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Fill your mantel with fall color",
+              "href": "https://link.amazon/B03Tq3CBW"
+            }
+          ]
+        },
+        {
+          "id": "fairy-lights",
+          "num": "05",
+          "label": "After-Dark Glow",
+          "icon": "sparkles",
+          "name": "Warm Fairy Lights",
+          "win": "Just enough twinkle to change the mood",
+          "facts": [
+            [
+              "Best for:",
+              "Tucking into garland or dried stems for a soft glow after dark."
+            ],
+            [
+              "Why it works:",
+              "Battery fairy lights disappear into greenery, so you see the glow, not the wire. No outlet or holes needed."
+            ],
+            [
+              "Plan for:",
+              "A spot to hide the battery pack, like behind a pumpkin or your anchor piece."
+            ],
+            [
+              "Skip it if:",
+              "Your flameless candles already give you all the glow you want."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Twinkle up your garland",
+              "href": "https://link.amazon/B05RKlbMg"
+            }
+          ]
+        },
+        {
+          "id": "blanket-basket",
+          "num": "06",
+          "label": "Hearth Finish",
+          "icon": "basket",
+          "name": "Woven Blanket Basket",
+          "win": "A hearth that holds your coziest throw",
+          "facts": [
+            [
+              "Best for:",
+              "An empty hearth or the floor beside a faux fireplace."
+            ],
+            [
+              "Why it works:",
+              "Storage plus texture, and it stays useful long after fall."
+            ],
+            [
+              "Honest drawback:",
+              "Keep it well away from a working firebox."
+            ],
+            [
+              "Skip it if:",
+              "Your hearth is narrow or you use the fireplace often."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Finish your hearth",
+              "href": "https://link.amazon/B0aHUyX71"
+            }
+          ]
         }
       ]
     },
