@@ -1291,7 +1291,7 @@
       }
     },
     "january-reset": {
-      "eyebrow": "January Reset Quick Shop · 12 Picks",
+      "eyebrow": "January Reset Quick Shop · 13 Picks",
       "h1": "Start Your Year in a Clearer, Calmer Home",
       "lede": "The organizing picks from my closet, kitchen and bathroom guides in one place, sorted by room and safe for your rental.",
       "picks": [
@@ -1405,8 +1405,40 @@
           "win": "Bulky bedding shrunk down and out of sight"
         },
         {
-          "id": "pantry-door",
+          "id": "shoe-rack",
           "num": "05",
+          "label": "Shoe Landing",
+          "icon": "footprints",
+          "win": "Your everyday shoes off the closet floor",
+          "name": "3-Tier Wire-Grid Shoe Rack",
+          "facts": [
+            [
+              "Best for:",
+              "Giving the shoes you actually wear a place to land."
+            ],
+            [
+              "Why it works:",
+              "A black freestanding rack with three stackable wire-grid tiers. Give the easiest tier to the pairs you wear most and keep the floor beside it clear."
+            ],
+            [
+              "Drawback to know:",
+              "Tall boots can need more height than a tier allows, and narrow heels can be awkward on a wire grid."
+            ],
+            [
+              "Skip it if:",
+              "The frame would block your door or leave too little room to reach your shoes."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Give your shoes three tiers",
+              "href": "https://link.amazon/B08I4IImb"
+            }
+          ]
+        },
+        {
+          "id": "pantry-door",
+          "num": "06",
           "label": "Top Pick",
           "top": true,
           "name": "Freexployer 8-Tier Pantry Door Organizer",
@@ -1434,7 +1466,7 @@
         },
         {
           "id": "containers",
-          "num": "06",
+          "num": "07",
           "label": "Pantry Staple",
           "name": "Vtopmart Airtight Food Storage Containers, 24 Pieces",
           "facts": [
@@ -1461,7 +1493,7 @@
         },
         {
           "id": "under-sink",
-          "num": "07",
+          "num": "08",
           "label": "Space Saver",
           "name": "Kitstorack L-Shaped 2-Tier Pull-Out Under-Sink Organizer",
           "facts": [
@@ -1488,7 +1520,7 @@
         },
         {
           "id": "cabinet-shelves",
-          "num": "08",
+          "num": "09",
           "label": "Double the Shelf",
           "name": "X-cosrack Expandable Cabinet Shelves, Set of 2",
           "facts": [
@@ -1515,7 +1547,7 @@
         },
         {
           "id": "shelf-risers",
-          "num": "09",
+          "num": "10",
           "label": "Stack Saver",
           "name": "SONGMICS Cabinet Organizer Shelves, Set of 2",
           "facts": [
@@ -1542,7 +1574,7 @@
         },
         {
           "id": "lid-organizer",
-          "num": "10",
+          "num": "11",
           "label": "Lid Fix",
           "name": "YouCopia StoraLid Container Lid Organizer, Large",
           "facts": [
@@ -1569,7 +1601,7 @@
         },
         {
           "id": "over-toilet",
-          "num": "11",
+          "num": "12",
           "label": "Top Pick",
           "top": true,
           "name": "UTEX Over-the-Toilet Storage Cabinet",
@@ -1597,7 +1629,7 @@
         },
         {
           "id": "tank-tray",
-          "num": "12",
+          "num": "13",
           "label": "No-Fit Backup",
           "name": "Lixple Toilet Tank Tray",
           "facts": [
@@ -1626,7 +1658,7 @@
       "search": {
         "n": "January Reset",
         "s": "January Reset",
-        "d": "12 no-drill organizing picks for the closet, kitchen and bathroom.",
+        "d": "13 no-drill organizing picks for the closet, kitchen and bathroom.",
         "i": "https://images.unsplash.com/photo-1783094269553-919ffaf8cbae?auto=format&fit=crop&w=160&q=75"
       }
     },
