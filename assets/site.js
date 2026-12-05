@@ -347,8 +347,16 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
       tile.rel = first0.rel || 'nofollow sponsored noopener noreferrer';
       tile.setAttribute('aria-label', first0.textContent.trim());
       tile.style.setProperty('--tint', TINTS[n++ % TINTS.length]);
-      tile.innerHTML = '<span class="ic"><img src="/assets/icons/' + (p.getAttribute('data-icon') || pageIcons[p.id] || 'gift') +
-        '.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span>';
+      var photo = p.getAttribute('data-img');
+      if (photo) {
+        // A real product photo (data "img") replaces the icon.
+        tile.classList.add('has-photo');
+        tile.innerHTML = '<img class="photo" src="' + photo + '" alt="' + h3.textContent.trim().replace(/"/g, '&quot;') +
+          '" loading="lazy" decoding="async">';
+      } else {
+        tile.innerHTML = '<span class="ic"><img src="/assets/icons/' + (p.getAttribute('data-icon') || pageIcons[p.id] || 'gift') +
+          '.svg" alt="" width="64" height="64" loading="lazy" decoding="async"></span>';
+      }
 
       var body = document.createElement('div');
       body.className = 'body';
@@ -467,7 +475,8 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   var first = main.querySelector('.products');
   if (first && !first.closest('.room-sec')) {
     var items = [].slice.call(first.querySelectorAll(':scope > article.product'));
-    if (items.length > 4) {
+    // Six picks or fewer: show them all. More than six: show 3, fold the rest.
+    if (items.length > 6) {
       var rest = items.slice(3);
       first.classList.add('top3');
       rest.forEach(function (el) { el.hidden = true; });
@@ -495,6 +504,16 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   var guides = [].slice.call(main.querySelectorAll('.guide'));
   if (guides.length > 1) guides.slice(0, -1).forEach(function (g) { g.remove(); });
   else if (guides.length === 1) main.appendChild(guides[0]);
+
+  // 6b. Prime trial: one slim line after all the picks, not a big box between them.
+  var prime = main.querySelector('.prime-inline');
+  if (prime) {
+    prime.classList.add('is-compact');
+    var lastGuide = main.querySelector('.guide');
+    var anchor = lastGuide && lastGuide.previousElementSibling && lastGuide.previousElementSibling.tagName === 'P' ? lastGuide.previousElementSibling : lastGuide;
+    if (anchor && anchor.previousElementSibling && anchor.previousElementSibling.tagName === 'H2') anchor = anchor.previousElementSibling;
+    if (anchor) main.insertBefore(prime, anchor); else main.appendChild(prime);
+  }
 
   // 7. One sticky button: the top pick, on Amazon.
   var sticky = document.querySelector('.sticky');

@@ -3,11 +3,11 @@
 Static GitHub Pages site: affiliate Quick Shop landing pages for Pinterest traffic to the Your Cozy Neighbor blog (www.yourcozyneighbor.com). Pushing to `main` publishes within about a minute. Ask the owner before publishing a big change.
 
 ## Where things live
-- `data/shop.json`: **edit this for copy and products.** Per page (`shops.<slug>`, home = `shops.home`): `eyebrow`, `h1`, `lede`, `search` (card in site search) and `picks` in page order. Each pick: `id`, `num`, `label`, `top`, `win` (reader-first headline), `name`, `facts` ([label, html] pairs; first = "Best for:"), `buttons` ([{text, href, style?}]), home picks also `icon` and `more`.
+- `data/shop.json`: **edit this for copy and products.** Per page (`shops.<slug>`, home = `shops.home`): `eyebrow`, `h1`, `lede`, `search` (card in site search) and `picks` in page order. Each pick: `id`, `num`, `label`, `top`, `win` (reader-first headline), `name`, `facts` ([label, html] pairs; first = "Best for:"), `buttons` ([{text, href, style?}]), optional `img` (product photo URL; replaces the icon tile, only use photos you are allowed to show), home picks also `icon` and `more`.
 - `gen/build.py`: writes data into the pages and rebuilds `assets/search-index.js`. `python gen/build.py --check` = CI check. `--extract` re-reads pages into the data file.
 - `.github/workflows/build-shop.yml`: on push, rebuilds pages from the data file, checks rules, commits.
 - `<slug>/index.html`: one page per Quick Shop. Guides, room sections (`january-reset`), Prime box and footer are edited here directly. To add or remove a pick, add or remove its `<article class="product">` card here AND in the data file (counts must match).
-- `assets/site.js`: turns picks into icon tiles (icon map `ICONS` by slug and pick id, or `icon` in data), and the funnel: short disclosure, space chips, top 3 + "Show more picks", "Opens on Amazon"/"Opens on the brand's site", guide link at the bottom, one sticky button to the top pick.
+- `assets/site.js`: turns picks into icon tiles (icon map `ICONS` by slug and pick id, or `icon` in data), and the funnel: short disclosure, space chips, all picks when there are 6 or fewer (top 3 + "Show more picks" above 6), one slim Prime line after the picks, "Opens on Amazon"/"Opens on the brand's site", guide link at the bottom, one sticky button to the top pick.
 - `assets/style.css`: palette `--brown #79513F`, `--amber #B85A12` (Amazon buttons only), `--bg #F4EDE2`. Labels are soft chips; Top Pick has an ember outline.
 - Bump `?v=` on `style.css` / `site.js` in every page when either changes.
 

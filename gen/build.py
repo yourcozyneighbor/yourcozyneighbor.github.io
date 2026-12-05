@@ -53,6 +53,8 @@ def parse_pick(attrs, body):
         pick["icon"] = a["data-icon"]
     if "data-win" in a:
         pick["win"] = html.unescape(a["data-win"])
+    if "data-img" in a:
+        pick["img"] = html.unescape(a["data-img"])
     m = re.search(r'<span class="num">(.*?)</span>', body)
     if m:
         pick["num"] = m.group(1)
@@ -127,6 +129,8 @@ def render_pick(p, ind):
     attrs = f' id="{p["id"]}"'
     if "icon" in p:
         attrs += f' data-icon="{p["icon"]}"'
+    if "img" in p:
+        attrs += f' data-img="{html.escape(p["img"], quote=True)}"'
     if "win" in p:
         attrs += f' data-win="{html.escape(p["win"], quote=True).replace("&#x27;", "&#39;")}"'
     lines = [f'<article class="product"{attrs}>']
