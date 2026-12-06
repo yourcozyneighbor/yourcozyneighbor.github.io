@@ -5730,6 +5730,226 @@
         "d": "A faux pumpkin set, chalk paint, detail brushes and sealer.",
         "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj27g64ogbESUfIru8d2b0m2SpXuoMCE4NHmaa4nBmL_bpwWhE7lxxzYscH515WzCUs5Sm8rFEMNRTUiRyXEY_pjlvMIFdIgR8Mjn5_1akGvVn5txWiCeCyQgNrYUrjjSMo6UDPuSrKREodd_npb5eFXYUZjBo_MoYTtajc3JuUizIALDniGamwWFu6DLJG/s1600/ChatGPT%20Image%20Sep%2029,%202026,%2005_45_23%20PM.png"
       }
+    },
+    "fall-porch": {
+      "eyebrow": "Fall Porch Quick Shop · 4 Picks",
+      "h1": "A Layered Fall Porch Around Your Mums",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/09/fall-front-porch-decor-mums-layering-guide.html\" rel=\"noopener\" target=\"_blank\">How to Decorate a Fall Front Porch With Mums</a>: height at the door, planters for your mums, a soft glow and a grounded doormat. Measure your door width before you order.",
+      "search": {
+        "n": "Fall Porch",
+        "s": "Seasonal & Hosting",
+        "d": "A fall garland, tall mum planters, LED lanterns and a doormat.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFziauy1UQP6Avo9rAuUzatvX8LEH30X_q99q07dC3_JorTK8GJ8GzyETX4NFT9TqfWW1fmsx64IvGJUNypTsUKfU4pV_U1QvNUd7w4YnuIT2Faz4WgqaLwFz9hKT9tIZ6hkkt5KuiLu6DwYd48ZHkmCDN8CQm7hIEX-YjrH1bngRNTmOzcrrSPgr9N2S3/s1600/576.webp"
+      },
+      "picks": [
+        {
+          "id": "garland",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Glitzhome Fall Garland",
+          "icon": "fallen-leaf",
+          "facts": [
+            [
+              "Best for:",
+              "Adding height around a door that feels bare."
+            ],
+            [
+              "Why it works:",
+              "A garland draws the eye up, so your mums and pumpkins read as one layered look."
+            ],
+            [
+              "Check before you buy:",
+              "The length against your door frame and how you'll hang it without nails."
+            ],
+            [
+              "Skip it if:",
+              "You already have a wreath and tall planters framing the door."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Frame your fall doorway",
+              "href": "https://urlgeni.us/amazon/GlitzhomeFallGarland"
+            }
+          ],
+          "win": "Your doorway framed for fall in minutes"
+        },
+        {
+          "id": "planters",
+          "num": "02",
+          "label": "Mum Lift",
+          "name": "Kante Concrete Planters",
+          "icon": "pot",
+          "facts": [
+            [
+              "Best for:",
+              "Raising potted mums so they don't disappear at floor level."
+            ],
+            [
+              "Why it works:",
+              "Heavier planters stay put in wind and give your mums a clean, finished base."
+            ],
+            [
+              "Check before you buy:",
+              "The inner diameter against your mum pots and drainage."
+            ],
+            [
+              "Skip it if:",
+              "Your porch is tiny and the mums already sit at step height."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Raise your mums up",
+              "href": "https://urlgeni.us/amazon/KanteConcreteContainers"
+            }
+          ],
+          "win": "Mums that stand tall beside your door"
+        },
+        {
+          "id": "lanterns",
+          "num": "03",
+          "label": "Evening Glow",
+          "name": "LETINE Black Metal Lanterns (2-Pack, LED Candles)",
+          "icon": "candle",
+          "facts": [
+            [
+              "Best for:",
+              "Porches that go dark early in fall."
+            ],
+            [
+              "Why it works:",
+              "The pair comes with LED flameless candles, so there's no open flame near dry leaves."
+            ],
+            [
+              "Check before you buy:",
+              "Lantern height next to your pumpkins and the batteries the candles need."
+            ],
+            [
+              "Skip it if:",
+              "You already have porch lights on a timer."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light your porch at dusk",
+              "href": "https://urlgeni.us/amazon/LETINE2Pack1267BlackMetalFarmhouseCandleLanternswithLEDFlamelessCandlesDecorativeIndoorOutdoorFallDecorforHomeHalloweenDecorationsforPorchMantelNOGlass"
+            }
+          ],
+          "win": "A warm glow by your door after dark"
+        },
+        {
+          "id": "doormat",
+          "num": "04",
+          "label": "Finishing Layer",
+          "name": "Calloway Mills Doormat",
+          "icon": "door",
+          "facts": [
+            [
+              "Best for:",
+              "Layering over an outdoor rug or using alone on a small stoop."
+            ],
+            [
+              "Why it works:",
+              "The mat anchors the bottom of the arrangement so the porch looks intentional."
+            ],
+            [
+              "Check before you buy:",
+              "The size against your door width and whether your door clears it."
+            ],
+            [
+              "Skip it if:",
+              "You like your current mat and only need the upper layers."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Ground your fall entry",
+              "href": "https://urlgeni.us/amazon/CallowayMillsDoorMat"
+            }
+          ],
+          "win": "A grounded, finished look at your threshold"
+        }
+      ]
+    },
+    "nursery-rug": {
+      "eyebrow": "Nursery Rug Quick Shop · 2 Picks",
+      "h1": "A Soft Nursery Rug You Can Toss in the Wash",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/09/washable-nursery-rug-under-200.html\" rel=\"noopener\" target=\"_blank\">Washable Nursery Rugs Under $200</a>: one rug that comes with its own cushioned pad and one budget washable option. Measure your room and your washer before you pick a size.",
+      "search": {
+        "n": "Nursery Rug",
+        "s": "Home Decor",
+        "d": "Washable nursery rugs: one with a pad included and a budget pick.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpQwy_e7paWexy4nQErxZYL8nYfFZpy92WH7UTdmLNWKKUVYMKPKwddKEl98SZ0CYaFZIXySieasEZRaV2fMijSJabQxZE_GgqKfWrGsq8uC2DxaN8U5jW_qNQGSbcq5iOwccOT7wp1P-bZX4nCkygAEG-fN8wdrX1989MCJ97Qg53SVMPMedGYOAX_7z/s1600/538.png"
+      },
+      "picks": [
+        {
+          "id": "olivia",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Tumble Olivia Washable Rug",
+          "icon": "cloud",
+          "facts": [
+            [
+              "Best for:",
+              "Nurseries on hard floors where you want cushioning under the rug."
+            ],
+            [
+              "Why it works:",
+              "Tumble rugs come with a cushioned non-slip pad, and the rug comes off the pad to go in the washer."
+            ],
+            [
+              "Check before you buy:",
+              "Whether your size fits your washer and stays inside your budget."
+            ],
+            [
+              "Skip it if:",
+              "You need a rug for well under $200 in a larger size."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Soften your nursery floor",
+              "href": "https://urlgeni.us/amazon/TumbleOlivia"
+            }
+          ],
+          "win": "A soft play spot you can wash after every spill"
+        },
+        {
+          "id": "budget-rug",
+          "num": "02",
+          "label": "Budget Pick",
+          "name": "HOMFINE Washable Modern Area Rug",
+          "icon": "footprints",
+          "facts": [
+            [
+              "Best for:",
+              "Parents who want washable and simple at a lower spend."
+            ],
+            [
+              "Why it works:",
+              "It's machine-washable and comes in several sizes and geometric styles."
+            ],
+            [
+              "Check before you buy:",
+              "Whether you'll need a separate non-slip pad for your floor."
+            ],
+            [
+              "Skip it if:",
+              "Cushioning underfoot matters most to you."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Keep your nursery budget on track",
+              "href": "https://link.amazon/B061YWQcU"
+            }
+          ],
+          "win": "A washable rug that leaves room in your budget"
+        }
+      ]
     }
   }
 }
