@@ -358,3 +358,11 @@ p{margin:0 0 14px}
   .is-home .home-hero .ctas{margin-top:12px}
   .is-home #trending{margin:22px 0 8px}
 }
+
+/* Shop focus (Dec 2026): no blog exit in the top menu, short room intros, guide links after the picks,
+   sticky button hidden while the top pick's own button is on screen. */
+.is-shop .nav a[href*="blogspot.com"],.is-shop .nav a[href*="yourcozyneighbor.com"]{display:none}
+.room-intro{margin:4px 0 12px;color:var(--muted);font-size:15px}
+.room-guide{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.sticky{transition:transform .2s ease,opacity .2s ease}
+.sticky.is-hidden{transform:translateY(110%);opacity:0;pointer-events:none}

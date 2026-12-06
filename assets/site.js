@@ -538,5 +538,11 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     if (t) a.setAttribute('aria-label', topBtn.textContent.trim() + ': ' + t.textContent.trim() + ' (' + whereTo(topBtn.href).toLowerCase() + ')');
     sticky.appendChild(a);
     sticky.classList.add('is-one');
+    // Hide the sticky copy while the real top-pick button is on screen, so it never covers it.
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        sticky.classList.toggle('is-hidden', es[0].isIntersecting);
+      }, { threshold: 0.6 }).observe(topBtn);
+    }
   }
 })();
