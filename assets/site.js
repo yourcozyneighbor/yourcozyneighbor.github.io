@@ -417,7 +417,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   if (!main || !main.querySelector('.products')) return;
   var isShop = !!main.querySelector(':scope > .hero');
   function whereTo(href) {
-    return /amazon\.|amzn\.to|link\.amazon/.test(href) ? 'Opens on Amazon' : "Opens on the brand's site";
+    return /amazon\.|amzn\.to|link\.amazon|urlgeni\.us\/amazon\//.test(href) ? 'Opens on Amazon' : "Opens on the brand's site";
   }
   if (isShop) document.body.classList.add('is-shop');
 

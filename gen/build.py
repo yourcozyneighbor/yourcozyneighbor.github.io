@@ -207,7 +207,7 @@ def build_index(data):
 
 # ---------- rules every pick must follow ----------
 
-AMAZON = re.compile(r"^https://(link\.amazon/\w+|www\.amazon\.com/.*[?&]tag=[\w-]+-20)")
+AMAZON = re.compile(r"^https://(link\.amazon/\w+|urlgeni\.us/amazon/\w+|www\.amazon\.com/.*[?&]tag=[\w-]+-20)")
 TRACKING_IDS = {"conradotropaj-20", "ycnstorefront-20", "ycnblog-20", "ycnpinterest-20"}
 
 

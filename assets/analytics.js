@@ -22,7 +22,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.href;
-    var isAmazon = /(^|\.)amazon\.|link\.amazon|amzn\.to/.test(a.hostname);
+    var isAmazon = /(^|\.)amazon\.|link\.amazon|amzn\.to/.test(a.hostname) || /urlgeni\.us\/amazon\//.test(href);
     if (isAmazon) {
       var card = a.closest('article.product, .pick, .card, .prime-box, .sticky');
       var title = card && card.querySelector('h3, h4, strong');

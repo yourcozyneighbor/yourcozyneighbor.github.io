@@ -4287,6 +4287,290 @@
         }
       ]
     },
+    "small-batch-dinners": {
+      "eyebrow": "Small-Batch Dinners Quick Shop · 4 Picks",
+      "h1": "Dinner for Two, Without a Week of Leftovers",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/09/chicken-casserole-for-two.html\" rel=\"noopener\" target=\"_blank\">Creamy Chicken Casserole for Two</a>. Pick one dish that fits two servings, then check the center before you serve.",
+      "search": {
+        "n": "Small-Batch Dinners",
+        "s": "Kitchen & Dining",
+        "d": "Casserole dishes for two, a thermometer and leftover storage.",
+        "i": "https://images.unsplash.com/photo-1726455431752-fed6c661a31e?auto=format&fit=crop&w=160&q=75"
+      },
+      "picks": [
+        {
+          "id": "baking-dish",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "LarqeeWare Ceramic Small Baking Dish",
+          "icon": "pot",
+          "facts": [
+            [
+              "Best for:",
+              "Couples who like serving dinner family-style from one dish."
+            ],
+            [
+              "Why it works:",
+              "The listing gives 9 × 6.5 × 2.2 inches and a 1.5-quart capacity, so the filling sits in an even layer instead of drying out in a 9x13 pan."
+            ],
+            [
+              "Honest drawback:",
+              "No lid is listed, so leftovers need a separate container."
+            ],
+            [
+              "Skip it if:",
+              "You already own a small oven-safe dish that holds about 1.5 quarts."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Bake your dinner for two",
+              "href": "https://link.amazon/B0a3vwKe6"
+            }
+          ],
+          "win": "One cozy casserole, sized for the two of you"
+        },
+        {
+          "id": "individual-dishes",
+          "num": "02",
+          "label": "Your Own Portion",
+          "name": "MALACASA Small Ceramic Baking Dishes With Silicone Lids, Set of 2",
+          "icon": "plate",
+          "facts": [
+            [
+              "Best for:",
+              "Separate portions, or when each of you wants your own golden topping."
+            ],
+            [
+              "Why it works:",
+              "Two dishes of about 5.5 × 5.5 inches each, with about 26 fl oz maximum per dish listed. The fitted lids make leftovers easy to store."
+            ],
+            [
+              "Honest drawback:",
+              "The silicone lids are for storage. Don't put them in the oven unless the maker says you can."
+            ],
+            [
+              "Skip it if:",
+              "You always share one dish at the table."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Give each of you a dish",
+              "href": "https://link.amazon/B0iP80qpA"
+            }
+          ],
+          "win": "Your own crisp-topped portion, no sharing"
+        },
+        {
+          "id": "thermometer",
+          "num": "03",
+          "label": "Safety Check",
+          "name": "Instant-Read Food Thermometer",
+          "icon": "ruler",
+          "facts": [
+            [
+              "Best for:",
+              "Checking that the center of a casserole or reheated leftovers reaches 165°F (74°C)."
+            ],
+            [
+              "Why it works:",
+              "A bubbling edge can hide a cool center. A quick reading tells you when dinner is safe to serve."
+            ],
+            [
+              "Check before you buy:",
+              "Look at the probe length and the battery type in the listing."
+            ],
+            [
+              "Skip it if:",
+              "You already own a working food thermometer."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check your casserole's center",
+              "href": "https://link.amazon/B09GoUxon"
+            }
+          ],
+          "win": "Know your casserole is done, no guessing"
+        },
+        {
+          "id": "container",
+          "num": "04",
+          "label": "Leftover Keeper",
+          "name": "Small Glass Food Storage Container",
+          "icon": "jar",
+          "facts": [
+            [
+              "Best for:",
+              "Refrigerating one leftover portion in a covered container."
+            ],
+            [
+              "Why it works:",
+              "A small covered container keeps one serving fresh, ready to reheat to 165°F the next day."
+            ],
+            [
+              "Check before you buy:",
+              "Confirm the capacity and whether the lid is oven- or microwave-safe."
+            ],
+            [
+              "Skip it if:",
+              "Your baking dishes came with storage lids."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Store your leftovers",
+              "href": "https://link.amazon/B0fXT5TQn"
+            }
+          ],
+          "win": "Tomorrow's lunch, stored and ready"
+        }
+      ]
+    },
+    "renter-wallpaper": {
+      "eyebrow": "Renter Wallpaper Quick Shop · 4 Picks",
+      "h1": "A Playful Dot Wall That Respects Your Deposit",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/10/polka-dot-peel-and-stick-wallpaper-textured-walls.html\" rel=\"noopener\" target=\"_blank\">Polka Dot Wallpaper on Textured Rental Walls</a>. Test one roll on the bumpiest part of your wall before you order the rest.",
+      "search": {
+        "n": "Renter Wallpaper",
+        "s": "Home Decor",
+        "d": "Polka dot peel-and-stick wallpaper and a gentle install tool.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikXiI_14n_G8NfFfkv1n6VWyfNXDA6WBWFWSGgc1P0tayks75Ci5eznucHW5dF3KdFWCefhpgaiDULwwNvMwORFF-jHTjjx3eBwWtzq3HrGCGuhdWwmtN16IQrDDro83wHaWoiYOFWrMasC8c1mTtaQkTTzX7sVnnAGoarIrM4asdkMH-Oq_SMSckbdI68/s1672/1289.png"
+      },
+      "picks": [
+        {
+          "id": "dimoon",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Dimoon Polka Dot Peel-and-Stick Wallpaper",
+          "icon": "confetti",
+          "facts": [
+            [
+              "Best for:",
+              "Smooth walls or light orange peel, after a sample passes."
+            ],
+            [
+              "Why it works:",
+              "It delivers the classic polka dot pattern, and dots break up a wall so light bumps stand out less."
+            ],
+            [
+              "Honest drawback:",
+              "It hasn't been confirmed for textured walls, so a sample test comes first."
+            ],
+            [
+              "Skip it if:",
+              "Your wall has knockdown or heavy texture."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check your roll size and surface notes",
+              "href": "https://urlgeni.us/amazon/DimoonPolkaDotWallpaper"
+            }
+          ],
+          "win": "The playful dot wall you pictured, tested first"
+        },
+        {
+          "id": "micpolo",
+          "num": "02",
+          "label": "Compare Option",
+          "name": "Micpolo Peel-and-Stick Wallpaper",
+          "icon": "sparkles",
+          "facts": [
+            [
+              "Best for:",
+              "Comparing pattern, roll width and approved surfaces side by side."
+            ],
+            [
+              "Why it works:",
+              "Two listings make it easier to spot which one gives you fewer strips and clearer removal notes."
+            ],
+            [
+              "Honest drawback:",
+              "A sample from one brand tells you nothing about another brand's adhesive, so test this one on its own."
+            ],
+            [
+              "Skip it if:",
+              "The pattern you pick doesn't match the dot look you want."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Compare your second option",
+              "href": "https://urlgeni.us/amazon/MicpoloWallpaper"
+            }
+          ],
+          "win": "A second roll to weigh before you commit"
+        },
+        {
+          "id": "squeegee",
+          "num": "03",
+          "label": "Smooth Helper",
+          "name": "Soft Felt Wallpaper Squeegee",
+          "icon": "feather",
+          "facts": [
+            [
+              "Best for:",
+              "Careful first-timers working from the center of each panel outward."
+            ],
+            [
+              "Why it works:",
+              "A felt edge helps press adhesive into shallow low spots, where a hard plastic edge can skim across the peaks."
+            ],
+            [
+              "Honest drawback:",
+              "It can't fix a wall the adhesive won't hold."
+            ],
+            [
+              "Skip it if:",
+              "Your wallpaper comes with its own tool or calls for a different one."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Smooth your panels gently",
+              "href": "https://urlgeni.us/amazon/SoftfeltSqueegeeTool"
+            }
+          ],
+          "win": "Smooth panels without pressing too hard"
+        },
+        {
+          "id": "kit",
+          "num": "04",
+          "label": "Install Kit",
+          "name": "Renter-Friendly Wallpaper Edit",
+          "icon": "package",
+          "facts": [
+            [
+              "Best for:",
+              "Gathering a level, measuring tape and cleaning cloths before install day."
+            ],
+            [
+              "Why it works:",
+              "Having the basics ready keeps the job calm and stops you from rushing a panel."
+            ],
+            [
+              "Honest drawback:",
+              "A good kit can't remove every install or removal risk."
+            ],
+            [
+              "Skip it if:",
+              "You already own these basics."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Build your install and removal kit",
+              "href": "https://urlgeni.us/amazon/TheRentFriendlyWallpaperEdit"
+            }
+          ],
+          "win": "Your install and removal basics in one list"
+        }
+      ]
+    },
     "home": {
       "picks": [
         {
