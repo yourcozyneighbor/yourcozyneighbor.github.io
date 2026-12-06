@@ -4718,6 +4718,464 @@
           "inline_facts": true
         }
       ]
+    },
+    "renter-flooring": {
+      "eyebrow": "Renter Flooring Quick Shop · 4 Picks",
+      "h1": "A Floor You Love That Respects Your Deposit",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/10/peel-and-stick-vs-click-lock-flooring.html\" rel=\"noopener\" target=\"_blank\">Peel-and-Stick Vinyl Tiles vs. Click-Lock Planks</a>. Check your lease and your existing floor before you order a single box.",
+      "search": {
+        "n": "Renter Flooring",
+        "s": "Home Decor",
+        "d": "Peel-and-stick tiles, click-lock planks and the prep basics.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIc18IqhlKKqgImuloYm8OxyL9u6XWao9aYXr8gbEdt-tY-T8viOdushWA1nhOuL4pyFMm6-C3wPti-e-jbrNSnP851G6MDn-a-_3UQpQILRP33xRf-gG9zH4iiJKn2cMU1VMykZGtl1gOO5yQRBfJPPwSE9tJq01zFt7adp0kpai4r3T3kh0T75J_KLck/s1536/1211.png"
+      },
+      "picks": [
+        {
+          "id": "floorpops",
+          "num": "01",
+          "label": "Top Pick",
+          "name": "FloorPops Peel-and-Stick Vinyl Floor Tiles",
+          "icon": "footprints",
+          "facts": [
+            [
+              "Best for:",
+              "Small, smooth spaces like an entry or bathroom where adhesive flooring is allowed."
+            ],
+            [
+              "Why it works:",
+              "Tiles stick down one at a time, so you can cover a compact room without a full install."
+            ],
+            [
+              "Honest drawback:",
+              "Adhesive can be harder to lift cleanly from some original floors."
+            ],
+            [
+              "Skip it if:",
+              "Your lease bans adhesive, or your floor is uneven or damp."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Check your tile size and surface notes",
+              "href": "https://urlgeni.us/amazon/FloorPops"
+            }
+          ],
+          "win": "A fresh small floor in one weekend",
+          "top": true
+        },
+        {
+          "id": "click-lock",
+          "num": "02",
+          "label": "Wood-Look Pick",
+          "name": "Smartpublic Click-Lock Vinyl Flooring",
+          "icon": "wood",
+          "facts": [
+            [
+              "Best for:",
+              "Larger rooms where you want one continuous finish."
+            ],
+            [
+              "Why it works:",
+              "Planks lock together and float over the original floor instead of gluing to it."
+            ],
+            [
+              "Honest drawback:",
+              "The floor underneath has to be flat enough, and you need expansion gaps at the walls."
+            ],
+            [
+              "Skip it if:",
+              "Your existing floor is uneven or you can't leave gaps at the edges."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Compare your click-lock options",
+              "href": "https://urlgeni.us/amazon/SmartpublicClickLock"
+            }
+          ],
+          "win": "A continuous wood look across your room"
+        },
+        {
+          "id": "prep",
+          "num": "03",
+          "label": "Prep Basics",
+          "name": "Flooring Preparation Essentials",
+          "icon": "ruler",
+          "facts": [
+            [
+              "Best for:",
+              "Checking measurements and flatness before you commit to flooring."
+            ],
+            [
+              "Why it works:",
+              "A straightedge, tape measure and the right cutter help you spot problems before the first tile goes down."
+            ],
+            [
+              "Honest drawback:",
+              "Not every floor needs every tool, so buy only what your flooring calls for."
+            ],
+            [
+              "Skip it if:",
+              "You already own a tape measure, straightedge and utility knife."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Gather your prep tools",
+              "href": "https://urlgeni.us/amazon/FlooringPreparationEssentialsEdit"
+            }
+          ],
+          "win": "Measure once and skip costly mistakes"
+        },
+        {
+          "id": "edit",
+          "num": "04",
+          "label": "Full Edit",
+          "name": "The Renter-Friendly Flooring Edit",
+          "icon": "package",
+          "facts": [
+            [
+              "Best for:",
+              "Planning flooring, tools and finishing details as one project."
+            ],
+            [
+              "Why it works:",
+              "Seeing everything together keeps your purchases intentional instead of impulsive."
+            ],
+            [
+              "Honest drawback:",
+              "A list is a starting point, so confirm each item suits your room."
+            ],
+            [
+              "Skip it if:",
+              "You've already picked your flooring and tools."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Plan your whole floor project",
+              "href": "https://urlgeni.us/amazon/TheRenterFriendlyFlooringEdit"
+            }
+          ],
+          "win": "Your flooring and finishing pieces in one list"
+        }
+      ]
+    },
+    "small-space-garden": {
+      "eyebrow": "Small-Space Garden Quick Shop · 4 Picks",
+      "h1": "Fresh Herbs Growing in Your Smallest Window",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/10/vertical-planters-vs-window-sill-pots-small-apartment.html\" rel=\"noopener\" target=\"_blank\">Vertical Planters vs. Window Sill Pots</a>. Measure your sill depth and check your light before you buy.",
+      "search": {
+        "n": "Small-Space Garden",
+        "s": "Cozy Living",
+        "d": "Herb pots, a no-drill plant stand, grow lights and saucers.",
+        "i": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1600&q=85"
+      },
+      "picks": [
+        {
+          "id": "herb-pots",
+          "num": "01",
+          "label": "Top Pick",
+          "name": "Small Herb Pots with Drainage",
+          "icon": "herb",
+          "facts": [
+            [
+              "Best for:",
+              "Beginners with a bright window sill."
+            ],
+            [
+              "Why it works:",
+              "Individual pots let you move each herb and water it on its own schedule."
+            ],
+            [
+              "Honest drawback:",
+              "Every pot needs sill depth and a saucer, so space fills up quickly."
+            ],
+            [
+              "Skip it if:",
+              "Your sill is too shallow to hold a pot securely."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your windowsill herbs",
+              "href": "https://urlgeni.us/amazon/BarnyardDesignsIndoor"
+            }
+          ],
+          "win": "Your first herbs growing on your sill",
+          "top": true
+        },
+        {
+          "id": "plant-stand",
+          "num": "02",
+          "label": "Space Saver",
+          "name": "Freestanding Tiered Plant Stand",
+          "icon": "leaf",
+          "facts": [
+            [
+              "Best for:",
+              "Renters who've run out of sill space."
+            ],
+            [
+              "Why it works:",
+              "A freestanding stand adds plant space with no drilling, and you can rearrange it as your collection grows."
+            ],
+            [
+              "Honest drawback:",
+              "Lower tiers may not get enough light."
+            ],
+            [
+              "Skip it if:",
+              "You don't have floor space near a bright window."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Add your plant space, no drill",
+              "href": "https://urlgeni.us/amazon/SpaceSavingPlantStand"
+            }
+          ],
+          "win": "More plants without drilling your rental walls"
+        },
+        {
+          "id": "grow-light",
+          "num": "03",
+          "label": "Light Fix",
+          "name": "Full-Spectrum LED Grow Light",
+          "icon": "bulb",
+          "facts": [
+            [
+              "Best for:",
+              "Shelves or planters that don't get enough natural light."
+            ],
+            [
+              "Why it works:",
+              "The right light can turn a dim spot into a usable one for herbs."
+            ],
+            [
+              "Honest drawback:",
+              "It needs an outlet and a mounting spot, and it only works if you follow its height and timing guidance."
+            ],
+            [
+              "Skip it if:",
+              "Your plants already sit in a bright, sunny window."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Brighten your darkest shelf",
+              "href": "https://urlgeni.us/amazon/IndoorGrowLights"
+            }
+          ],
+          "win": "Grow herbs where sunlight doesn't reach"
+        },
+        {
+          "id": "saucers",
+          "num": "04",
+          "label": "Finishing Touch",
+          "name": "Waterproof Plant Trays and Saucers",
+          "icon": "plate",
+          "facts": [
+            [
+              "Best for:",
+              "Gardens on furniture, sills or apartment floors."
+            ],
+            [
+              "Why it works:",
+              "A tray catches drainage water before it reaches a surface you want to protect."
+            ],
+            [
+              "Honest drawback:",
+              "Water left sitting in a tray needs emptying."
+            ],
+            [
+              "Skip it if:",
+              "Your pots already come with matching saucers."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Protect your surfaces from drips",
+              "href": "https://urlgeni.us/amazon/PlantSaucers"
+            }
+          ],
+          "win": "Protect your sill and floors from drips"
+        }
+      ]
+    },
+    "grill-station": {
+      "eyebrow": "Grill Station Quick Shop · 5 Picks",
+      "h1": "A Patio Grill Station, No Mason Needed",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/10/minimalist-grill-station-small-patio-diy.html\" rel=\"noopener\" target=\"_blank\">Minimalist Grill Station Ideas for Small Patios</a>. Start with one table or cart, then add the rest as your patio allows.",
+      "search": {
+        "n": "Grill Station",
+        "s": "Outdoor",
+        "d": "A prep table, rolling cart, grill tools, cover and string lights.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg6tUG5-5qr05cPQdLMtLUet-kZNx4ANJm21hRPgTZrI4lBZ7twi8cekSJJZWmjtuSazVcd5tSm9h9ZTVbzoYWTTFweGi16xUektSv1xsojsgS5_ilm09ohvTrehxTZD9QJU_h4Y7BZD7fSz9I1t8skcAqNsNkABjLJytA0EB3L8zcq5XH3Ui4WVYLb6We/s1600/Golden%20Hour%20Balcony%20Grill%20Nook.png"
+      },
+      "picks": [
+        {
+          "id": "side-table",
+          "num": "01",
+          "label": "Top Pick",
+          "name": "Outdoor Side Table",
+          "icon": "wood",
+          "facts": [
+            [
+              "Best for:",
+              "First-timers and smaller patios starting a station."
+            ],
+            [
+              "Why it works:",
+              "It gives you a landing spot for tools, trays and ingredients."
+            ],
+            [
+              "Honest drawback:",
+              "Storage is minimal, so tools may stay visible."
+            ],
+            [
+              "Skip it if:",
+              "You need closed storage or a lower shelf."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Give your grill a prep surface",
+              "href": "https://urlgeni.us/amazon/SideTable1"
+            }
+          ],
+          "win": "Your prep surface right beside the grill",
+          "top": true
+        },
+        {
+          "id": "rolling-cart",
+          "num": "02",
+          "label": "More Prep Space",
+          "name": "Rolling Prep Cart",
+          "icon": "basket",
+          "facts": [
+            [
+              "Best for:",
+              "Hosts who want more prep space without building an outdoor kitchen."
+            ],
+            [
+              "Why it works:",
+              "The top works as a prep zone and the lower shelf holds supplies."
+            ],
+            [
+              "Honest drawback:",
+              "Lock the wheels while you work, and keep the cart outside the grill's required clearance."
+            ],
+            [
+              "Skip it if:",
+              "Your patio surface is too uneven for wheels."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Roll your prep space into place",
+              "href": "https://urlgeni.us/amazon/RollingCart"
+            }
+          ],
+          "win": "Prep space and storage that rolls in"
+        },
+        {
+          "id": "tools",
+          "num": "03",
+          "label": "Grill Tools",
+          "name": "Long-Handled Grilling Tool Set",
+          "icon": "cutlery",
+          "facts": [
+            [
+              "Best for:",
+              "Turning and serving food without leaning over the grill."
+            ],
+            [
+              "Why it works:",
+              "Longer handles add distance between your hands and the cooking surface."
+            ],
+            [
+              "Honest drawback:",
+              "Long tools need their own hooks or drawer space."
+            ],
+            [
+              "Skip it if:",
+              "You already have a set you like."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Keep your hands away from the heat",
+              "href": "https://urlgeni.us/amazon/LongHandledGrillingSet"
+            }
+          ],
+          "win": "Keep your hands farther from the heat"
+        },
+        {
+          "id": "cover",
+          "num": "04",
+          "label": "Protection",
+          "name": "Weatherproof Grill Cover",
+          "icon": "cloud",
+          "facts": [
+            [
+              "Best for:",
+              "Grills that stay outside."
+            ],
+            [
+              "Why it works:",
+              "A fitted cover helps keep rain, dust and leaves off between uses."
+            ],
+            [
+              "Honest drawback:",
+              "It has to match your grill's size, and the grill must be fully cool before it goes on."
+            ],
+            [
+              "Skip it if:",
+              "You store your grill indoors or under a roof."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Protect your grill between cookouts",
+              "href": "https://urlgeni.us/amazon/GrillCover"
+            }
+          ],
+          "win": "Your grill protected between cookouts"
+        },
+        {
+          "id": "lights",
+          "num": "05",
+          "label": "Evening Glow",
+          "name": "Outdoor String Lights",
+          "icon": "bulb",
+          "facts": [
+            [
+              "Best for:",
+              "Making the station feel cozy after dark."
+            ],
+            [
+              "Why it works:",
+              "Warm light turns a working corner into a place to linger."
+            ],
+            [
+              "Honest drawback:",
+              "Lights and cords must stay well away from the grill and its clearance area."
+            ],
+            [
+              "Skip it if:",
+              "You don't have an outdoor-rated outlet or a safe place to hang them."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light up your patio evenings",
+              "href": "https://urlgeni.us/amazon/OutdoorStringLight"
+            }
+          ],
+          "win": "Your patio glowing like an outdoor room"
+        }
+      ]
     }
   }
 }
