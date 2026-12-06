@@ -5176,6 +5176,560 @@
           "win": "Your patio glowing like an outdoor room"
         }
       ]
+    },
+    "cozy-halloween": {
+      "eyebrow": "Cozy Halloween Quick Shop · 7 Picks",
+      "h1": "Your Cozy Halloween Night, Without the Clutter",
+      "lede": "The few pieces behind my <a href=\"https://www.yourcozyneighbor.com/2026/09/cozy-halloween-night-at-home.html\" rel=\"noopener\" target=\"_blank\">Cozy Halloween Night at Home</a> and <a href=\"https://www.yourcozyneighbor.com/2026/10/budget-friendly-halloween-decor-ideas.html\" rel=\"noopener\" target=\"_blank\">Budget-Friendly Halloween Decor</a> guides: warm light, one focal point and easy hosting. Shop your shelves first and grab only what you're missing.",
+      "picks": [
+        {
+          "id": "flameless-candles",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Flameless Halloween Candles",
+          "icon": "candle",
+          "facts": [
+            [
+              "Best for:",
+              "A mantel, tray or movie-night coffee table."
+            ],
+            [
+              "Why it works:",
+              "Battery candles give you soft, low light without a flame near throws, kids or paper decor."
+            ],
+            [
+              "Check before you buy:",
+              "Candle heights, battery type and whether there is a timer."
+            ],
+            [
+              "Skip it if:",
+              "You already own a few battery candles you can regroup."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light your Halloween evening",
+              "href": "https://urlgeni.us/amazon/HalloweenFlamelessCandle"
+            }
+          ],
+          "win": "A candlelit glow with no open flame"
+        },
+        {
+          "id": "wreath",
+          "num": "02",
+          "label": "Door Welcome",
+          "name": "Halloween Front-Door Wreath",
+          "icon": "herb",
+          "facts": [
+            [
+              "Best for:",
+              "Small entryways with no room for floor decor."
+            ],
+            [
+              "Why it works:",
+              "A wreath puts the season at eye level without using any floor or table space."
+            ],
+            [
+              "Check before you buy:",
+              "Diameter against your door, weather rating and a hanger that fits your door."
+            ],
+            [
+              "Skip it if:",
+              "You plan to make your own wreath this year."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Dress your front door",
+              "href": "https://urlgeni.us/amazon/HalloweenWreath"
+            }
+          ],
+          "win": "A festive door that greets every guest"
+        },
+        {
+          "id": "pumpkins",
+          "num": "03",
+          "label": "Reusable Basics",
+          "name": "Neutral Decorative Pumpkin Set",
+          "icon": "sheaf",
+          "facts": [
+            [
+              "Best for:",
+              "Entryway trays, shelves and a low centerpiece."
+            ],
+            [
+              "Why it works:",
+              "Mixed sizes in one palette look layered, and faux pumpkins come back out next year."
+            ],
+            [
+              "Check before you buy:",
+              "Sizes, colors and finish against the rooms you plan to style."
+            ],
+            [
+              "Skip it if:",
+              "You prefer real pumpkins and a fresh look each season."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Style your seasonal display",
+              "href": "https://urlgeni.us/amazon/PumpkinSet1"
+            }
+          ],
+          "win": "Pumpkins you can restyle every fall"
+        },
+        {
+          "id": "table-runner",
+          "num": "04",
+          "label": "Table Base",
+          "name": "Neutral Table Runner",
+          "icon": "yarn",
+          "facts": [
+            [
+              "Best for:",
+              "Dining tables and consoles that need a base layer."
+            ],
+            [
+              "Why it works:",
+              "A neutral runner works for Halloween, fall dinners and everyday meals, so it earns its storage spot."
+            ],
+            [
+              "Check before you buy:",
+              "Length against your table and whether it is machine washable."
+            ],
+            [
+              "Skip it if:",
+              "You already have a runner or linen you love."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set your Halloween table",
+              "href": "https://urlgeni.us/amazon/halloweentablerunner"
+            }
+          ],
+          "win": "A dressed table in under a minute"
+        },
+        {
+          "id": "serving-bowls",
+          "num": "05",
+          "label": "Easy Hosting",
+          "name": "Halloween Serving Bowls",
+          "icon": "plate",
+          "facts": [
+            [
+              "Best for:",
+              "Popcorn, candy and finger food for a few guests."
+            ],
+            [
+              "Why it works:",
+              "Bowls on one tray keep the snack area tidy and tie the treats to the season."
+            ],
+            [
+              "Check before you buy:",
+              "Material, size and whether they are dishwasher safe."
+            ],
+            [
+              "Skip it if:",
+              "Your everyday bowls already suit the look."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set out your Halloween snacks",
+              "href": "https://urlgeni.us/amazon/ServingBowlHalloween"
+            }
+          ],
+          "win": "Snacks that look set out on purpose"
+        },
+        {
+          "id": "cardstock",
+          "num": "06",
+          "label": "DIY Pick",
+          "name": "Black Cardstock and Paper-Craft Supplies",
+          "icon": "paperclip",
+          "facts": [
+            [
+              "Best for:",
+              "Paper bats, framed prints and simple templates."
+            ],
+            [
+              "Why it works:",
+              "Cardstock holds a folded wing shape and stores flat for next year."
+            ],
+            [
+              "Check before you buy:",
+              "Sheet weight, size and how many sheets you need."
+            ],
+            [
+              "Skip it if:",
+              "You have black paper left from another project."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Cut your paper bats",
+              "href": "https://urlgeni.us/amazon/CardStock"
+            }
+          ],
+          "win": "Paper bats and prints for pennies each"
+        },
+        {
+          "id": "storage",
+          "num": "07",
+          "label": "After Halloween",
+          "name": "Stackable Seasonal Storage",
+          "icon": "package",
+          "facts": [
+            [
+              "Best for:",
+              "Packing candles, pumpkins and linens by season."
+            ],
+            [
+              "Why it works:",
+              "Labeled, stackable boxes keep fragile pieces safe and easy to find."
+            ],
+            [
+              "Check before you buy:",
+              "Box size against your closet shelf and how much you need to store."
+            ],
+            [
+              "Skip it if:",
+              "Your decor fits in a bin you already own."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Pack your decor for next year",
+              "href": "https://urlgeni.us/amazon/HalloweenStorage"
+            }
+          ],
+          "win": "Next year's setup in ten minutes"
+        }
+      ],
+      "search": {
+        "n": "Cozy Halloween",
+        "s": "Seasonal & Hosting",
+        "d": "7 picks for a cozy, uncluttered Halloween night at home.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJSndKjGX52quACypUmICoI20euceESIo5uLOy1hXlBgPTlhZmfoQCyDS5_ljhEXPDoZtnScmV1FdzDqoZcD_rbM96qj_drjmTbHUx_7m7rnUerCWI0prfQhttK5RQkGIVME3W7jRzTdSh8oVamaW1L28fHgCfc9rlMAgUtXMuUhDGjsXefc6ObSWzAGc7/s1600/Cozy%20Halloween%20Movie%20Night%20Vignette.png"
+      }
+    },
+    "halloween-porch": {
+      "eyebrow": "Halloween Porch Quick Shop · 5 Picks",
+      "h1": "Your Porch Goes Harvest to Halloween With One Tap",
+      "lede": "The pieces from my <a href=\"https://www.yourcozyneighbor.com/2026/09/transition-porch-decor-fall-to-halloween.html\" rel=\"noopener\" target=\"_blank\">Fall-to-Halloween Porch</a> guide: lights on a schedule, colors that switch in the app and decor that works for both seasons. Start with the plugs, then add what your porch needs.",
+      "picks": [
+        {
+          "id": "smart-plugs",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Outdoor Heavy-Duty Smart Plugs",
+          "icon": "plug",
+          "facts": [
+            [
+              "Best for:",
+              "String lights and lit decor plugged into an outdoor outlet."
+            ],
+            [
+              "Why it works:",
+              "Set an on-at-dusk, off-at-bedtime schedule once and it runs all season."
+            ],
+            [
+              "Check before you buy:",
+              "Wet-location rating and 2.4GHz Wi-Fi reach at your door."
+            ],
+            [
+              "Skip it if:",
+              "Your porch Wi-Fi is weak. A mechanical timer is simpler."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Automate your porch lights",
+              "href": "https://urlgeni.us/amazon/OutdoorSmartPlug"
+            }
+          ],
+          "win": "Porch lights that switch on at dusk"
+        },
+        {
+          "id": "floodlights",
+          "num": "02",
+          "label": "Color Switch",
+          "name": "Smart RGB Outdoor Floodlights",
+          "icon": "bulb",
+          "facts": [
+            [
+              "Best for:",
+              "Uplighting the door, steps or a porch arrangement."
+            ],
+            [
+              "Why it works:",
+              "Warm amber covers the harvest weeks, then the same fixture shifts to purple or green for Halloween."
+            ],
+            [
+              "Check before you buy:",
+              "Outdoor rating, mounting or stake style and app compatibility."
+            ],
+            [
+              "Skip it if:",
+              "You want one warm color all season."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Switch your porch colors",
+              "href": "https://urlgeni.us/amazon/SmartFloodLights"
+            }
+          ],
+          "win": "Amber in September, purple in October"
+        },
+        {
+          "id": "porch-sign",
+          "num": "03",
+          "label": "Two Seasons",
+          "name": "Reversible Double-Sided Porch Sign",
+          "icon": "wood",
+          "facts": [
+            [
+              "Best for:",
+              "Steps or a landing beside the door."
+            ],
+            [
+              "Why it works:",
+              "Flip it on October 1 instead of storing a second sign."
+            ],
+            [
+              "Check before you buy:",
+              "Weight or a stake system so it stays upright in wind."
+            ],
+            [
+              "Skip it if:",
+              "Your porch is open to steady wind and the sign is lightweight."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Flip your porch sign",
+              "href": "https://urlgeni.us/amazon/CustomizablePorchSign2"
+            }
+          ],
+          "win": "One sign that covers both seasons"
+        },
+        {
+          "id": "floating-candles",
+          "num": "04",
+          "label": "After Dark",
+          "name": "Waterproof LED Floating Candles With Timer",
+          "icon": "candle",
+          "facts": [
+            [
+              "Best for:",
+              "A covered porch or entry with somewhere to hang them."
+            ],
+            [
+              "Why it works:",
+              "A built-in timer turns them on each evening, so the glow happens on its own."
+            ],
+            [
+              "Check before you buy:",
+              "Battery type, timer length and the weatherproof rating."
+            ],
+            [
+              "Skip it if:",
+              "Your porch gets gusty. Hanging pieces can blow away."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set your candles on a timer",
+              "href": "https://urlgeni.us/amazon/FloatingCandle"
+            }
+          ],
+          "win": "A timed glow nobody has to remember"
+        },
+        {
+          "id": "led-tree",
+          "num": "05",
+          "label": "Statement Piece",
+          "name": "Color-Changing LED Statement Tree",
+          "icon": "sparkles",
+          "facts": [
+            [
+              "Best for:",
+              "An empty corner of the porch near the entry."
+            ],
+            [
+              "Why it works:",
+              "One lit piece reads from the street and can match your floodlight colors."
+            ],
+            [
+              "Check before you buy:",
+              "Height, outdoor rating and where it plugs in."
+            ],
+            [
+              "Skip it if:",
+              "You're short on storage space after the season."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light up your entryway",
+              "href": "https://urlgeni.us/amazon/LEDTree"
+            }
+          ],
+          "win": "A glowing focal point by your door"
+        }
+      ],
+      "search": {
+        "n": "Halloween Porch",
+        "s": "Seasonal & Hosting",
+        "d": "5 picks for a fall-to-Halloween porch you switch with an app.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZaJ4GCcKEBA23D09MZAxHYOndjPo9jQAiybtrz-ujSat0-S6_osFWFgqA0AaJ33ZtJL0mkoPLJKg0PTfMOhmXuZsMBpXOj6XQ0IYU2I4n1G99L2sFB_IVPOlfFnI6NTA1xjcNVgCpG1HJzMUlTxNWDYPdmZXhDBF7uKp9A5OkXKy-EjmIhPKmduBwTPSQ/s1600/812.png"
+      }
+    },
+    "pumpkin-painting": {
+      "eyebrow": "Pumpkin Painting Quick Shop · 4 Picks",
+      "h1": "Painted Pumpkins That Match Your Room",
+      "lede": "The four supplies behind my <a href=\"https://www.yourcozyneighbor.com/2026/09/cute-pumpkin-painting-ideas.html\" rel=\"noopener\" target=\"_blank\">23 Cute Pumpkin Painting Ideas</a>: a pumpkin base you can reuse, soft paint, a fine brush and a sealer only if you need it. Check your craft drawer first.",
+      "picks": [
+        {
+          "id": "faux-pumpkins",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Faux Pumpkin Set",
+          "icon": "sheaf",
+          "facts": [
+            [
+              "Best for:",
+              "Mantel and entryway groups you want to keep."
+            ],
+            [
+              "Why it works:",
+              "Faux pumpkins don't rot, so your designs come back out next year."
+            ],
+            [
+              "Check before you buy:",
+              "Sizes and surface material, so your paint will grip."
+            ],
+            [
+              "Skip it if:",
+              "You only want to paint real pumpkins for one season."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your pumpkin set",
+              "href": "https://urlgeni.us/amazon/PumpkinSet1"
+            }
+          ],
+          "win": "A pumpkin base you can repaint every fall"
+        },
+        {
+          "id": "chalk-paint",
+          "num": "02",
+          "label": "Color Pick",
+          "name": "Chalk-Style Paint",
+          "icon": "jar",
+          "facts": [
+            [
+              "Best for:",
+              "Sage, terracotta, cream and other muted solids."
+            ],
+            [
+              "Why it works:",
+              "A matte finish looks quiet and blends with neutral decor."
+            ],
+            [
+              "Check before you buy:",
+              "Surface compatibility and how many colors your designs need."
+            ],
+            [
+              "Skip it if:",
+              "You want a glossy look. Acrylic craft paint suits that better."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Choose your pumpkin colors",
+              "href": "https://urlgeni.us/amazon/ChalkStylePaint"
+            }
+          ],
+          "win": "Soft matte color that matches your room"
+        },
+        {
+          "id": "detail-brushes",
+          "num": "03",
+          "label": "Detail Work",
+          "name": "Fine Detail Brushes",
+          "icon": "feather",
+          "facts": [
+            [
+              "Best for:",
+              "Wildflower sprigs, mushrooms, speckles and one-line faces."
+            ],
+            [
+              "Why it works:",
+              "A fine tip gives you control on a curved surface that a wide brush can't."
+            ],
+            [
+              "Check before you buy:",
+              "Brush sizes for the designs you plan and cleanup for your paint type."
+            ],
+            [
+              "Skip it if:",
+              "You're sticking to solid colors and stripes."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Paint your fine details",
+              "href": "https://urlgeni.us/amazon/DetailBrush"
+            }
+          ],
+          "win": "Steady lines for your florals and dots"
+        },
+        {
+          "id": "sealer",
+          "num": "04",
+          "label": "Finishing Touch",
+          "name": "Compatible Clear Sealer",
+          "icon": "sparkles",
+          "facts": [
+            [
+              "Best for:",
+              "Pumpkins you plan to store and reuse."
+            ],
+            [
+              "Why it works:",
+              "A clear coat sets a matte, satin or gloss finish and adds surface protection."
+            ],
+            [
+              "Check before you buy:",
+              "Compatibility with your paint and pumpkin, plus ventilation directions."
+            ],
+            [
+              "Skip it if:",
+              "Your pumpkins stay indoors for one season."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Seal your finished pumpkins",
+              "href": "https://urlgeni.us/amazon/ClearSealer"
+            }
+          ],
+          "win": "The sheen you want, protected"
+        }
+      ],
+      "search": {
+        "n": "Pumpkin Painting",
+        "s": "Seasonal & Hosting",
+        "d": "A faux pumpkin set, chalk paint, detail brushes and sealer.",
+        "i": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj27g64ogbESUfIru8d2b0m2SpXuoMCE4NHmaa4nBmL_bpwWhE7lxxzYscH515WzCUs5Sm8rFEMNRTUiRyXEY_pjlvMIFdIgR8Mjn5_1akGvVn5txWiCeCyQgNrYUrjjSMo6UDPuSrKREodd_npb5eFXYUZjBo_MoYTtajc3JuUizIALDniGamwWFu6DLJG/s1600/ChatGPT%20Image%20Sep%2029,%202026,%2005_45_23%20PM.png"
+      }
     }
   }
 }
