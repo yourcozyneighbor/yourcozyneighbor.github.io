@@ -4,8 +4,9 @@ name: Amazon product check
 # to its Amazon product, pulls fresh title/photo/price/stock from the Creators
 # API, saves data/amazon.json + data/product-check.md, and opens (or closes)
 # an issue named "Amazon product check" when something is out of stock or gone.
-# Product photos are only put on the pages when the repo variable
-# AMAZON_FILL_IMAGES is "true" (or you tick the box when running it by hand).
+# Product photo links are refreshed on every run (Amazon allows storing an
+# image link for up to 24 hours). Set repo variable AMAZON_FILL_IMAGES to
+# "false" to stop putting Amazon photos on the picks.
 on:
   schedule:
     - cron: '17 22 * * *'
@@ -14,7 +15,7 @@ on:
       fill_images:
         description: 'Put Amazon product photos on the picks'
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
@@ -44,7 +45,7 @@ jobs:
         id: check
         run: |
           FLAG=""
-          if [ "${{ inputs.fill_images }}" = "true" ] || [ "${{ vars.AMAZON_FILL_IMAGES }}" = "true" ]; then FLAG="--fill-images"; fi
+          if [ "${{ inputs.fill_images }}" != "false" ] && [ "${{ vars.AMAZON_FILL_IMAGES }}" != "false" ]; then FLAG="--fill-images"; fi
           python gen/refresh_products.py $FLAG
       - name: Rebuild pages and save
         run: |
