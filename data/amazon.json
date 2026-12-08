@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T00:25:30+00:00",
+  "fetched_at": "2026-12-08T00:31:47+00:00",
   "marketplace": "www.amazon.com",
   "products": {
     "B00018RRRK": {
@@ -671,7 +671,7 @@
       "amount": 66.99,
       "list_price": null,
       "availability": "IN_STOCK_SCARCE",
-      "availability_msg": "Only 6 left in stock - order soon.",
+      "availability_msg": "Only 7 left in stock - order soon.",
       "deal": null
     },
     "B09P53L5LF": {
@@ -1223,7 +1223,7 @@
       "amount": 29.69,
       "list_price": "$32.99",
       "availability": "IN_STOCK_SCARCE",
-      "availability_msg": "Only 9 left in stock - order soon.",
+      "availability_msg": "Only 4 left in stock - order soon.",
       "deal": "Limited time deal"
     },
     "B0D7HX5D98": {
