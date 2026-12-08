@@ -57,7 +57,7 @@
           "buttons": [
             {
               "text": "Make your Pecan Pie Breve →",
-              "href": "https://link.amazon/B0iZ1AExf",
+              "href": "https://www.amazon.com/dp/B001E0KWX0?tag=conradotropaj-20",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
@@ -715,7 +715,7 @@
             ],
             [
               "Three to compare:",
-              "The <strong>HiBREW H10B Lite</strong> is a compact, budget-friendly start with 20-bar pressure and a milk frother. The <strong>Breville Bambino</strong> has one of the smallest footprints. The <strong>Breville Barista Express</strong> adds a built-in grinder but needs more height and depth."
+              "The <strong>CASABREWS CM5418</strong> is a compact, budget-friendly start with a milk-frothing steam wand. The <strong>Breville Bambino</strong> has one of the smallest footprints. The <strong>Breville Barista Express</strong> adds a built-in grinder but needs more height and depth."
             ],
             [
               "Check before you buy:",
@@ -729,7 +729,7 @@
           "buttons": [
             {
               "text": "Start your latte mornings",
-              "href": "https://link.amazon/B07WFGE1A"
+              "href": "https://www.amazon.com/dp/B09X3WGJ3R?tag=conradotropaj-20"
             },
             {
               "text": "Find your perfect machine",
@@ -897,8 +897,8 @@
           "id": "grinder",
           "win": "Fresher coffee from your own beans",
           "num": "10",
-          "label": "Creator Pick",
-          "name": "Neretva Stainless Steel Coffee Grinder",
+          "label": "Bean Upgrade",
+          "name": "Cuisinart Supreme Grind Burr Coffee Grinder",
           "facts": [
             [
               "Best for:",
@@ -906,7 +906,7 @@
             ],
             [
               "Why it works:",
-              "Adjustable, anti-static design with low retention. Espresso version available."
+              "An electric burr grinder with 18 grind settings, from fine to coarse."
             ],
             [
               "Check before you buy:",
@@ -920,7 +920,7 @@
           "buttons": [
             {
               "text": "Grind your beans fresh",
-              "href": "https://www.amazon.com/dp/B0DF28H1RD?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B00018RRRK?tag=conradotropaj-20"
             }
           ]
         },
@@ -1576,7 +1576,7 @@
           "id": "lid-organizer",
           "num": "11",
           "label": "Lid Fix",
-          "name": "YouCopia StoraLid Container Lid Organizer, Large",
+          "name": "Umilife Large Bamboo Lid Organizer",
           "facts": [
             [
               "Best for:",
@@ -1584,17 +1584,21 @@
             ],
             [
               "Why it works:",
-              "Five adjustable dividers keep lids upright, and built-in handles slide the whole tray out. It holds lids up to 9 inches wide (about 10.4\" D x 13.2\" W x 3.3\" H)."
+              "Adjustable bamboo dividers keep lids standing upright instead of piled in a stack."
+            ],
+            [
+              "Check before you buy:",
+              "Measure your cabinet or drawer depth and your widest lid against the listing's dimensions."
             ],
             [
               "Skip it if:",
-              "Most of your lids are wider than 9 inches. Some buyers find the dividers too flexible to hold a single lid upright."
+              "Most of your lids are oversized, or you'd rather store each lid on its container."
             ]
           ],
           "buttons": [
             {
               "text": "Tame your lid pile",
-              "href": "https://www.amazon.com/dp/B07FNRXFTD?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B0986VFBWQ?tag=conradotropaj-20"
             }
           ],
           "win": "Find the right lid on the first try"
@@ -2797,7 +2801,7 @@
           "id": "shower-linen",
           "num": "05",
           "label": "Bathroom Refresh",
-          "name": "Seasonwood Linen Shower Curtain",
+          "name": "Jowels Natural Linen Shower Curtain",
           "facts": [
             [
               "Best for:",
@@ -2805,11 +2809,11 @@
             ],
             [
               "Why it works:",
-              "Linen-look fabric in extra-long and small sizes."
+              "Natural linen fabric in a soft cream, standard 72 x 72 inches."
             ],
             [
               "Check before you buy:",
-              "Size for your tub or stall."
+              "That a standard 72 x 72 fits your tub or stall."
             ],
             [
               "Skip it if:",
@@ -2819,7 +2823,7 @@
           "buttons": [
             {
               "text": "Calm your bathroom",
-              "href": "https://www.amazon.com/dp/B0FMK8SVDK?tag=conradotropaj-20"
+              "href": "https://www.amazon.com/dp/B0D3PWZC7F?tag=conradotropaj-20"
             }
           ],
           "win": "A calm, neutral bathroom for the season"
@@ -3557,7 +3561,7 @@
           "num": "01",
           "label": "Top Pick",
           "top": true,
-          "name": "Kasa Smart Plug Ultra Mini",
+          "name": "Kasa Smart Plug Ultra Mini (4-Pack)",
           "icon": "plug",
           "facts": [
             [
@@ -3580,7 +3584,7 @@
           "buttons": [
             {
               "text": "Schedule your favorite lamp",
-              "href": "https://www.amazon.com/dp/B091FXQQMQ?tag=ycnblog-20"
+              "href": "https://www.amazon.com/dp/B091FXLMS8?tag=ycnblog-20"
             }
           ],
           "win": "Put your lamp on a schedule tonight"
@@ -4567,7 +4571,8 @@
               "href": "https://urlgeni.us/amazon/TheRentFriendlyWallpaperEdit"
             }
           ],
-          "win": "Your install and removal basics in one list"
+          "win": "Your install and removal basics in one list",
+          "check": false
         }
       ]
     },
@@ -4825,7 +4830,8 @@
               "href": "https://urlgeni.us/amazon/FlooringPreparationEssentialsEdit"
             }
           ],
-          "win": "Measure once and skip costly mistakes"
+          "win": "Measure once and skip costly mistakes",
+          "check": false
         },
         {
           "id": "edit",
@@ -4857,7 +4863,8 @@
               "href": "https://urlgeni.us/amazon/TheRenterFriendlyFlooringEdit"
             }
           ],
-          "win": "Your flooring and finishing pieces in one list"
+          "win": "Your flooring and finishing pieces in one list",
+          "check": false
         }
       ]
     },
@@ -5219,7 +5226,7 @@
           "id": "wreath",
           "num": "02",
           "label": "Door Welcome",
-          "name": "Halloween Front-Door Wreath",
+          "name": "Aneco 24-Inch Pre-Lit Halloween Wreath",
           "icon": "herb",
           "facts": [
             [
@@ -5242,7 +5249,7 @@
           "buttons": [
             {
               "text": "Dress your front door",
-              "href": "https://urlgeni.us/amazon/HalloweenWreath"
+              "href": "https://www.amazon.com/dp/B0H282P5MC?tag=conradotropaj-20"
             }
           ],
           "win": "A festive door that greets every guest"

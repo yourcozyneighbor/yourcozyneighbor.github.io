@@ -81,6 +81,8 @@ def resolve(href):
 def picks(data):
     for slug, shop in data["shops"].items():
         for p in shop.get("picks", []):
+            if p.get("check") is False:  # Amazon lists/idea lists, not one product
+                continue
             href = next((b["href"] for b in p.get("buttons", []) if is_amazon(b.get("href", ""))), None)
             if href or p.get("asin"):
                 yield slug, p, href
@@ -117,6 +119,7 @@ def main():
     # 2. Ask Amazon
     api = CreatorsAPI()
     items, errors = api.get_items([a for _, _, a in rows])
+    hidden = {m.group(0) for e in errors for m in [re.search(r"\b[A-Z0-9]{10}\b", e.get("message", ""))] if m}
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     products = {a: summarize(it) for a, it in items.items()}
     OUT.write_text(json.dumps({"fetched_at": now, "marketplace": api.marketplace,
@@ -127,7 +130,9 @@ def main():
     for slug, p, asin in rows:
         info = products.get(asin)
         if not info:
-            problems.append((slug, p["id"], p.get("name", ""), asin, "Amazon didn't return this product (removed or not available to the API)"))
+            why = ("The API can't see this product (it may still be for sale). Tap its link to confirm"
+                   if asin in hidden else "Amazon didn't return this product. It may have been removed")
+            problems.append((slug, p["id"], p.get("name", ""), asin, why))
             continue
         if info["availability"] in BAD:
             problems.append((slug, p["id"], p.get("name", ""), asin, BAD[info["availability"]]))
@@ -148,8 +153,6 @@ def main():
         lines += [f"| {s} | {i} | {n} | {a} | {why} |" for s, i, n, a, why in problems]
     else:
         lines.append("Every pick is in stock. Nothing to fix.")
-    if errors:
-        lines += ["", "API notes: " + "; ".join(e.get("message", str(e)) for e in errors[:10])]
     if filled:
         lines += ["", f"Updated {filled} product photos."]
     REPORT.write_text("\n".join(lines) + "\n")
