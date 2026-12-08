@@ -1,0 +1,96 @@
+name: Quality check
+
+# Runs after every "Build shop pages" and "Amazon product check" run (and once a
+# day). Waits for GitHub Pages to publish, then opens every live page on phone
+# and desktop with the real product photos loaded and checks: pages load,
+# photos fit their frames, no broken images, no sideways scrolling, every
+# Amazon link has a tracking tag, disclosures are in the footer, pick counts
+# match data/shop.json, and the shop rules pass. Problems go into the
+# "Quality check" issue, which closes itself once everything passes again.
+on:
+  workflow_run:
+    workflows: ["Build shop pages", "Amazon product check"]
+    types: [completed]
+  schedule:
+    - cron: '47 0 * * *'   # 8:47am Manila
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pages: read
+  actions: read
+
+concurrency:
+  group: quality-check
+  cancel-in-progress: true
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wait for GitHub Pages to publish the latest version
+        run: |
+          for i in $(seq 1 30); do
+            S=$(gh api repos/$REPO/pages/builds/latest -q .status 2>/dev/null || echo unknown)
+            echo "Pages build: $S"
+            [ "$S" = "built" ] && break
+            [ "$S" = "errored" ] && { echo "PAGES_ERROR=1" >> $GITHUB_ENV; break; }
+            sleep 10
+          done
+          sleep 20
+      - name: Check the shop rules
+        id: rules
+        continue-on-error: true
+        run: python gen/build.py --check
+      - name: Check every live page on phone and desktop
+        id: pages
+        continue-on-error: true
+        env:
+          CHROME: /usr/bin/google-chrome
+          BASE: https://yourcozyneighbor.github.io
+        run: |
+          npm install --no-save --no-package-lock puppeteer-core@23 >/dev/null
+          node gen/quality_check.js
+      - name: Report
+        run: |
+          {
+            cat qa-report.md 2>/dev/null || echo "# Quality check"
+            echo
+            if [ "${{ github.event_name }}" = "workflow_run" ] && [ "${{ github.event.workflow_run.conclusion }}" != "success" ]; then
+              echo "- The **${{ github.event.workflow_run.name }}** run before this check ended as **${{ github.event.workflow_run.conclusion }}**: ${{ github.event.workflow_run.html_url }}"
+            fi
+            [ "${{ steps.rules.outcome }}" = "failure" ] && echo "- The shop rules check failed (python gen/build.py --check). Open this run for details."
+            [ -n "$PAGES_ERROR" ] && echo "- GitHub Pages failed to publish the latest version."
+            [ "${{ steps.pages.outcome }}" = "failure" ] && [ ! -s qa-report.md ] && echo "- The page check could not run. Open this run for details."
+            echo
+            echo "Run: ${{ github.server_url }}/$REPO/actions/runs/${{ github.run_id }}"
+          } > report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          FAIL=0
+          [ "${{ steps.rules.outcome }}" = "failure" ] && FAIL=1
+          [ "${{ steps.pages.outcome }}" = "failure" ] && FAIL=1
+          [ -n "$PAGES_ERROR" ] && FAIL=1
+          if [ "${{ github.event_name }}" = "workflow_run" ] && [ "${{ github.event.workflow_run.conclusion }}" = "failure" ]; then FAIL=1; fi
+          N=$(gh api "repos/$REPO/issues?state=open&per_page=100" -q '[.[] | select(.title=="Quality check")][0].number // empty')
+          if [ "$FAIL" = "1" ]; then
+            if [ -n "$N" ]; then gh api -X PATCH repos/$REPO/issues/$N -F body=@report.md >/dev/null
+            else gh api repos/$REPO/issues -f title="Quality check" -F body=@report.md >/dev/null; fi
+            exit 1
+          elif [ -n "$N" ]; then
+            gh api repos/$REPO/issues/$N/comments -f body="All checks pass again. Closing." >/dev/null
+            gh api -X PATCH repos/$REPO/issues/$N -f state=closed >/dev/null
+          fi

@@ -345,6 +345,8 @@ p{margin:0 0 14px}
 .prime-inline.is-compact .prime-split ~ .fine{display:none}
 /* desktop: shorter picture area so the first row of buttons sits on the first screen */
 @media(min-width:621px){.is-shop .product.is-tile .ph:not(.has-photo){aspect-ratio:auto;height:130px}}
+/* rows that mix photos and icons: icon tiles match the photo tiles' height */
+@media(min-width:621px){.is-shop .products.grid:has(.ph.has-photo) .product.is-tile .ph:not(.has-photo){aspect-ratio:16/10;height:auto}}
 /* home: one slim Prime line (no sidebar box), no floating finder bubble over the picks */
 .is-home .layout > .side{display:none!important}
 .is-home .layout > .content > .prime-inline{display:block!important}
