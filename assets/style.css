@@ -304,8 +304,9 @@ p{margin:0 0 14px}
 
 /* ---------- Dec 2026 conversion pass ---------- */
 /* real product photo in a pick tile (data "img"), replaces the icon */
-.product.is-tile .ph.has-photo{padding:0;background:#fff}
-.product.is-tile .ph.has-photo .photo{width:100%;height:100%;object-fit:contain;padding:10px}
+.product.is-tile .ph.has-photo{padding:0;background:#fff;position:relative;overflow:hidden}
+/* photo sits inside the tile's frame, so tall bottles can't stretch the card */
+.product.is-tile .ph.has-photo .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
 /* phones: no header search on shop pages, so the first pick shows on the first screen */
 @media(max-width:620px){
   .is-shop .site-head .site-search{display:none}
