@@ -1,7 +1,31 @@
 {
-  "fetched_at": "2026-12-08T00:19:46+00:00",
+  "fetched_at": "2026-12-08T00:25:30+00:00",
   "marketplace": "www.amazon.com",
   "products": {
+    "B00018RRRK": {
+      "asin": "B00018RRRK",
+      "title": "Cuisinart Supreme Grind Electric Burr Coffee Grinder, 18 Settings, DBM-8P1 | Grind settings for drip, espresso and French press, 4–18-cup selector, 8 oz. bean hopper and automatic shutoff",
+      "image": "https://m.media-amazon.com/images/I/31wrgCFcR1L._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00018RRRK?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$59.95",
+      "amount": 59.95,
+      "list_price": "$74.95",
+      "availability": "IN_STOCK",
+      "availability_msg": "In Stock",
+      "deal": null
+    },
+    "B001E0KWX0": {
+      "asin": "B001E0KWX0",
+      "title": "Torani Butter Pecan Syrup",
+      "image": "https://m.media-amazon.com/images/I/31U+dHl7FtL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B001E0KWX0?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$18.93",
+      "amount": 18.93,
+      "list_price": null,
+      "availability": "IN_STOCK_SCARCE",
+      "availability_msg": "Only 1 left in stock - order soon.",
+      "deal": null
+    },
     "B003GSK4CW": {
       "asin": "B003GSK4CW",
       "title": "Torani Syrup Pump, 750 ML (Pack of 5)",
@@ -192,18 +216,6 @@
       "list_price": null,
       "availability": "IN_STOCK",
       "availability_msg": "In Stock",
-      "deal": null
-    },
-    "B07FNRXFTD": {
-      "asin": "B07FNRXFTD",
-      "title": "YouCopia StoraLid Food Container Lid Organizer for Kitchen Cabinet Storage with 5 Adjustable Dividers, 10.5''D × 13.4''W × 3.3''H, Large Classic Edition, White",
-      "image": "https://m.media-amazon.com/images/I/41Ti93CM6kL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B07FNRXFTD?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
-      "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
       "deal": null
     },
     "B07FPQ1Y7H": {
@@ -518,16 +530,16 @@
       "availability_msg": "In Stock",
       "deal": "Limited time deal"
     },
-    "B091FXQQMQ": {
-      "asin": "B091FXQQMQ",
-      "title": "Kasa Smart Plug Ultra Mini 15A, EP10P2, Smart Home Wi-Fi Outlet | Works with Alexa & Google Home, No Hub Required, UP Certified, 2.4GHz Wi-Fi Only, 2-Pack, White",
-      "image": "https://m.media-amazon.com/images/I/31d+RuyyC5S._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B091FXQQMQ?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
+    "B091FXLMS8": {
+      "asin": "B091FXLMS8",
+      "title": "Kasa Smart Plug Ultra Mini 15A, EP10P4, Smart Home Wi-Fi Outlet | Works with Alexa & Google Home, No Hub Required, UP Certified, 2.4GHz Wi-Fi Only, 4-Pack, White",
+      "image": "https://m.media-amazon.com/images/I/41tyjDiDGgL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B091FXLMS8?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$29.79",
+      "amount": 29.79,
       "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
+      "availability": "IN_STOCK",
+      "availability_msg": "In Stock",
       "deal": null
     },
     "B091HFNK8G": {
@@ -576,6 +588,18 @@
       "list_price": "$34.99",
       "availability": "IN_STOCK_SCARCE",
       "availability_msg": "Only 19 left in stock - order soon.",
+      "deal": null
+    },
+    "B0986VFBWQ": {
+      "asin": "B0986VFBWQ",
+      "title": "Umilife Large Bamboo Food Container Lid Organizer for Kitchen Cabinet | Adjustable slots - Premium bamboo, pretty color - Sturdy versatile caddy for snack, spice in drawer - Anti-Skid Silicone Pads",
+      "image": "https://m.media-amazon.com/images/I/41j-G3MdhOL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0986VFBWQ?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$22.97",
+      "amount": 22.97,
+      "list_price": null,
+      "availability": "IN_STOCK",
+      "availability_msg": "In Stock",
       "deal": null
     },
     "B09B2SBHQK": {
@@ -682,6 +706,18 @@
       "price": "$99.99",
       "amount": 99.99,
       "list_price": "$104.99",
+      "availability": "IN_STOCK",
+      "availability_msg": "In Stock",
+      "deal": null
+    },
+    "B09X3WGJ3R": {
+      "asin": "B09X3WGJ3R",
+      "title": "CASABREWS CM5418 Compact Espresso Machine with Milk Frothing Steam Wand | Stainless Steel, 20-Bar Pump, Built-in Pressure Gauge, Powerful Steam Wand for Cappuccino Latte for Home, 34oz Water Tank",
+      "image": "https://m.media-amazon.com/images/I/41aIwCGydGL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B09X3WGJ3R?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$139.99",
+      "amount": 139.99,
+      "list_price": null,
       "availability": "IN_STOCK",
       "availability_msg": "In Stock",
       "deal": null
@@ -1130,6 +1166,18 @@
       "availability_msg": "",
       "deal": null
     },
+    "B0D3PWZC7F": {
+      "asin": "B0D3PWZC7F",
+      "title": "Jowels Natural Linen Fabric Shower Curtains for Bathroom, 72x72 | Cream Linen Shower Curtains Set, Waterproof Washable Weighted Textile, Metal Hooks, Hotel Boho Farmhouse Bathroom Decor",
+      "image": "https://m.media-amazon.com/images/I/41Srj1Sj1cL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0D3PWZC7F?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$18.89",
+      "amount": 18.89,
+      "list_price": "$20.99",
+      "availability": "IN_STOCK",
+      "availability_msg": "In Stock",
+      "deal": "Limited time deal"
+    },
     "B0D5YCSK11": {
       "asin": "B0D5YCSK11",
       "title": "30Pcs Mini Christmas Trees Artificial Christmas Tree Bottle Brush Trees with Wooden Base for Christmas Decor Christmas Party Home Table Craft Decorations(Green-A)",
@@ -1175,7 +1223,7 @@
       "amount": 29.69,
       "list_price": "$32.99",
       "availability": "IN_STOCK_SCARCE",
-      "availability_msg": "Only 5 left in stock - order soon.",
+      "availability_msg": "Only 9 left in stock - order soon.",
       "deal": "Limited time deal"
     },
     "B0D7HX5D98": {
@@ -1212,18 +1260,6 @@
       "list_price": null,
       "availability": "IN_STOCK",
       "availability_msg": "In Stock",
-      "deal": null
-    },
-    "B0DF28H1RD": {
-      "asin": "B0DF28H1RD",
-      "title": "Neretva Stainless Steel Espresso Grinder with Portafilter Holder, White",
-      "image": "https://m.media-amazon.com/images/I/31J8GP3VEbL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0DF28H1RD?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
-      "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
       "deal": null
     },
     "B0DFPWMZ2W": {
@@ -1283,7 +1319,7 @@
       "amount": 29.95,
       "list_price": null,
       "availability": "IN_STOCK_SCARCE",
-      "availability_msg": "Only 13 left in stock (more on the way).",
+      "availability_msg": "Only 12 left in stock (more on the way).",
       "deal": null
     },
     "B0DRFMCH7T": {
@@ -1320,18 +1356,6 @@
       "list_price": null,
       "availability": "IN_STOCK",
       "availability_msg": "In Stock",
-      "deal": null
-    },
-    "B0DTMFWYRJ": {
-      "asin": "B0DTMFWYRJ",
-      "title": "Torani Coffee Syrup, Butter Pecan Flavor, Pump Included, 25.4 Fl Oz | Sweeten & Add Decadent Flavoring to Café-Style Drinks & Desserts | Made with Pure Cane Sugar | Coffee Bar Essentials",
-      "image": "https://m.media-amazon.com/images/I/41OiRInlFHL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0DTMFWYRJ?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
-      "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
       "deal": null
     },
     "B0DYJRHN6P": {
@@ -1478,18 +1502,6 @@
       "availability_msg": "In Stock",
       "deal": null
     },
-    "B0FMK8SVDK": {
-      "asin": "B0FMK8SVDK",
-      "title": "Seasonwood Extra Long Linen Shower Curtain Neutral Farmhouse Linen Shower Curtains for Bathroom Boho Bathroom Decor with 12 Sturdy Stainless Steel Sliding Hangers(Beige,72x96 Inches)",
-      "image": "https://m.media-amazon.com/images/I/41ezZRg8cZL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0FMK8SVDK?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
-      "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
-      "deal": null
-    },
     "B0FP16QMYR": {
       "asin": "B0FP16QMYR",
       "title": "12Pcs Burgundy Velvet Ribbon Bows Christmas Tree Decorations,5in x 10in Xmas Ornaments for Tree Home Party Front Door Wreath Garland Holiday Decor",
@@ -1622,6 +1634,18 @@
       "availability_msg": "In Stock",
       "deal": null
     },
+    "B0H282P5MC": {
+      "asin": "B0H282P5MC",
+      "title": "Aneco 24 Inch Halloween Wreath for Front Door with Lights Pre-Lit Gothic Pumpkin Wreath Halloween Decorations for Home Porch Table Centerpiece Window Wall Holiday Party Decor",
+      "image": "https://m.media-amazon.com/images/I/51E6kXOFCFL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0H282P5MC?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
+      "price": "$25.99",
+      "amount": 25.99,
+      "list_price": "$36.99",
+      "availability": "IN_STOCK",
+      "availability_msg": "In Stock",
+      "deal": null
+    },
     "B0H2CLQS8M": {
       "asin": "B0H2CLQS8M",
       "title": "LarqeeWare Ceramic Small Baking Dish,1.5 quart Casserole Dish for Oven Safe | Individual Lasagna Pan for 1~2 Serving, Rectangular Bakeware with Handles, Microwave/Freezer/Dishwasher Safe|Sage Teal Gift",
@@ -1632,18 +1656,6 @@
       "list_price": null,
       "availability": "IN_STOCK",
       "availability_msg": "In Stock",
-      "deal": null
-    },
-    "B0H2VW2D7M": {
-      "asin": "B0H2VW2D7M",
-      "title": "HIBREW H10B Lite Programmable Espresso Machine with LED Display | 20 Bar Compact Stainless Steel Coffee Maker with Milk Frother, 51mm Portafilter for Cappuccino Latte",
-      "image": "https://m.media-amazon.com/images/I/41akwknkZeL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0H2VW2D7M?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
-      "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
       "deal": null
     },
     "B0H6HBS3JL": {
@@ -1692,18 +1704,6 @@
       "list_price": "$65.99",
       "availability": "IN_STOCK_SCARCE",
       "availability_msg": "Only 1 left in stock - order soon.",
-      "deal": null
-    },
-    "B0H8S4T52K": {
-      "asin": "B0H8S4T52K",
-      "title": "22-Inch Black and Purple Halloween Wreath for Front Door with Light String | A dried-vine base, gold accents and pumpkin faces add gothic mood to walls, entryways and parties; DIY multicolor lights",
-      "image": "https://m.media-amazon.com/images/I/51OhreyoxNL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0H8S4T52K?tag=conradotropaj-20&linkCode=ogi&th=1&psc=1",
-      "price": null,
-      "amount": null,
-      "list_price": null,
-      "availability": "OUT_OF_STOCK",
-      "availability_msg": "Currently unavailable.",
       "deal": null
     },
     "B0HBPQV7HL": {
