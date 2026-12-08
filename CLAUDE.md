@@ -23,5 +23,12 @@ Static GitHub Pages site: affiliate Quick Shop landing pages for Pinterest traff
 - Never drop or change an affiliate URL while editing copy.
 - `assets/analytics.js` sends GA4 `amazon_click` with shop, product and placement.
 
+## Amazon Creators API (product data)
+- Secrets `AMAZON_CREDENTIAL_ID`, `AMAZON_CREDENTIAL_SECRET`; variables `AMAZON_CREDENTIAL_VERSION` (default 3.1), `AMAZON_PARTNER_TAG`, `AMAZON_FILL_IMAGES`. The API only runs in Actions (this workspace can't reach it and has no keys).
+- `gen/amazon_api.py`: client. `gen/refresh_products.py`: daily "Amazon product check" workflow; maps picks to ASINs (`data/asin-map.json`, or an `asin` field on a pick when a short link can't be resolved), saves `data/amazon.json` (title, photo, price, stock, fetched time) and `data/product-check.md`, opens/closes the "Amazon product check" issue. Photos go on picks only with `AMAZON_FILL_IMAGES=true`.
+- Product sourcing: `gh workflow run amazon-search.yml -f keywords="..." -f min_price=20` then read the run summary (`gh run view --log`). Use this instead of browsing Amazon.
+- API gives no star ratings. Prices are stored, not shown; if prices ever go on a page, show the fetched time and keep the daily refresh on.
+- Access lapses after 30 days with no qualifying sales; a failed check usually means that or a wrong secret.
+
 ## Checking work cheaply
 Run `python gen/build.py --check` first. Every push runs the "Build shop pages" workflow: rebuild + rules, then `gen/test_pages.js` in Chrome on every page at phone and desktop size. Check it with `gh run list -L 2` (and `gh run view --log-failed` if red) instead of taking screenshots. Use a screenshot only to preview one page for the owner.

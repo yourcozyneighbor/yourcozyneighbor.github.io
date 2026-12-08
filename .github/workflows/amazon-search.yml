@@ -1,0 +1,49 @@
+name: Amazon product search
+
+# Run it from the Actions tab (or the GitHub app): type what you're looking
+# for, get a table of Amazon products with photo, price, stock, ASIN and a
+# tagged link in the run summary. Nothing is changed in the repo.
+on:
+  workflow_dispatch:
+    inputs:
+      keywords:
+        description: 'What to search for'
+        required: true
+      min_price:
+        description: 'Lowest price in $ (optional)'
+        required: false
+      max_price:
+        description: 'Highest price in $ (optional)'
+        required: false
+      tag:
+        description: 'Tracking ID for the links'
+        required: false
+        default: 'ycnblog-20'
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+      AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
+      AMAZON_CREDENTIAL_VERSION: ${{ vars.AMAZON_CREDENTIAL_VERSION || '3.1' }}
+      AMAZON_PARTNER_TAG: ${{ vars.AMAZON_PARTNER_TAG || 'conradotropaj-20' }}
+      SEARCH_LINK_TAG: ${{ inputs.tag }}
+      KEYWORDS: ${{ inputs.keywords }}
+      MIN_PRICE: ${{ inputs.min_price }}
+      MAX_PRICE: ${{ inputs.max_price }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Search Amazon
+        run: |
+          ARGS=()
+          [ -n "$MIN_PRICE" ] && ARGS+=(--min "$MIN_PRICE")
+          [ -n "$MAX_PRICE" ] && ARGS+=(--max "$MAX_PRICE")
+          python gen/search_amazon.py "$KEYWORDS" "${ARGS[@]}"

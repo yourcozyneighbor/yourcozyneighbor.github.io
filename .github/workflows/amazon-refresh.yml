@@ -1,0 +1,72 @@
+name: Amazon product check
+
+# Every morning (6:17 Manila time) and on demand: matches every Quick Shop pick
+# to its Amazon product, pulls fresh title/photo/price/stock from the Creators
+# API, saves data/amazon.json + data/product-check.md, and opens (or closes)
+# an issue named "Amazon product check" when something is out of stock or gone.
+# Product photos are only put on the pages when the repo variable
+# AMAZON_FILL_IMAGES is "true" (or you tick the box when running it by hand).
+on:
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+    inputs:
+      fill_images:
+        description: 'Put Amazon product photos on the picks'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: build-shop
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+      AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
+      AMAZON_CREDENTIAL_VERSION: ${{ vars.AMAZON_CREDENTIAL_VERSION || '3.1' }}
+      AMAZON_PARTNER_TAG: ${{ vars.AMAZON_PARTNER_TAG || 'conradotropaj-20' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check every pick on Amazon
+        id: check
+        run: |
+          FLAG=""
+          if [ "${{ inputs.fill_images }}" = "true" ] || [ "${{ vars.AMAZON_FILL_IMAGES }}" = "true" ]; then FLAG="--fill-images"; fi
+          python gen/refresh_products.py $FLAG
+      - name: Rebuild pages and save
+        run: |
+          set -euo pipefail
+          python gen/build.py
+          git add -A -- data/amazon.json data/asin-map.json data/product-check.md data/shop.json '*/index.html' index.html assets/search-index.js
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
+            commit -m "Amazon product check $(date -u +%F)"
+          git push
+          # Pushes from this job don't start other workflows, so run the page tests directly.
+          if ! git diff --quiet HEAD~1 -- data/shop.json; then gh workflow run build-shop.yml --ref main; fi
+      - name: Open or close the "Amazon product check" issue
+        if: always() && steps.check.outcome != 'skipped'
+        run: |
+          N=$(gh issue list --state open --search '"Amazon product check" in:title' --json number -q '.[0].number')
+          if [ "${{ steps.check.outcome }}" = "failure" ]; then
+            BODY="The daily Amazon check failed. Open the run for details: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          elif [ "${{ steps.check.outputs.problems }}" != "0" ]; then
+            BODY="$(cat data/product-check.md)"
+          else
+            if [ -n "$N" ]; then gh issue close "$N" -c "All picks are back in stock and matched."; fi
+            exit 0
+          fi
+          if [ -n "$N" ]; then gh issue edit "$N" --body "$BODY"; else gh issue create --title "Amazon product check" --body "$BODY"; fi
