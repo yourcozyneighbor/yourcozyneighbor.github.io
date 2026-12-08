@@ -798,7 +798,8 @@
               "text": "Stack your station up",
               "href": "https://link.amazon/B0aKpFMdP"
             }
-          ]
+          ],
+          "check": false
         },
         {
           "id": "syrup-rack",
@@ -2101,7 +2102,8 @@
               "href": "https://link.amazon/B061YWQcU"
             }
           ],
-          "win": "A living area that feels like its own room"
+          "win": "A living area that feels like its own room",
+          "check": false
         },
         {
           "id": "throw",
@@ -3077,7 +3079,8 @@
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
-          "win": "Mugs and toppings without the counter crowding"
+          "win": "Mugs and toppings without the counter crowding",
+          "check": false
         },
         {
           "id": "carafe",
@@ -5954,7 +5957,8 @@
               "href": "https://link.amazon/B061YWQcU"
             }
           ],
-          "win": "A washable rug that leaves room in your budget"
+          "win": "A washable rug that leaves room in your budget",
+          "check": false
         }
       ]
     }
