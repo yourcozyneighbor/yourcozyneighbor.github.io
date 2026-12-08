@@ -6,11 +6,12 @@
 
 1. Finds each pick's ASIN: the pick's "asin" field, an /dp/ASIN link, or by
    following its short link (link.amazon, urlgeni.us, amzn.to). Results are
-   cached in data/asin-map.json.
+   cached in data/asin-map.json (ASINs may be kept; other Amazon data may not).
 2. Asks the Creators API for title, photo, price and stock (10 per call).
-3. Writes data/amazon.json (fresh data, with the time it was fetched) and
-   data/product-check.md (anything out of stock, gone or unmatched).
-Prices are stored, not shown on the pages.
+3. Writes data/amazon.json (run-only, never committed: Amazon allows caching
+   its data for 24 hours at most) and data/product-check.md.
+Photo links on picks are renewed every run; Amazon allows keeping an image
+link for 24 hours, so the workflow runs twice a day.
 """
 import argparse
 import datetime as dt
@@ -34,7 +35,7 @@ REPORT = ROOT / "data" / "product-check.md"
 
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d|exec/obidos/ASIN)/([A-Z0-9]{10})(?:[/?&#]|$)", re.I)
 AMAZON_HOSTS = ("link.amazon", "amazon.com", "amzn.to", "amzn.com", "urlgeni.us")
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"
+UA = "Agent/YCN-ShopCheck (+https://yourcozyneighbor.github.io/)"  # IP License s4: agents identify themselves
 BAD = {"OUT_OF_STOCK": "Out of stock", "UNAVAILABLE": "Unavailable", "NO_OFFER": "No new offer on Amazon"}
 
 
@@ -130,6 +131,9 @@ def main():
     for slug, p, asin in rows:
         info = products.get(asin)
         if not info:
+            if args.fill_images and "media-amazon.com" in p.get("img", ""):
+                p.pop("img")  # IP License: remove content no longer on Amazon
+                filled += 1
             why = ("The API can't see this product (it may still be for sale). Tap its link to confirm"
                    if asin in hidden else "Amazon didn't return this product. It may have been removed")
             problems.append((slug, p["id"], p.get("name", ""), asin, why))

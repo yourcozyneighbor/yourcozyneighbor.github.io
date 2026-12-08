@@ -1,15 +1,16 @@
 name: Amazon product check
 
-# Every morning (6:17 Manila time) and on demand: matches every Quick Shop pick
+# Twice a day (6:17am and 6:17pm Manila time) and on demand: matches every Quick Shop pick
 # to its Amazon product, pulls fresh title/photo/price/stock from the Creators
-# API, saves data/amazon.json + data/product-check.md, and opens (or closes)
+# API, saves data/product-check.md, and opens (or closes)
 # an issue named "Amazon product check" when something is out of stock or gone.
 # Product photo links are refreshed on every run (Amazon allows storing an
 # image link for up to 24 hours). Set repo variable AMAZON_FILL_IMAGES to
 # "false" to stop putting Amazon photos on the picks.
 on:
   schedule:
-    - cron: '17 22 * * *'
+    - cron: '17 22 * * *'   # 6:17am Manila
+    - cron: '17 10 * * *'   # 6:17pm Manila (photo links must be renewed within 24 hours)
   workflow_dispatch:
     inputs:
       fill_images:
@@ -51,7 +52,7 @@ jobs:
         run: |
           set -euo pipefail
           python gen/build.py
-          git add -A -- data/amazon.json data/asin-map.json data/product-check.md data/shop.json '*/index.html' index.html assets/search-index.js
+          git add -A -- data/asin-map.json data/product-check.md data/shop.json '*/index.html' index.html assets/search-index.js
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
             commit -m "Amazon product check $(date -u +%F)"
