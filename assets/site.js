@@ -327,7 +327,8 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     'spring-decor': { tulips: 'tulip', vases: 'amphora', wreath: 'leaf', pillows: 'blossom', 'shower-linen': 'shower', 'shower-washable': 'bathtub' },
     'sugar-cookie-latte': { 'almond-extract': 'chestnut', 'pump-bottle': 'lotion', coffee: 'beans', sprinkles: 'confetti', 'oat-milk': 'milk', frother: 'cyclone' },
     'two-season-coffee-bar': { organizer: 'file-box', carafe: 'teapot', 'syrup-rack': 'file-cabinet', cabinet: 'plug' },
-    'valentines-porch': { wreath: 'heart-ribbon', 'door-sign': 'wave', 'porch-sign': 'wood', doormat: 'heart', garland: 'cherries', pillows: 'two-hearts' }
+    'valentines-porch': { wreath: 'heart-ribbon', 'door-sign': 'wave', 'porch-sign': 'wood', doormat: 'heart', garland: 'cherries', pillows: 'two-hearts' },
+    'valentine-gifts': { 'heated-throw': 'ewe', frother: 'milk', 'heart-waffle': 'waffle', 'bed-tray': 'wood', 'mug-warmer': 'coffee', 'candle-lamp': 'candle', diffuser: 'cloud', 'couple-mugs': 'two-hearts' }
   };
   var pageIcons = ICONS[slug] || {};
   var TINTS = ['#FBE3E1', '#E3EEF7', '#EDE6F5', '#E4F1E4', '#FFF3D6', '#E1F0E6', '#FDEBDD'];

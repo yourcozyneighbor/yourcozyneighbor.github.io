@@ -6132,6 +6132,276 @@
           "check": false
         }
       ]
+    },
+    "valentine-gifts": {
+      "eyebrow": "Valentine's Gift Quick Shop · 8 Picks",
+      "h1": "Give a Cozy Gift They'll Use Every Day",
+      "lede": "Skip the gift that ends up in a drawer. Pick the one that fits how your person spends their evenings at home.",
+      "picks": [
+        {
+          "id": "heated-throw",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Bedsure Heated Throw with Preheat",
+          "facts": [
+            [
+              "Best for:",
+              "The one who is always cold on the couch."
+            ],
+            [
+              "Why it works:",
+              "A soft grey throw with a preheat mode, 6 heat levels and 6 timer settings, per the listing."
+            ],
+            [
+              "Check before you buy:",
+              "Throw size if you plan to share it, and the care steps for the controller."
+            ],
+            [
+              "Skip it if:",
+              "They run warm or already own an electric blanket."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Warm up your couch nights",
+              "href": "https://www.amazon.com/dp/B0BZR6YBHK?tag=conradotropaj-20"
+            }
+          ],
+          "win": "A gift they reach for every night",
+          "img": "https://m.media-amazon.com/images/I/51HH3nDrCDL._SL500_.jpg"
+        },
+        {
+          "id": "frother",
+          "num": "02",
+          "label": "Budget Pick",
+          "name": "Zulay Kitchen Milk Frother Gift Set",
+          "facts": [
+            [
+              "Best for:",
+              "The coffee lover who still buys lattes out."
+            ],
+            [
+              "Why it works:",
+              "A handheld frother wand with its own stand and cup, so it arrives ready to give."
+            ],
+            [
+              "Check before you buy:",
+              "The power type on the listing, so you can add batteries if needed."
+            ],
+            [
+              "Skip it if:",
+              "They already have an espresso machine with a steam wand."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Start your at-home latte dates",
+              "href": "https://www.amazon.com/dp/B07QZZG8XX?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Café lattes at home, gifted for less",
+          "img": "https://m.media-amazon.com/images/I/51qj59NtapL._SL500_.jpg"
+        },
+        {
+          "id": "heart-waffle",
+          "num": "03",
+          "label": "Upgrade Pick",
+          "name": "Dash Multi Mini Heart Waffle Maker",
+          "facts": [
+            [
+              "Best for:",
+              "A stay-in Valentine breakfast date."
+            ],
+            [
+              "Why it works:",
+              "Makes 6 small heart waffles at once, so breakfast for two comes out together."
+            ],
+            [
+              "Check before you buy:",
+              "Counter and cabinet space; it is wider than a single mini waffle maker."
+            ],
+            [
+              "Skip it if:",
+              "Storage is tight and waffles are a once-a-year thing."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Plan your heart waffle breakfast",
+              "href": "https://www.amazon.com/dp/B0BBK9XTNN?tag=conradotropaj-20"
+            }
+          ],
+          "win": "A Valentine breakfast you make together",
+          "img": "https://m.media-amazon.com/images/I/41oaDcnSCnL._SL500_.jpg"
+        },
+        {
+          "id": "bed-tray",
+          "num": "04",
+          "label": "Breakfast in Bed",
+          "name": "VaeFae Acacia Bed Tray (Medium)",
+          "facts": [
+            [
+              "Best for:",
+              "Serving breakfast in bed or a laptop movie night."
+            ],
+            [
+              "Why it works:",
+              "Acacia wood with folding legs and handles, so it carries and stores flat."
+            ],
+            [
+              "Check before you buy:",
+              "Tray size against two plates and two mugs."
+            ],
+            [
+              "Skip it if:",
+              "Nobody in your home eats in bed."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Serve your breakfast in bed",
+              "href": "https://www.amazon.com/dp/B09WMNMJL4?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Breakfast in bed without the balancing act",
+          "img": "https://m.media-amazon.com/images/I/41p5Av7u3SL._SL500_.jpg"
+        },
+        {
+          "id": "mug-warmer",
+          "num": "05",
+          "label": "Desk Gift",
+          "name": "SWEETFULL Wood Mug Warmer with Timer",
+          "facts": [
+            [
+              "Best for:",
+              "The person who forgets their coffee on the desk."
+            ],
+            [
+              "Why it works:",
+              "A wood-look warmer with 3 temperature settings and a timer, per the listing."
+            ],
+            [
+              "Check before you buy:",
+              "Their mugs have flat bottoms; warmers heat best through flat contact."
+            ],
+            [
+              "Skip it if:",
+              "They only drink iced coffee."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Give your coffee lover warm sips",
+              "href": "https://www.amazon.com/dp/B0CQ2JGJ4T?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Every coffee stays warm to the last sip",
+          "img": "https://m.media-amazon.com/images/I/41iYMwnLRUL._SL500_.jpg"
+        },
+        {
+          "id": "candle-lamp",
+          "num": "06",
+          "label": "Cozy Glow",
+          "name": "Marycele Candle Warmer Lamp with Timer",
+          "facts": [
+            [
+              "Best for:",
+              "Renters and anyone nervous about open flames."
+            ],
+            [
+              "Why it works:",
+              "A lamp that melts a jar candle from above, with 4 dimming levels and a timer."
+            ],
+            [
+              "Check before you buy:",
+              "Their favorite jar candle fits under the shade height."
+            ],
+            [
+              "Skip it if:",
+              "They love the flicker of a real flame."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Light up your cozy evenings",
+              "href": "https://www.amazon.com/dp/B0BWJRJYS7?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Candle glow and scent without the flame",
+          "img": "https://m.media-amazon.com/images/I/41BNE5ybIjL._SL500_.jpg"
+        },
+        {
+          "id": "diffuser",
+          "num": "07",
+          "label": "Calm Corner",
+          "name": "InnoGear 150ml Ceramic Diffuser (White)",
+          "facts": [
+            [
+              "Best for:",
+              "A nightstand or a small bedroom."
+            ],
+            [
+              "Why it works:",
+              "A white ceramic stone cover that looks like decor, not an appliance."
+            ],
+            [
+              "Check before you buy:",
+              "Whether oils are included; plan to add a small set."
+            ],
+            [
+              "Skip it if:",
+              "You have cats or birds; many essential oils are unsafe for pets."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Scent your slow evenings",
+              "href": "https://www.amazon.com/dp/B0CMD15Q2Q?tag=conradotropaj-20"
+            }
+          ],
+          "win": "A soft-scented room for slow evenings",
+          "img": "https://m.media-amazon.com/images/I/41Cv4uLzPEL._SL500_.jpg"
+        },
+        {
+          "id": "couple-mugs",
+          "num": "08",
+          "label": "Sweet Add-On",
+          "name": "Occasionals Kissing Couple Mug Set",
+          "facts": [
+            [
+              "Best for:",
+              "Tucking into a bigger gift or a breakfast tray."
+            ],
+            [
+              "Why it works:",
+              "Two mugs whose figures kiss when the mugs sit side by side."
+            ],
+            [
+              "Check before you buy:",
+              "Dishwasher and microwave notes on the listing."
+            ],
+            [
+              "Skip it if:",
+              "Their kitchen leans plain and minimal."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Pair up your morning coffee",
+              "href": "https://www.amazon.com/dp/B0CDH6HJG2?tag=conradotropaj-20"
+            }
+          ],
+          "win": "Morning coffee that feels like the two of you",
+          "img": "https://m.media-amazon.com/images/I/21g1zxHJDDL._SL500_.jpg"
+        }
+      ],
+      "search": {
+        "n": "Cozy Valentine's Gifts",
+        "s": "Seasonal & Hosting",
+        "d": "8 cozy at-home gifts they will use every day.",
+        "i": "https://images.unsplash.com/photo-1581368853306-f270786cf1b1?auto=format&fit=crop&w=160&q=75"
+      }
     }
   }
 }
