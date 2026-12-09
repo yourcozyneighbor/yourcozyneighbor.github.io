@@ -662,142 +662,9 @@
           "img": "https://m.media-amazon.com/images/I/31l5DpUhn0L._SL500_.jpg"
         },
         {
-          "id": "mug-tree",
-          "win": "Your favorite mug, always within reach",
-          "num": "02",
-          "label": "Space Saver",
-          "name": "Compact Mug Tree",
-          "facts": [
-            [
-              "Best for:",
-              "Small counters where mugs are eating up prep space."
-            ],
-            [
-              "Why it works:",
-              "Everyday mugs stay within reach while the counter stays clear."
-            ],
-            [
-              "Check before you buy:",
-              "Base stability, hook spacing and clearance under your cabinets."
-            ],
-            [
-              "Skip it if:",
-              "Your mugs live in a cabinet right above the machine."
-            ]
-          ],
-          "buttons": [
-            {
-              "text": "Keep your mugs in reach",
-              "href": "https://www.amazon.com/dp/B0B5XC83VN?tag=ycnshopp-20"
-            }
-          ],
-          "img": "https://m.media-amazon.com/images/I/51sXE4wvy1L._SL500_.jpg"
-        },
-        {
-          "id": "syrup",
-          "win": "Pour your café order at home",
-          "num": "03",
-          "label": "Matching Pick",
-          "name": "Glass Syrup Dispensers",
-          "facts": [
-            [
-              "Best for:",
-              "Daily syrup drinkers who want one tidy, matching row."
-            ],
-            [
-              "Why it works:",
-              "Clear bottles with pumps and simple labels make flavors easy to grab and refill."
-            ],
-            [
-              "Check before you buy:",
-              "Pump fit, bottle height under your cabinets and cleaning instructions."
-            ],
-            [
-              "Skip it if:",
-              "You drink your coffee black."
-            ]
-          ],
-          "buttons": [
-            {
-              "text": "Set up your syrup bar",
-              "href": "https://www.amazon.com/dp/B0DYJRHN6P?tag=ycnshopp-20"
-            }
-          ],
-          "img": "https://m.media-amazon.com/images/I/41M7egLkZiL._SL500_.jpg"
-        },
-        {
-          "id": "espresso",
-          "win": "Café lattes without the café line",
-          "num": "04",
-          "label": "Optional Upgrade",
-          "name": "An Espresso Machine That Fits Your Counter",
-          "facts": [
-            [
-              "Best for:",
-              "Turning a styled corner into a working latte station."
-            ],
-            [
-              "Three to compare:",
-              "The <strong>CASABREWS CM5418</strong> is a compact, budget-friendly start with a milk-frothing steam wand. The <strong>Breville Bambino</strong> has one of the smallest footprints. The <strong>Breville Barista Express</strong> adds a built-in grinder but needs more height and depth."
-            ],
-            [
-              "Check before you buy:",
-              "Width, depth, height under cabinets (with room to fill the tank), steam wand clearance and a nearby outlet."
-            ],
-            [
-              "Skip it if:",
-              "You mostly drink drip coffee or your counter can't spare the depth."
-            ]
-          ],
-          "buttons": [
-            {
-              "text": "Start your latte mornings",
-              "href": "https://www.amazon.com/dp/B09X3WGJ3R?tag=ycnshopp-20"
-            },
-            {
-              "text": "Find your perfect machine",
-              "href": "https://link.amazon/B0b3sNviG",
-              "style": "alt"
-            }
-          ],
-          "img": "https://m.media-amazon.com/images/I/41aIwCGydGL._SL500_.jpg"
-        },
-        {
-          "id": "cabinet",
-          "win": "A real coffee bar, even with zero counter space",
-          "num": "05",
-          "label": "No Counter Space",
-          "name": "Astergrain Coffee Bar Cabinet With Fridge Space",
-          "facts": [
-            [
-              "Best for:",
-              "A coffee-by-day, wine-by-night bar in a dining nook or living room."
-            ],
-            [
-              "Why it works:",
-              "Wine glass racks, a fluted sliding door, a built-in charging station for your machine and an open bay for a mini fridge (19.69\" W x 19.29\" D x 33.27\" H)."
-            ],
-            [
-              "Drawback to know:",
-              "It's 42.5 inches wide and needs assembly. Measure your wall and your mini fridge first."
-            ],
-            [
-              "Skip it if:",
-              "You only have counter space, not wall space."
-            ]
-          ],
-          "buttons": [
-            {
-              "text": "Build your coffee corner",
-              "href": "https://www.amazon.com/dp/B0HKSYYYZJ?tag=ycnshopp-20"
-            }
-          ],
-          "img": "https://m.media-amazon.com/images/I/51b6Gr5FWiL._SL500_.jpg"
-        },
-        {
           "id": "station",
           "win": "Mugs, pods and matcha in one neat footprint",
-          "num": "06",
+          "num": "02",
           "label": "Creator Pick",
           "name": "BeeCoAoo 2-Tier Coffee Station Organizer",
           "facts": [
@@ -829,7 +696,7 @@
         {
           "id": "syrup-rack",
           "win": "Every syrup and pod in one tidy tower",
-          "num": "07",
+          "num": "03",
           "label": "Creator Pick",
           "name": "YUHFERA 3-Tier Syrup Rack With K-Cup Drawer",
           "facts": [
@@ -859,9 +726,41 @@
           "img": "https://m.media-amazon.com/images/I/51iLfgwcSmL._SL500_.jpg"
         },
         {
+          "id": "frother",
+          "win": "Foamy lattes, no steam wand needed",
+          "num": "04",
+          "label": "Creator Pick",
+          "name": "AirChef Milk Frother With Hanging Hook",
+          "facts": [
+            [
+              "Best for:",
+              "Lattes without a steam wand."
+            ],
+            [
+              "Why it works:",
+              "Variable speeds and a hook so it hangs on a mug tree."
+            ],
+            [
+              "Check before you buy:",
+              "Charging type."
+            ],
+            [
+              "Skip it if:",
+              "Your machine already has a wand."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Froth your own lattes",
+              "href": "https://www.amazon.com/dp/B0HFNB6R1W?tag=ycnshopp-20"
+            }
+          ],
+          "img": "https://m.media-amazon.com/images/I/4138x0gucvL._SL500_.jpg"
+        },
+        {
           "id": "cup-holder",
           "win": "To-go cups ready the moment guests arrive",
-          "num": "08",
+          "num": "05",
           "label": "Creator Pick",
           "name": "SIUNY Coffee Cup and Lid Holder",
           "facts": [
@@ -891,36 +790,132 @@
           "img": "https://m.media-amazon.com/images/I/51Lp3brCodL._SL500_.jpg"
         },
         {
-          "id": "frother",
-          "win": "Foamy lattes, no steam wand needed",
-          "num": "09",
+          "id": "carafe",
+          "win": "Hot coffee for everyone, no burner needed",
+          "num": "06",
           "label": "Creator Pick",
-          "name": "AirChef Milk Frother With Hanging Hook",
+          "name": "GiNT 51 oz Thermal Coffee Carafe",
           "facts": [
             [
               "Best for:",
-              "Lattes without a steam wand."
+              "Weekend pots and hosting."
             ],
             [
               "Why it works:",
-              "Variable speeds and a hook so it hangs on a mug tree."
+              "Double-walled steel keeps coffee hot without a burner."
             ],
             [
               "Check before you buy:",
-              "Charging type."
+              "Capacity and lid style."
             ],
             [
               "Skip it if:",
-              "Your machine already has a wand."
+              "You brew single cups."
             ]
           ],
           "buttons": [
             {
-              "text": "Froth your own lattes",
-              "href": "https://www.amazon.com/dp/B0HFNB6R1W?tag=ycnshopp-20"
+              "text": "Keep your coffee hot",
+              "href": "https://www.amazon.com/dp/B088D2SZR3?tag=ycnshopp-20"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/4138x0gucvL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg"
+        },
+        {
+          "id": "mug-tree",
+          "win": "Your favorite mug, always within reach",
+          "num": "07",
+          "label": "Space Saver",
+          "name": "Compact Mug Tree",
+          "facts": [
+            [
+              "Best for:",
+              "Small counters where mugs are eating up prep space."
+            ],
+            [
+              "Why it works:",
+              "Everyday mugs stay within reach while the counter stays clear."
+            ],
+            [
+              "Check before you buy:",
+              "Base stability, hook spacing and clearance under your cabinets."
+            ],
+            [
+              "Skip it if:",
+              "Your mugs live in a cabinet right above the machine."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Keep your mugs in reach",
+              "href": "https://www.amazon.com/dp/B0B5XC83VN?tag=ycnshopp-20"
+            }
+          ],
+          "img": "https://m.media-amazon.com/images/I/51sXE4wvy1L._SL500_.jpg"
+        },
+        {
+          "id": "syrup",
+          "win": "Pour your café order at home",
+          "num": "08",
+          "label": "Matching Pick",
+          "name": "Glass Syrup Dispensers",
+          "facts": [
+            [
+              "Best for:",
+              "Daily syrup drinkers who want one tidy, matching row."
+            ],
+            [
+              "Why it works:",
+              "Clear bottles with pumps and simple labels make flavors easy to grab and refill."
+            ],
+            [
+              "Check before you buy:",
+              "Pump fit, bottle height under your cabinets and cleaning instructions."
+            ],
+            [
+              "Skip it if:",
+              "You drink your coffee black."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Set up your syrup bar",
+              "href": "https://www.amazon.com/dp/B0DYJRHN6P?tag=ycnshopp-20"
+            }
+          ],
+          "img": "https://m.media-amazon.com/images/I/41M7egLkZiL._SL500_.jpg"
+        },
+        {
+          "id": "cabinet",
+          "win": "A real coffee bar, even with zero counter space",
+          "num": "09",
+          "label": "No Counter Space",
+          "name": "Astergrain Coffee Bar Cabinet With Fridge Space",
+          "facts": [
+            [
+              "Best for:",
+              "A coffee-by-day, wine-by-night bar in a dining nook or living room."
+            ],
+            [
+              "Why it works:",
+              "Wine glass racks, a fluted sliding door, a built-in charging station for your machine and an open bay for a mini fridge (19.69\" W x 19.29\" D x 33.27\" H)."
+            ],
+            [
+              "Drawback to know:",
+              "It's 42.5 inches wide and needs assembly. Measure your wall and your mini fridge first."
+            ],
+            [
+              "Skip it if:",
+              "You only have counter space, not wall space."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Build your coffee corner",
+              "href": "https://www.amazon.com/dp/B0HKSYYYZJ?tag=ycnshopp-20"
+            }
+          ],
+          "img": "https://m.media-amazon.com/images/I/51b6Gr5FWiL._SL500_.jpg"
         },
         {
           "id": "grinder",
@@ -955,36 +950,41 @@
           "img": "https://m.media-amazon.com/images/I/31wrgCFcR1L._SL500_.jpg"
         },
         {
-          "id": "carafe",
-          "win": "Hot coffee for everyone, no burner needed",
+          "id": "espresso",
+          "win": "Café lattes without the café line",
           "num": "11",
-          "label": "Creator Pick",
-          "name": "GiNT 51 oz Thermal Coffee Carafe",
+          "label": "Optional Upgrade",
+          "name": "An Espresso Machine That Fits Your Counter",
           "facts": [
             [
               "Best for:",
-              "Weekend pots and hosting."
+              "Turning a styled corner into a working latte station."
             ],
             [
-              "Why it works:",
-              "Double-walled steel keeps coffee hot without a burner."
+              "Three to compare:",
+              "The <strong>CASABREWS CM5418</strong> is a compact, budget-friendly start with a milk-frothing steam wand. The <strong>Breville Bambino</strong> has one of the smallest footprints. The <strong>Breville Barista Express</strong> adds a built-in grinder but needs more height and depth."
             ],
             [
               "Check before you buy:",
-              "Capacity and lid style."
+              "Width, depth, height under cabinets (with room to fill the tank), steam wand clearance and a nearby outlet."
             ],
             [
               "Skip it if:",
-              "You brew single cups."
+              "You mostly drink drip coffee or your counter can't spare the depth."
             ]
           ],
           "buttons": [
             {
-              "text": "Keep your coffee hot",
-              "href": "https://www.amazon.com/dp/B088D2SZR3?tag=ycnshopp-20"
+              "text": "Start your latte mornings",
+              "href": "https://www.amazon.com/dp/B09X3WGJ3R?tag=ycnshopp-20"
+            },
+            {
+              "text": "Find your perfect machine",
+              "href": "https://link.amazon/B0b3sNviG",
+              "style": "alt"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41aIwCGydGL._SL500_.jpg"
         }
       ],
       "search": {
@@ -3731,41 +3731,8 @@
           "img": "https://m.media-amazon.com/images/I/41gux7pN6LL._SL500_.jpg"
         },
         {
-          "id": "robot-vacuum",
-          "num": "03",
-          "label": "Big Time Saver",
-          "name": "Roborock Robot Vacuum",
-          "icon": "cyclone",
-          "facts": [
-            [
-              "Best for:",
-              "Pet hair and crumbs on hard floors and low rugs."
-            ],
-            [
-              "Why it works:",
-              "It runs on a schedule while you're at work, so the daily sweep stops being your job. Room maps let you skip spaces from your phone."
-            ],
-            [
-              "Check before you buy:",
-              "Whether this listing includes a self-empty base, the base's footprint near an outlet, and the cost of replacement bags or filters."
-            ],
-            [
-              "Skip it if:",
-              "Your floors stay covered in cords, toys or thick shag rugs."
-            ]
-          ],
-          "buttons": [
-            {
-              "text": "Hand off your daily sweep",
-              "href": "https://www.amazon.com/dp/B0GTLY9Z1K?tag=ycnshopp-20"
-            }
-          ],
-          "win": "Floors handled while you're out",
-          "img": "https://m.media-amazon.com/images/I/31chYQrBdFL._SL500_.jpg"
-        },
-        {
           "id": "light-strip",
-          "num": "04",
+          "num": "03",
           "label": "Ambient Glow",
           "name": "Kasa Smart LED Light Strip",
           "icon": "sparkles",
@@ -3795,6 +3762,39 @@
           ],
           "win": "A soft glow under your shelves",
           "img": "https://m.media-amazon.com/images/I/41hr451QYoL._SL500_.jpg"
+        },
+        {
+          "id": "leak-sensors",
+          "num": "04",
+          "label": "Peace of Mind",
+          "name": "YoLink Water Leak Sensor Kit",
+          "icon": "bathtub",
+          "facts": [
+            [
+              "Best for:",
+              "Under the sink, behind the toilet or next to the washer."
+            ],
+            [
+              "Why it works:",
+              "Small sensors sit on the floor where leaks start and send an alert to your phone, so you can call your landlord early."
+            ],
+            [
+              "Check before you buy:",
+              "Whether this bundle includes the YoLink hub it needs, which alerts it sends, and how many sensors are in the box."
+            ],
+            [
+              "Skip it if:",
+              "You don't want another app or hub in your setup."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Guard your floors from leaks",
+              "href": "https://www.amazon.com/dp/B084WYB8PM?tag=ycnshopp-20"
+            }
+          ],
+          "win": "An early alert before a leak spreads",
+          "img": "https://m.media-amazon.com/images/I/41FyF5y65uL._SL500_.jpg"
         },
         {
           "id": "smart-display",
@@ -3830,8 +3830,41 @@
           "img": "https://m.media-amazon.com/images/I/31qOIWagKNL._SL500_.jpg"
         },
         {
-          "id": "echo-dot",
+          "id": "robot-vacuum",
           "num": "06",
+          "label": "Big Time Saver",
+          "name": "Roborock Robot Vacuum",
+          "icon": "cyclone",
+          "facts": [
+            [
+              "Best for:",
+              "Pet hair and crumbs on hard floors and low rugs."
+            ],
+            [
+              "Why it works:",
+              "It runs on a schedule while you're at work, so the daily sweep stops being your job. Room maps let you skip spaces from your phone."
+            ],
+            [
+              "Check before you buy:",
+              "Whether this listing includes a self-empty base, the base's footprint near an outlet, and the cost of replacement bags or filters."
+            ],
+            [
+              "Skip it if:",
+              "Your floors stay covered in cords, toys or thick shag rugs."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Hand off your daily sweep",
+              "href": "https://www.amazon.com/dp/B0GTLY9Z1K?tag=ycnshopp-20"
+            }
+          ],
+          "win": "Floors handled while you're out",
+          "img": "https://m.media-amazon.com/images/I/31chYQrBdFL._SL500_.jpg"
+        },
+        {
+          "id": "echo-dot",
+          "num": "07",
           "label": "Voice Add-On",
           "name": "Amazon Echo Dot Max",
           "icon": "gear",
@@ -3861,39 +3894,6 @@
           ],
           "win": "Voice control once your basics work",
           "img": "https://m.media-amazon.com/images/I/31aP4QtMDEL._SL500_.jpg"
-        },
-        {
-          "id": "leak-sensors",
-          "num": "07",
-          "label": "Peace of Mind",
-          "name": "YoLink Water Leak Sensor Kit",
-          "icon": "bathtub",
-          "facts": [
-            [
-              "Best for:",
-              "Under the sink, behind the toilet or next to the washer."
-            ],
-            [
-              "Why it works:",
-              "Small sensors sit on the floor where leaks start and send an alert to your phone, so you can call your landlord early."
-            ],
-            [
-              "Check before you buy:",
-              "Whether this bundle includes the YoLink hub it needs, which alerts it sends, and how many sensors are in the box."
-            ],
-            [
-              "Skip it if:",
-              "You don't want another app or hub in your setup."
-            ]
-          ],
-          "buttons": [
-            {
-              "text": "Guard your floors from leaks",
-              "href": "https://www.amazon.com/dp/B084WYB8PM?tag=ycnshopp-20"
-            }
-          ],
-          "win": "An early alert before a leak spreads",
-          "img": "https://m.media-amazon.com/images/I/41FyF5y65uL._SL500_.jpg"
         },
         {
           "id": "multi-cooker",
