@@ -208,7 +208,8 @@ def build_index(data):
 # ---------- rules every pick must follow ----------
 
 AMAZON = re.compile(r"^https://(link\.amazon/\w+|urlgeni\.us/amazon/\w+|www\.amazon\.com/.*[?&]tag=[\w-]+-20)")
-TRACKING_IDS = {"conradotropaj-20", "ycnstorefront-20", "ycnblog-20", "ycnpinterest-20"}
+TRACKING_IDS = {"conradotropaj-20", "ycnstorefront-20", "ycnblog-20", "ycnpinterest-20", "ycnshopp-20"}
+SHOP_TAG = "ycnshopp-20"  # every Quick Shop Amazon link uses this ID
 
 
 def lint(data):
@@ -231,6 +232,8 @@ def lint(data):
                 tag = re.search(r"[?&]tag=([\w-]+)", href)
                 if tag and tag.group(1) not in TRACKING_IDS:
                     problems.append(f"{where}: unknown tracking ID {tag.group(1)}")
+                elif tag and tag.group(1) != SHOP_TAG and "amazon.com" in href:
+                    problems.append(f"{where}: shop Amazon links use {SHOP_TAG}, not {tag.group(1)}: {href}")
                 if re.search(r"\b(my|mine)\b", t, re.I):
                     problems.append(f"{where}: button '{t}' should speak to the reader ('your'), not 'my'")
                 if t.lower() in {"browse", "shop now", "click here", "buy now"}:

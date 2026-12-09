@@ -18,7 +18,7 @@ Static GitHub Pages site: affiliate Quick Shop landing pages for Pinterest traff
 - No invented prices, discounts, urgency, ratings or hands-on testing claims. Crossed-out prices only for real Amazon deals.
 
 ## Links and tracking
-- Amazon links: `https://link.amazon/...` short links or `amazon.com/dp/ASIN?tag=<id>`. Tracking IDs: `conradotropaj-20` (store), `ycnpinterest-20`, `ycnstorefront-20`, `ycnblog-20`; all credit the same Associates account.
+- Amazon links: every Quick Shop Amazon link is `https://www.amazon.com/dp/ASIN?tag=ycnshopp-20` (the shop's own tracking ID, so shop sales show up separately; `build.py --check` fails on any other tag). Use `link.amazon` short links only when made in SiteStripe with ycnshopp-20 selected. Other IDs on the same account (`conradotropaj-20` store, `ycnpinterest-20`, `ycnstorefront-20`, `ycnblog-20`) are for the blog, pins and storefront, not the shop. The owner doesn't want any more tracking IDs.
 - Gevi links go through impact.com (`gevi.pxf.io`), not Amazon.
 - Never drop or change an affiliate URL while editing copy.
 - `assets/analytics.js` sends GA4 `amazon_click` with shop, product and placement.

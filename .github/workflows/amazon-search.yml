@@ -18,7 +18,7 @@ on:
       tag:
         description: 'Tracking ID for the links'
         required: false
-        default: 'ycnblog-20'
+        default: 'ycnshopp-20'
 
 permissions:
   contents: read
