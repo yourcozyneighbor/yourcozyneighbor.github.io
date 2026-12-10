@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SHOP = ROOT / "data" / "shop.json"
 ASIN_MAP = ROOT / "data" / "asin-map.json"
 OUT = ROOT / "data" / "amazon.json"
+PRICES = ROOT / "assets" / "prices.js"
 REPORT = ROOT / "data" / "product-check.md"
 
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d|exec/obidos/ASIN)/([A-Z0-9]{10})(?:[/?&#]|$)", re.I)
@@ -79,6 +80,28 @@ def resolve(href):
 
 
 
+def band(amount):
+    """Rounded price band shown on a pick ("Under $25"), never the exact price."""
+    if amount is None:
+        return None
+    for top in (15, 25, 35, 50, 75, 100):
+        if amount < top:
+            return f"Under ${top}"
+    return "$100+"
+
+
+def write_prices(now, products):
+    """assets/prices.js: price bands by ASIN plus the time Amazon was asked.
+    site.js hides every band once this file is more than 24 hours old, so a
+    missed run never leaves an old price on the page."""
+    bands = {a: b for a, info in products.items()
+             if info.get("availability") not in BAD and (b := band(info.get("amount")))}
+    PRICES.write_text("/* Written by gen/refresh_products.py from the Amazon Creators API. Do not edit. */\n"
+                      "window.YCN_PRICES=" + json.dumps({"at": now, "bands": dict(sorted(bands.items()))},
+                                                         separators=(",", ":")) + ";\n")
+    return len(bands)
+
+
 def picks(data):
     for slug, shop in data["shops"].items():
         for p in shop.get("picks", []):
@@ -125,6 +148,9 @@ def main():
     products = {a: summarize(it) for a, it in items.items()}
     OUT.write_text(json.dumps({"fetched_at": now, "marketplace": api.marketplace,
                                "products": dict(sorted(products.items()))}, indent=2, ensure_ascii=False) + "\n")
+
+    shown = write_prices(now, products)
+    print(f"Price bands written for {shown} products.")
 
     # 3. Report + optional photos
     problems, filled = [], 0

@@ -5,7 +5,8 @@ name: Amazon product check
 # API, saves data/product-check.md, and opens (or closes)
 # an issue named "Amazon product check" when something is out of stock or gone.
 # Product photo links are refreshed on every run (Amazon allows storing an
-# image link for up to 24 hours). Set repo variable AMAZON_FILL_IMAGES to
+# image link for up to 24 hours). Price bands go to assets/prices.js with the
+# time they were fetched; pages hide them once they are over 24 hours old. Set repo variable AMAZON_FILL_IMAGES to
 # "false" to stop putting Amazon photos on the picks.
 on:
   schedule:
@@ -52,7 +53,7 @@ jobs:
         run: |
           set -euo pipefail
           python gen/build.py
-          git add -A -- data/asin-map.json data/product-check.md data/shop.json '*/index.html' index.html assets/search-index.js
+          git add -A -- assets/prices.js data/asin-map.json data/product-check.md data/shop.json '*/index.html' index.html assets/search-index.js
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
             commit -m "Amazon product check $(date -u +%F)"

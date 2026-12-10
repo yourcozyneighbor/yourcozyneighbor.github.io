@@ -479,6 +479,28 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
 
   if (!isShop) return;
 
+  // 4b. Price band on each pick ("Under $25 · Opens on Amazon") with the time Amazon was
+  // checked. Bands come from assets/prices.js (twice-daily Amazon check) and are hidden
+  // entirely once that data is over 24 hours old (Amazon's price display rules).
+  var P = window.YCN_PRICES;
+  var at = P && P.at && new Date(P.at);
+  if (at && !isNaN(at) && Date.now() - at.getTime() < 24 * 3600 * 1000) {
+    var when = at.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    var shownBands = 0;
+    [].forEach.call(main.querySelectorAll('article.product'), function (p) {
+      var a = p.querySelector('.btns a[href*="amazon.com/dp/"]');
+      var m = a && a.href.match(/\/dp\/([A-Z0-9]{10})/);
+      var b = m && P.bands[m[1]];
+      var v = p.querySelector('.via');
+      if (!b || !v) return;
+      v.innerHTML = '<b class="band">' + b + '</b> · ' + v.textContent +
+        '<span class="checked">Amazon price as of ' + when + '</span>';
+      shownBands++;
+    });
+    var foot = shownBands && document.querySelector('.site-foot p');
+    if (foot) foot.insertAdjacentHTML('beforeend', ' Product prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon at the time of purchase will apply to the purchase of the product.');
+  }
+
   // 5. Show the first 3 picks; fold the rest behind one button. When a page has more
   // than 6 picks across several lists (e.g. core picks + add-ons), the later lists fold
   // too, with their headings and intro lines. Room-section pages stay as they are.

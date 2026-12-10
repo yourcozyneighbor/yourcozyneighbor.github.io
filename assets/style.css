@@ -376,3 +376,7 @@ p{margin:0 0 14px}
   .is-shop .disclosure.is-short details{display:inline}
   .is-shop h2.first-head{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--brown);margin:6px 0 8px}
 }
+
+/* price band in the "Opens on Amazon" line */
+.via .band{color:var(--ink);font-weight:700}
+.via .checked{display:block;font-size:10.5px;opacity:.85}
