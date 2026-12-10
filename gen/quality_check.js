@@ -63,7 +63,7 @@ const slugs = fs.readdirSync('.').filter(d => !d.startsWith('.') && !d.startsWit
           const btn = c.querySelector('a.btn');
           if (!btn) out.push('card has no button: ' + name(c));
           if (btn && /amazon\.com/.test(btn.href) && !/[?&]tag=/.test(btn.href)) out.push('Amazon link without tracking tag: ' + name(c));
-          const bandEl = c.querySelector('.via .band');
+          const bandEl = c.querySelector('.via .band, .via .deal, .proof');
           if (bandEl && !/as of/.test((c.querySelector('.via .checked') || {}).textContent || '')) out.push('price band without its checked time: ' + name(c));
         });
         // Photo tiles in one grid should all be the same size on desktop

@@ -90,15 +90,23 @@ def band(amount):
     return "$100+"
 
 
+RANK_MAX = 100  # only show a category rank this strong or better
+
+
 def write_prices(now, products):
-    """assets/prices.js: price bands by ASIN plus the time Amazon was asked.
-    site.js hides every band once this file is more than 24 hours old, so a
-    missed run never leaves an old price on the page."""
-    bands = {a: b for a, info in products.items()
-             if info.get("availability") not in BAD and (b := band(info.get("amount")))}
+    """assets/prices.js: price bands, strong category ranks and Amazon deal badges by
+    ASIN, plus the time Amazon was asked. site.js hides all of it once this file is
+    more than 24 hours old, so a missed run never leaves old Amazon data on the page."""
+    live = {a: i for a, i in products.items() if i.get("availability") not in BAD}
+    bands = {a: b for a, i in live.items() if (b := band(i.get("amount")))}
+    ranks = {a: [i["rank"], i["rank_in"]] for a, i in live.items()
+             if i.get("rank") and i.get("rank_in") and i["rank"] <= RANK_MAX}
+    deals = {a: i["deal"] for a, i in live.items() if i.get("deal")}
+    out = {"at": now, "bands": dict(sorted(bands.items())), "ranks": dict(sorted(ranks.items())),
+           "deals": dict(sorted(deals.items()))}
     PRICES.write_text("/* Written by gen/refresh_products.py from the Amazon Creators API. Do not edit. */\n"
-                      "window.YCN_PRICES=" + json.dumps({"at": now, "bands": dict(sorted(bands.items()))},
-                                                         separators=(",", ":")) + ";\n")
+                      "window.YCN_PRICES=" + json.dumps(out, separators=(",", ":"), ensure_ascii=False) + ";\n")
+    print(f"Ranks shown: {len(ranks)} (top {RANK_MAX} in a category). Deal badges: {len(deals)}.")
     return len(bands)
 
 

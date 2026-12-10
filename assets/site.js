@@ -487,14 +487,27 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   if (at && !isNaN(at) && Date.now() - at.getTime() < 24 * 3600 * 1000) {
     var when = at.toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
     var shownBands = 0;
+    var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     [].forEach.call(main.querySelectorAll('article.product'), function (p) {
       var a = p.querySelector('.btns a[href*="amazon.com/dp/"]');
       var m = a && a.href.match(/\/dp\/([A-Z0-9]{10})/);
-      var b = m && P.bands[m[1]];
+      if (!m) return;
+      var b = P.bands[m[1]];
+      var r = P.ranks && P.ranks[m[1]];
+      var d = P.deals && P.deals[m[1]];
       var v = p.querySelector('.via');
-      if (!b || !v) return;
-      v.innerHTML = '<b class="band">' + b + '</b> · ' + v.textContent +
-        '<span class="checked">Amazon price as of ' + when + '</span>';
+      if (!v || !(b || r || d)) return;
+      // Real Amazon category rank, as social proof under the product name.
+      if (r) {
+        var nm = p.querySelector('.pname') || p.querySelector('h3');
+        var pr = document.createElement('p');
+        pr.className = 'proof';
+        pr.textContent = '#' + r[0] + ' in ' + r[1] + ' on Amazon';
+        if (nm) nm.insertAdjacentElement('afterend', pr);
+      }
+      var what = b && r ? 'price and rank' : (r ? 'rank' : 'price');
+      v.innerHTML = (d ? '<b class="deal">' + esc(d) + '</b> · ' : '') + (b ? '<b class="band">' + b + '</b> · ' : '') + esc(v.textContent) +
+        '<span class="checked">Amazon ' + what + ' as of ' + when + '</span>';
       shownBands++;
     });
     var foot = shownBands && document.querySelector('.site-foot p');

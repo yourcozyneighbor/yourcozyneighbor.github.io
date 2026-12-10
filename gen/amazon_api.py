@@ -29,9 +29,12 @@ TOKEN_URLS = {
     # Older 2.x credentials: set AMAZON_TOKEN_URL to the Cognito URL Amazon gave you.
 }
 
-# What we ask for on every product. No ratings: the API doesn't offer them.
+# What we ask for on every product. No ratings or reviews: the API doesn't offer them.
+# Sales rank by category is real Amazon data, shown only with its as-of time.
 ITEM_RESOURCES = [
     "itemInfo.title",
+    "browseNodeInfo.browseNodes",
+    "browseNodeInfo.browseNodes.salesRank",
     "images.primary.large",
     "offersV2.listings.price",
     "offersV2.listings.availability",
@@ -141,6 +144,9 @@ def summarize(item):
     money = price.get("money") or {}
     basis = ((price.get("savingBasis") or {}).get("money") or {})
     avail = best.get("availability") or {}
+    # Best (lowest) category rank among the browse nodes that carry one.
+    nodes = [n for n in ((item.get("browseNodeInfo") or {}).get("browseNodes") or []) if n.get("salesRank")]
+    top = min(nodes, key=lambda n: n["salesRank"]) if nodes else {}
     return {
         "asin": item.get("asin"),
         "title": ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue"),
@@ -152,4 +158,6 @@ def summarize(item):
         "availability": avail.get("type") or ("NO_OFFER" if not listings else None),
         "availability_msg": avail.get("message"),
         "deal": (best.get("dealDetails") or {}).get("badge"),
+        "rank": top.get("salesRank"),
+        "rank_in": top.get("displayName") or top.get("contextFreeName"),
     }
