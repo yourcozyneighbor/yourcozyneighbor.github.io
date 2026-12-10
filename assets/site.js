@@ -485,7 +485,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   var P = window.YCN_PRICES;
   var at = P && P.at && new Date(P.at);
   if (at && !isNaN(at) && Date.now() - at.getTime() < 24 * 3600 * 1000) {
-    var when = at.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+    var when = at.toLocaleString('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
     var shownBands = 0;
     [].forEach.call(main.querySelectorAll('article.product'), function (p) {
       var a = p.querySelector('.btns a[href*="amazon.com/dp/"]');
