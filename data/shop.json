@@ -977,11 +977,6 @@
             {
               "text": "Start your latte mornings",
               "href": "https://www.amazon.com/dp/B09X3WGJ3R?tag=ycnshopp-20"
-            },
-            {
-              "text": "Find your perfect machine",
-              "href": "https://link.amazon/B0b3sNviG",
-              "style": "alt"
             }
           ],
           "img": "https://m.media-amazon.com/images/I/41aIwCGydGL._SL500_.jpg"
@@ -4681,33 +4676,33 @@
           "id": "kit",
           "num": "04",
           "label": "Install Kit",
-          "name": "Renter-Friendly Wallpaper Edit",
+          "name": "Amazon Basics Wallpaper Kit",
           "icon": "package",
           "facts": [
             [
               "Best for:",
-              "Gathering a level, measuring tape and cleaning cloths before install day."
+              "Getting a seam roller, smoothing tool and brushes ready before the first panel goes up."
             ],
             [
               "Why it works:",
-              "Having the basics ready keeps the job calm and stops you from rushing a panel."
+              "Having the basics in one place keeps the job calm and stops you from rushing a panel."
             ],
             [
               "Honest drawback:",
-              "A good kit can't remove every install or removal risk."
+              "It overlaps with the felt squeegee above, so you may only need one of the two."
             ],
             [
               "Skip it if:",
-              "You already own these basics."
+              "You already own a smoother, seam roller and a sharp blade."
             ]
           ],
           "buttons": [
             {
-              "text": "Build your install and removal kit",
-              "href": "https://urlgeni.us/amazon/TheRentFriendlyWallpaperEdit"
+              "text": "Build your install kit",
+              "href": "https://www.amazon.com/dp/B08D9RTHVQ?tag=ycnshopp-20"
             }
           ],
-          "win": "Your install and removal basics in one list",
+          "win": "Your install day tools, all in one kit",
           "check": false
         }
       ]
@@ -4948,66 +4943,66 @@
           "id": "prep",
           "num": "03",
           "label": "Prep Basics",
-          "name": "Flooring Preparation Essentials",
+          "name": "Goldblatt Heavy-Duty Linoleum and Carpet Knife",
           "icon": "ruler",
           "facts": [
             [
               "Best for:",
-              "Checking measurements and flatness before you commit to flooring."
+              "Trimming peel-and-stick vinyl tiles around doorways, vents and cabinet toes."
             ],
             [
               "Why it works:",
-              "A straightedge, tape measure and the right cutter help you spot problems before the first tile goes down."
+              "A hooked blade pulls through thin vinyl in one steady stroke, so edges stay neat."
             ],
             [
               "Honest drawback:",
-              "Not every floor needs every tool, so buy only what your flooring calls for."
+              "It's made for thin vinyl and carpet; rigid click-lock planks need a score-and-snap cutter instead."
             ],
             [
               "Skip it if:",
-              "You already own a tape measure, straightedge and utility knife."
+              "You already own a sharp utility knife with fresh blades."
             ]
           ],
           "buttons": [
             {
-              "text": "Gather your prep tools",
-              "href": "https://urlgeni.us/amazon/FlooringPreparationEssentialsEdit"
+              "text": "Get your edge cuts clean",
+              "href": "https://www.amazon.com/dp/B09VX8346H?tag=ycnshopp-20"
             }
           ],
-          "win": "Measure once and skip costly mistakes",
+          "win": "Clean cuts at the edges without a big saw",
           "check": false
         },
         {
           "id": "edit",
           "num": "04",
           "label": "Full Edit",
-          "name": "The Renter-Friendly Flooring Edit",
+          "name": "REXBETI Flooring Installation Kit",
           "icon": "package",
           "facts": [
             [
               "Best for:",
-              "Planning flooring, tools and finishing details as one project."
+              "Floating click-lock vinyl planks over a rental floor."
             ],
             [
               "Why it works:",
-              "Seeing everything together keeps your purchases intentional instead of impulsive."
+              "A tapping block, pull bar and spacers close the seams and keep the expansion gap at the walls."
             ],
             [
               "Honest drawback:",
-              "A list is a starting point, so confirm each item suits your room."
+              "Peel-and-stick tiles don't need it, so it only earns its spot on a click-lock floor."
             ],
             [
               "Skip it if:",
-              "You've already picked your flooring and tools."
+              "You're going with peel-and-stick tiles only."
             ]
           ],
           "buttons": [
             {
-              "text": "Plan your whole floor project",
-              "href": "https://urlgeni.us/amazon/TheRenterFriendlyFlooringEdit"
+              "text": "Lock your planks in tight",
+              "href": "https://www.amazon.com/dp/B07H84NTFL?tag=ycnshopp-20"
             }
           ],
-          "win": "Your flooring and finishing pieces in one list",
+          "win": "Tight click-lock seams without dinging your planks",
           "check": false
         }
       ]
