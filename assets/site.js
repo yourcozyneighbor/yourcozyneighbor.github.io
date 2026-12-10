@@ -497,17 +497,16 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
       var d = P.deals && P.deals[m[1]];
       var v = p.querySelector('.via');
       if (!v || !(b || r || d)) return;
-      // Real Amazon category rank, as social proof under the product name.
-      if (r) {
+      // Real Amazon category rank, only when top 10, on the product-name line.
+      if (r && r[0] <= 10) {
         var nm = p.querySelector('.pname') || p.querySelector('h3');
-        var pr = document.createElement('p');
-        pr.className = 'proof';
-        pr.textContent = '#' + r[0] + ' in ' + r[1] + ' on Amazon';
-        if (nm) nm.insertAdjacentElement('afterend', pr);
-      }
-      var what = b && r ? 'price and rank' : (r ? 'rank' : 'price');
-      v.innerHTML = (d ? '<b class="deal">' + esc(d) + '</b> · ' : '') + (b ? '<b class="band">' + b + '</b> · ' : '') + esc(v.textContent) +
-        '<span class="checked">Amazon ' + what + ' as of ' + when + '</span>';
+        if (nm) nm.insertAdjacentHTML('beforeend', ' <span class="proof">· #' + r[0] + ' in ' + esc(r[1]) + '</span>');
+      } else r = null;
+      if (!b && !d && !r) return;
+      // One price line: "Under $25 on Amazon · Year-end deal", then the as-of time.
+      var line = b ? '<b class="band">' + b + '</b> on Amazon' : esc(v.textContent);
+      if (d) line += ' · <b class="deal">' + esc(d) + '</b>';
+      v.innerHTML = line + '<span class="checked">Amazon info as of ' + when + '</span>';
       shownBands++;
     });
     var foot = shownBands && document.querySelector('.site-foot p');

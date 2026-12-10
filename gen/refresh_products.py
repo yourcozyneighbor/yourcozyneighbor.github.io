@@ -90,7 +90,7 @@ def band(amount):
     return "$100+"
 
 
-RANK_MAX = 100  # only show a category rank this strong or better
+RANK_MAX = 10  # only show a category rank this strong or better (keeps cards simple)
 
 
 def write_prices(now, products):
