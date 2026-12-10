@@ -369,3 +369,10 @@ p{margin:0 0 14px}
 .room-guide{margin:14px 0 0;font-size:14px;color:var(--muted)}
 .sticky{transition:transform .2s ease,opacity .2s ease}
 .sticky.is-hidden{transform:translateY(110%);opacity:0;pointer-events:none}
+
+/* first screen: disclosure and first heading slimmer on phones so the top pick's button shows */
+@media(max-width:620px){
+  .is-shop .disclosure.is-short{margin:4px 0 10px;padding:6px 10px;font-size:12px;line-height:1.45}
+  .is-shop .disclosure.is-short details{display:inline}
+  .is-shop h2.first-head{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--brown);margin:6px 0 8px}
+}

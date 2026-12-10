@@ -410,7 +410,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
    - "pick by your space" chips right under the headline
    - optional reader-is-the-hero headline per pick (data-win on the article)
    - "Opens on Amazon" under each pick's buttons
-   - first 3 picks shown, the rest behind "Show more picks"
+   - first 3 picks shown, the rest (later lists too) behind "Show more picks" when a page has more than 6
    - guide link only once, at the bottom
    - one sticky button to the top pick on Amazon */
 (function () {
@@ -426,7 +426,7 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
   var disc = isShop && main.querySelector(':scope > .disclosure');
   if (disc) {
     var full = disc.innerHTML;
-    disc.innerHTML = '<span><b>Affiliate links:</b> I earn from qualifying Amazon purchases, at no extra cost to you.</span>' +
+    disc.innerHTML = '<span><b>Affiliate links:</b> I earn from qualifying purchases.</span>' +
       '<details><summary>How I pick</summary><p>' + full + '</p></details>';
     disc.classList.add('is-short');
   }
@@ -479,34 +479,53 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
 
   if (!isShop) return;
 
-  // 5. Show the first 3 picks; fold the rest of that list behind a button.
-  var first = main.querySelector('.products');
-  if (first && !first.closest('.room-sec')) {
+  // 5. Show the first 3 picks; fold the rest behind one button. When a page has more
+  // than 6 picks across several lists (e.g. core picks + add-ons), the later lists fold
+  // too, with their headings and intro lines. Room-section pages stay as they are.
+  var lists = [].slice.call(main.querySelectorAll('.products')).filter(function (l) { return !l.closest('.room-sec'); });
+  var first = lists[0];
+  var total = 0;
+  lists.forEach(function (l) { total += l.querySelectorAll(':scope > article.product').length; });
+  if (first && total > 6) {
     var items = [].slice.call(first.querySelectorAll(':scope > article.product'));
-    // Six picks or fewer: show them all. More than six: show 3, fold the rest.
-    if (items.length > 6) {
-      var rest = items.slice(3);
-      first.classList.add('top3');
+    var rest = items.slice(3);
+    var count = rest.length;
+    lists.slice(1).forEach(function (l) {
+      var block = [l];
+      var h = l.previousElementSibling;
+      while (h && h.tagName === 'P' && !h.classList.length) { block.unshift(h); h = h.previousElementSibling; }
+      if (h && h.tagName === 'H2') block.unshift(h);
+      var tip = l.nextElementSibling;
+      if (tip && tip.classList.contains('tip')) block.push(tip);
+      rest = rest.concat(block);
+      count += l.querySelectorAll(':scope > article.product').length;
+    });
+    if (count) {
+      if (items.length > 3) first.classList.add('top3');
       rest.forEach(function (el) { el.hidden = true; });
       var more = document.createElement('button');
       more.type = 'button';
       more.className = 'btn alt more-picks';
-      more.textContent = 'Show ' + rest.length + ' more picks';
+      more.textContent = 'Show ' + count + ' more picks';
       more.addEventListener('click', function () {
         rest.forEach(function (el) { el.hidden = false; });
         more.remove();
       });
       first.insertAdjacentElement('afterend', more);
-      // A chip or link that points at a folded pick opens the fold first.
+      // A chip or link that points at a folded pick or section opens the fold first.
       function reveal() {
         var id = decodeURIComponent(location.hash.slice(1));
         var t = id && document.getElementById(id);
-        if (t && t.hidden && rest.indexOf(t) > -1) { more.click(); t.scrollIntoView(); }
+        if (t && more.isConnected && rest.some(function (el) { return el === t || el.contains(t); })) { more.click(); t.scrollIntoView(); }
       }
       window.addEventListener('hashchange', reveal);
       reveal();
     }
   }
+
+  // 5b. The first list's heading becomes a slim label on phones, so the first buy button
+  // lands on the first screen.
+  if (first && first.previousElementSibling && first.previousElementSibling.tagName === 'H2') first.previousElementSibling.classList.add('first-head');
 
   // 6. Guide link once, at the very end of the page content.
   var guides = [].slice.call(main.querySelectorAll('.guide'));
