@@ -698,7 +698,7 @@
           "win": "Every syrup and pod in one tidy tower",
           "num": "03",
           "label": "Creator Pick",
-          "name": "YUHFERA 3-Tier Syrup Rack With K-Cup Drawer",
+          "name": "Homode 3-Tier Syrup Stand With K-Cup Drawer",
           "facts": [
             [
               "Best for:",
@@ -706,7 +706,7 @@
             ],
             [
               "Why it works:",
-              "Three tiers for bottles plus a pull-out drawer for pods."
+              "Three tiers for syrup bottles plus a pull-out drawer for pods."
             ],
             [
               "Check before you buy:",
@@ -720,10 +720,10 @@
           "buttons": [
             {
               "text": "Organize your syrups and pods",
-              "href": "https://www.amazon.com/dp/B0HBQ9S2W6?tag=ycnshopp-20"
+              "href": "https://www.amazon.com/dp/B0FB2JXGMR?tag=ycnshopp-20"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51iLfgwcSmL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51N02QLAOfL._SL500_.jpg"
         },
         {
           "id": "frother",
@@ -2706,7 +2706,7 @@
           "id": "shams",
           "num": "06",
           "label": "Finishing Touch",
-          "name": "ATLINIA 100% Flax Linen Pillow Shams",
+          "name": "EVERLY 100% French Linen Pillowcases, Set of 2",
           "facts": [
             [
               "Best for:",
@@ -2714,7 +2714,7 @@
             ],
             [
               "Why it works:",
-              "Pure flax linen in grey, rust and other easy spring colors."
+              "Pure linen in a standard 20 x 26 size, sold as a pair."
             ],
             [
               "Check before you buy:",
@@ -2728,11 +2728,11 @@
           "buttons": [
             {
               "text": "Add your linen texture",
-              "href": "https://www.amazon.com/dp/B094MZ8LP4?tag=ycnshopp-20"
+              "href": "https://www.amazon.com/dp/B0C9QD8QHJ?tag=ycnshopp-20"
             }
           ],
           "win": "Linen texture without buying a full set",
-          "img": "https://m.media-amazon.com/images/I/31DAlyru94L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51mnZ9aWDjL._SL500_.jpg"
         }
       ],
       "search": {
@@ -3200,7 +3200,7 @@
           "id": "syrup-rack",
           "num": "03",
           "label": "Toppings and Syrups",
-          "name": "YUHFERA 3-Tier Syrup Rack with K-Cup Drawer",
+          "name": "Homode 3-Tier Syrup Stand With K-Cup Drawer",
           "facts": [
             [
               "Best for:",
@@ -3218,12 +3218,12 @@
           "buttons": [
             {
               "text": "Organize your syrups and pods",
-              "href": "https://www.amazon.com/dp/B0HBQ9S2W6?tag=ycnshopp-20",
+              "href": "https://www.amazon.com/dp/B0FB2JXGMR?tag=ycnshopp-20",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Toppings, syrups and pods each in their place",
-          "img": "https://m.media-amazon.com/images/I/51iLfgwcSmL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51N02QLAOfL._SL500_.jpg"
         },
         {
           "id": "cabinet",
