@@ -1,10 +1,7 @@
 # Amazon product check
 
-Checked 179 picks on 2026-12-11 (161 found on Amazon).
+Checked 179 picks on 2026-12-12 (161 found on Amazon).
 
-| Shop | Pick | Product | ASIN | Problem |
-|---|---|---|---|---|
-| 7-brew-christmas-drinks | butter-pecan | Torani Butter Pecan Syrup | B001E0KWX0 | Out of stock |
-| valentines-porch | doormat | Calloway Mills Heart Doormat | B09B468MYC | Out of stock |
+Every pick is in stock. Nothing to fix.
 
-Updated 1 product photos.
+Updated 3 product photos.

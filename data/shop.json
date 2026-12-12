@@ -62,7 +62,8 @@
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
-          "win": "A buttery Pecan Pie Breve in your own mug"
+          "win": "A buttery Pecan Pie Breve in your own mug",
+          "img": "https://m.media-amazon.com/images/I/41OiRInlFHL._SL500_.jpg"
         },
         {
           "id": "chocolate-sauce",
@@ -1778,7 +1779,7 @@
             }
           ],
           "win": "Spatulas by the stove and a free drawer",
-          "img": "https://m.media-amazon.com/images/I/41WwdCQzhEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41W1j4Lru-L._SL500_.jpg"
         },
         {
           "id": "oil",
@@ -3392,7 +3393,8 @@
               "href": "https://www.amazon.com/dp/B0DM5QPTVN?tag=ycnshopp-20"
             }
           ],
-          "win": "A finished look right at your threshold"
+          "win": "A finished look right at your threshold",
+          "img": "https://m.media-amazon.com/images/I/51fGVPCJMWL._SL500_.jpg"
         },
         {
           "id": "garland",
