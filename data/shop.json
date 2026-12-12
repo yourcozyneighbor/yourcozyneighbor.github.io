@@ -40,7 +40,7 @@
           "id": "butter-pecan",
           "num": "02",
           "label": "Nutty Favorite",
-          "name": "Torani Butter Pecan Syrup",
+          "name": "Torani Butter Pecan Syrup (25.4 oz, pump included)",
           "facts": [
             [
               "Best for:",
@@ -52,18 +52,17 @@
             ],
             [
               "Honest drawback:",
-              "A full bottle is a bigger commitment for one drink."
+              "A 25.4 oz bottle is a bigger commitment for one drink."
             ]
           ],
           "buttons": [
             {
               "text": "Make your Pecan Pie Breve →",
-              "href": "https://www.amazon.com/dp/B001E0KWX0?tag=ycnshopp-20",
+              "href": "https://www.amazon.com/dp/B0DTMFWYRJ?tag=ycnshopp-20",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
-          "win": "A buttery Pecan Pie Breve in your own mug",
-          "img": "https://m.media-amazon.com/images/I/31U+dHl7FtL._SL500_.jpg"
+          "win": "A buttery Pecan Pie Breve in your own mug"
         },
         {
           "id": "chocolate-sauce",
@@ -3368,7 +3367,7 @@
           "id": "doormat",
           "num": "04",
           "label": "Grounding Layer",
-          "name": "Calloway Mills Heart Doormat",
+          "name": "Natural Coir Valentine's Door Mat",
           "facts": [
             [
               "Best for:",
@@ -3376,7 +3375,7 @@
             ],
             [
               "Why it works:",
-              "Classic red heart design in a standard 17 x 29 size."
+              "Natural coir Valentine's design in a standard 17 x 30 size."
             ],
             [
               "Check before you buy:",
@@ -3390,11 +3389,10 @@
           "buttons": [
             {
               "text": "Finish your doorstep",
-              "href": "https://www.amazon.com/dp/B09B468MYC?tag=ycnshopp-20"
+              "href": "https://www.amazon.com/dp/B0DM5QPTVN?tag=ycnshopp-20"
             }
           ],
-          "win": "A finished look right at your threshold",
-          "img": "https://m.media-amazon.com/images/I/51QbD7xE4tL._SL500_.jpg"
+          "win": "A finished look right at your threshold"
         },
         {
           "id": "garland",
