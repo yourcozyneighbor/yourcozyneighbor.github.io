@@ -36,11 +36,29 @@ ITEM_RESOURCES = [
     "browseNodeInfo.browseNodes",
     "browseNodeInfo.browseNodes.salesRank",
     "images.primary.large",
+    "images.primary.medium",
+    "images.variants.large",
     "offersV2.listings.price",
     "offersV2.listings.availability",
     "offersV2.listings.isBuyBoxWinner",
     "offersV2.listings.dealDetails",
 ]
+
+
+def best_image(item):
+    """Amazon's photo for this product: main large, then main medium, then the first
+    large alternate view. Some listings come back without a large main photo."""
+    images = item.get("images") or {}
+    primary = images.get("primary") or {}
+    for size in ("large", "medium"):
+        url = (primary.get(size) or {}).get("url")
+        if url:
+            return url
+    for v in images.get("variants") or []:
+        url = (v.get("large") or {}).get("url")
+        if url:
+            return url
+    return None
 
 
 class AmazonAPIError(Exception):
@@ -150,7 +168,7 @@ def summarize(item):
     return {
         "asin": item.get("asin"),
         "title": ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue"),
-        "image": (((item.get("images") or {}).get("primary") or {}).get("large") or {}).get("url"),
+        "image": best_image(item),
         "url": item.get("detailPageURL"),
         "price": money.get("displayAmount"),
         "amount": money.get("amount"),

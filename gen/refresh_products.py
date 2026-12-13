@@ -174,6 +174,8 @@ def main():
             continue
         if info["availability"] in BAD:
             problems.append((slug, p["id"], p.get("name", ""), asin, BAD[info["availability"]]))
+        elif args.fill_images and not info["image"] and not p.get("img"):
+            print(f"  no Amazon photo returned: {slug} / {p['id']} ({asin})")
         elif args.fill_images and info["image"]:
             cur = p.get("img", "")
             if (not cur or "media-amazon.com" in cur) and cur != info["image"]:
