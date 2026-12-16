@@ -250,8 +250,7 @@
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
-          "win": "A vintage tinsel glow on the tree you own",
-          "img": "https://m.media-amazon.com/images/I/415zDF9ZcDL._SL500_.jpg"
+          "win": "A vintage tinsel glow on the tree you own"
         },
         {
           "id": "icicles",
@@ -1877,8 +1876,7 @@
               "href": "https://www.amazon.com/dp/B0H6HBS3JL?tag=ycnshopp-20"
             }
           ],
-          "win": "A dinner-ready glow on your island",
-          "img": "https://m.media-amazon.com/images/I/41UiFk-MI9L._SL500_.jpg"
+          "win": "A dinner-ready glow on your island"
         },
         {
           "id": "mats",
@@ -2161,7 +2159,8 @@
               "href": "https://www.amazon.com/dp/B0FMJTSXMQ?tag=ycnshopp-20"
             }
           ],
-          "win": "A living area that feels like its own room"
+          "win": "A living area that feels like its own room",
+          "img": "https://m.media-amazon.com/images/I/510Q62y68+L._SL500_.jpg"
         },
         {
           "id": "throw",
@@ -4904,8 +4903,7 @@
             }
           ],
           "win": "A fresh small floor in one weekend",
-          "top": true,
-          "img": "https://m.media-amazon.com/images/I/31amM9jLXjL._SL500_.jpg"
+          "top": true
         },
         {
           "id": "click-lock",
@@ -6124,7 +6122,8 @@
               "href": "https://www.amazon.com/dp/B0FMJTSXMQ?tag=ycnshopp-20"
             }
           ],
-          "win": "A washable rug that leaves room in your budget"
+          "win": "A washable rug that leaves room in your budget",
+          "img": "https://m.media-amazon.com/images/I/510Q62y68+L._SL500_.jpg"
         }
       ]
     },
@@ -6227,8 +6226,7 @@
               "href": "https://www.amazon.com/dp/B0BBK9XTNN?tag=ycnshopp-20"
             }
           ],
-          "win": "A Valentine breakfast you make together",
-          "img": "https://m.media-amazon.com/images/I/41oaDcnSCnL._SL500_.jpg"
+          "win": "A Valentine breakfast you make together"
         },
         {
           "id": "bed-tray",
