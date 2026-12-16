@@ -1650,29 +1650,33 @@
           "num": "12",
           "label": "Top Pick",
           "top": true,
-          "name": "UTEX Over-the-Toilet Storage Cabinet",
+          "name": "VASAGLE 24.6-Inch Over-the-Toilet Storage Cabinet",
           "facts": [
             [
               "Best for:",
-              "Bathrooms with a low water valve."
+              "Small bathrooms with no closed storage for rolls, towels and bottles."
             ],
             [
               "Why it works:",
-              "An adjustable bottom crossbar works around different tank and pipe setups, with 34 inches of clearance, two doors and adjustable shelves."
+              "It uses the wall space above the tank. Doors hide the messy stuff, and adjustable shelves make room for tall bottles."
             ],
             [
               "Drawback to know:",
-              "At 27 inches wide it needs the most open wall, and it's engineered wood, so wipe up splashes fast."
+              "At 24.6 inches wide it still needs clear wall on both sides. Check the listing for tank height, leg spacing and where the lower bar sits."
+            ],
+            [
+              "Skip it if:",
+              "Your water valve or pipes sit where the legs or lower bar need to go."
             ]
           ],
           "buttons": [
             {
-              "text": "Add your bathroom cabinet",
-              "href": "https://www.amazon.com/dp/B09QSSQWFW?tag=ycnshopp-20"
+              "text": "Hide your bathroom clutter",
+              "href": "https://www.amazon.com/dp/B0FNCYB4HN?tag=ycnshopp-20"
             }
           ],
-          "win": "Bathroom storage that fits around a low valve",
-          "img": "https://m.media-amazon.com/images/I/41pg9RPbBNL._SL500_.jpg"
+          "win": "Bathroom clutter hidden behind closed doors",
+          "img": "https://m.media-amazon.com/images/I/51OFvjZdP6L._SL500_.jpg"
         },
         {
           "id": "tank-tray",
