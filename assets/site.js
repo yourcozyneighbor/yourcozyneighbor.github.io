@@ -493,8 +493,9 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     var shownBands = 0;
     var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
     [].forEach.call(main.querySelectorAll('article.product'), function (p) {
+      // Deep links (link.amazon) carry no ASIN, so the pick's data-asin comes first.
       var a = p.querySelector('.btns a[href*="amazon.com/dp/"]');
-      var m = a && a.href.match(/\/dp\/([A-Z0-9]{10})/);
+      var m = p.getAttribute('data-asin') ? [0, p.getAttribute('data-asin')] : a && a.href.match(/\/dp\/([A-Z0-9]{10})/);
       if (!m) return;
       var b = P.bands[m[1]];
       var r = P.ranks && P.ranks[m[1]];

@@ -29,12 +29,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DBJ8JQ76?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0fVpe3Uz",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Your Candy Cane Mocha, made at home",
-          "img": "https://m.media-amazon.com/images/I/41NBRgeRBzL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41NBRgeRBzL._SL500_.jpg",
+          "asin": "B0DBJ8JQ76"
         },
         {
           "id": "butter-pecan",
@@ -58,12 +59,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DTMFWYRJ?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0g1SRyLg",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A buttery Pecan Pie Breve in your own mug",
-          "img": "https://m.media-amazon.com/images/I/41OiRInlFHL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41OiRInlFHL._SL500_.jpg",
+          "asin": "B0DTMFWYRJ"
         },
         {
           "id": "chocolate-sauce",
@@ -87,12 +89,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07NW3M3M7?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0be4Fv3z",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "One sauce for both of your holiday mochas",
-          "img": "https://m.media-amazon.com/images/I/41G37T3qBkL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41G37T3qBkL._SL500_.jpg",
+          "asin": "B07NW3M3M7"
         },
         {
           "id": "creme-brulee",
@@ -116,12 +119,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CZJND85Q?tag=ycnshopp-20",
+              "href": "https://link.amazon/B04tBa8ye",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Café-style caramelized sweetness, at home",
-          "img": "https://m.media-amazon.com/images/I/416tvicBzNL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/416tvicBzNL._SL500_.jpg",
+          "asin": "B0CZJND85Q"
         },
         {
           "id": "shortbread",
@@ -145,12 +149,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DBJ84STP?tag=ycnshopp-20",
+              "href": "https://link.amazon/B08PNVQtb",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Santa's Cookie Mocha, minus the drive-thru",
-          "img": "https://m.media-amazon.com/images/I/41NJxh7EvYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41NJxh7EvYL._SL500_.jpg",
+          "asin": "B0DBJ84STP"
         },
         {
           "id": "chai",
@@ -174,12 +179,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B003Q4TPAI?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0bPyUgA9",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Eggnog Chai without brewing a single tea bag",
-          "img": "https://m.media-amazon.com/images/I/51rMvtmKStL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51rMvtmKStL._SL500_.jpg",
+          "asin": "B003Q4TPAI"
         },
         {
           "id": "pumps",
@@ -203,12 +209,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B003GSK4CW?tag=ycnshopp-20",
+              "href": "https://link.amazon/B06uTWvKF",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Every drink tastes the same, every time",
-          "img": "https://m.media-amazon.com/images/I/41-7SPPB1QL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41-7SPPB1QL._SL500_.jpg",
+          "asin": "B003GSK4CW"
         }
       ],
       "search": {
@@ -246,11 +253,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07ZHN76GK?tag=ycnshopp-20",
+              "href": "https://link.amazon/B03eBvWJw",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
-          "win": "A vintage tinsel glow on the tree you own"
+          "win": "A vintage tinsel glow on the tree you own",
+          "asin": "B07ZHN76GK"
         },
         {
           "id": "icicles",
@@ -274,12 +282,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0767K8M88?tag=ycnshopp-20",
+              "href": "https://link.amazon/B027JWleZ",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "That shimmery icicle drip between your branches",
-          "img": "https://m.media-amazon.com/images/I/41Y9vk6wsEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Y9vk6wsEL._SL500_.jpg",
+          "asin": "B0767K8M88"
         },
         {
           "id": "clips",
@@ -303,12 +312,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B076ZM1799?tag=ycnshopp-20",
+              "href": "https://link.amazon/B06ULVx00",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Hang your display without a single nail hole",
-          "img": "https://m.media-amazon.com/images/I/517-62bZGCL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/517-62bZGCL._SL500_.jpg",
+          "asin": "B076ZM1799"
         },
         {
           "id": "tabletop-tree",
@@ -332,12 +342,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0F4JSG3HB?tag=ycnshopp-20",
+              "href": "https://link.amazon/B00j5u9RZ",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "The tinsel look, even in your smallest space",
-          "img": "https://m.media-amazon.com/images/I/41oYQh04K3L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41oYQh04K3L._SL500_.jpg",
+          "asin": "B0F4JSG3HB"
         },
         {
           "id": "lights",
@@ -361,12 +372,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BVFJ2GMB?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0dEl9ET9",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A warm glow anywhere, no outlet needed",
-          "img": "https://m.media-amazon.com/images/I/51TLRTJ8BML._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51TLRTJ8BML._SL500_.jpg",
+          "asin": "B0BVFJ2GMB"
         },
         {
           "id": "tree-skirt",
@@ -390,12 +402,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BB31GQHX?tag=ycnshopp-20",
+              "href": "https://link.amazon/B07cTmydo",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A sparkly finish that hides your tree stand",
-          "img": "https://m.media-amazon.com/images/I/51LW3VeKT1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51LW3VeKT1L._SL500_.jpg",
+          "asin": "B0BB31GQHX"
         }
       ],
       "search": {
@@ -433,12 +446,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FP16QMYR?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0gCk1nek",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Cabinets that look festive in 10 minutes",
-          "img": "https://m.media-amazon.com/images/I/51sSn24+-wL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51sSn24+-wL._SL500_.jpg",
+          "asin": "B0FP16QMYR"
         },
         {
           "id": "removable-hooks",
@@ -462,12 +476,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B2F55P76?tag=ycnshopp-20",
+              "href": "https://link.amazon/B08KixVCa",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Bows on handle-free cabinets, no damage",
-          "img": "https://m.media-amazon.com/images/I/31ZguGBYbGL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31ZguGBYbGL._SL500_.jpg",
+          "asin": "B0B2F55P76"
         },
         {
           "id": "tension-rod",
@@ -491,12 +506,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09P53L5LF?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0312udnU",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Garland in your window without drilling",
-          "img": "https://m.media-amazon.com/images/I/31JtY1n6k+L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31JtY1n6k+L._SL500_.jpg",
+          "asin": "B09P53L5LF"
         },
         {
           "id": "faux-pine-garland",
@@ -520,12 +536,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D7D6R6F5?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0fq6cZiH",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Fresh-looking greenery that never sheds",
-          "img": "https://m.media-amazon.com/images/I/51+osVvrElL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51+osVvrElL._SL500_.jpg",
+          "asin": "B0D7D6R6F5"
         },
         {
           "id": "timer-fairy-lights",
@@ -549,12 +566,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BVFJ2GMB?tag=ycnshopp-20",
+              "href": "https://link.amazon/B06N5vQWe",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A cozy glow that turns on by itself",
-          "img": "https://m.media-amazon.com/images/I/51TLRTJ8BML._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51TLRTJ8BML._SL500_.jpg",
+          "asin": "B0BVFJ2GMB"
         },
         {
           "id": "mini-trees",
@@ -578,12 +596,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D5YCSK11?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0ekJJwUf",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A tiny forest for your island or sill",
-          "img": "https://m.media-amazon.com/images/I/61tAL8f0CVL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/61tAL8f0CVL._SL500_.jpg",
+          "asin": "B0D5YCSK11"
         },
         {
           "id": "led-taper-candles",
@@ -607,12 +626,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0F5184VZ6?tag=ycnshopp-20",
+              "href": "https://link.amazon/B01TktVsW",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Candlelight at your island, no open flame",
-          "img": "https://m.media-amazon.com/images/I/51wISBY1vNL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51wISBY1vNL._SL500_.jpg",
+          "asin": "B0F5184VZ6"
         }
       ],
       "search": {
@@ -655,10 +675,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B010RLCCL6?tag=ycnshopp-20"
+              "href": "https://link.amazon/B01wu61Dy"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/31l5DpUhn0L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31l5DpUhn0L._SL500_.jpg",
+          "asin": "B010RLCCL6"
         },
         {
           "id": "station",
@@ -687,9 +708,10 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0G25LB76G?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dZtnwG1"
             }
-          ]
+          ],
+          "asin": "B0G25LB76G"
         },
         {
           "id": "syrup-rack",
@@ -718,10 +740,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FB2JXGMR?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00wFzfIN"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51N02QLAOfL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51N02QLAOfL._SL500_.jpg",
+          "asin": "B0FB2JXGMR"
         },
         {
           "id": "frother",
@@ -750,10 +773,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HFNB6R1W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B09FJhq0n"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/4138x0gucvL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/4138x0gucvL._SL500_.jpg",
+          "asin": "B0HFNB6R1W"
         },
         {
           "id": "cup-holder",
@@ -782,10 +806,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HCT6P5YQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B082Vlta0"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51Lp3brCodL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51Lp3brCodL._SL500_.jpg",
+          "asin": "B0HCT6P5YQ"
         },
         {
           "id": "carafe",
@@ -814,10 +839,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B088D2SZR3?tag=ycnshopp-20"
+              "href": "https://link.amazon/B034FsdSA"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg",
+          "asin": "B088D2SZR3"
         },
         {
           "id": "mug-tree",
@@ -846,10 +872,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B5XC83VN?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dSaYh0k"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51sXE4wvy1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51sXE4wvy1L._SL500_.jpg",
+          "asin": "B0B5XC83VN"
         },
         {
           "id": "syrup",
@@ -878,10 +905,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DYJRHN6P?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cFDfd62"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/41M7egLkZiL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41M7egLkZiL._SL500_.jpg",
+          "asin": "B0DYJRHN6P"
         },
         {
           "id": "cabinet",
@@ -910,10 +938,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HKSYYYZJ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05GjlsE8"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51b6Gr5FWiL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51b6Gr5FWiL._SL500_.jpg",
+          "asin": "B0HKSYYYZJ"
         },
         {
           "id": "grinder",
@@ -942,10 +971,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B00018RRRK?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05m0EfFJ"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/31wrgCFcR1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31wrgCFcR1L._SL500_.jpg",
+          "asin": "B00018RRRK"
         },
         {
           "id": "espresso",
@@ -974,10 +1004,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09X3WGJ3R?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02WcaL7L"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/41aIwCGydGL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41aIwCGydGL._SL500_.jpg",
+          "asin": "B09X3WGJ3R"
         }
       ],
       "search": {
@@ -1162,11 +1193,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DPN7PQY5?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02C3MwVb"
             }
           ],
           "win": "Warm cocoa on tap for your small crowd",
-          "img": "https://m.media-amazon.com/images/I/31g+wfCIUHL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31g+wfCIUHL._SL500_.jpg",
+          "asin": "B0DPN7PQY5"
         },
         {
           "id": "magnifique-slow-cooker",
@@ -1194,11 +1226,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HFNDF5GT?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cMFd7MO"
             }
           ],
           "win": "Enough cocoa for 10 mugs in one batch",
-          "img": "https://m.media-amazon.com/images/I/31-LJjY96tL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31-LJjY96tL._SL500_.jpg",
+          "asin": "B0HFNDF5GT"
         },
         {
           "id": "mugs",
@@ -1222,11 +1255,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BJ8ZSGGL?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04V7Spaq"
             }
           ],
           "win": "Room for every marshmallow your guests pile on",
-          "img": "https://m.media-amazon.com/images/I/41HU04zKlRL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41HU04zKlRL._SL500_.jpg",
+          "asin": "B0BJ8ZSGGL"
         },
         {
           "id": "organizer",
@@ -1250,11 +1284,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DSSSVBL6?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0bvOJ71m"
             }
           ],
           "win": "Packets, spoons and stirrers in one neat spot",
-          "img": "https://m.media-amazon.com/images/I/518iFzsdH0L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/518iFzsdH0L._SL500_.jpg",
+          "asin": "B0DSSSVBL6"
         },
         {
           "id": "topping-jars",
@@ -1278,11 +1313,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BB6C3ZG5?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cEWLjy0"
             }
           ],
           "win": "Toppings your guests can see and scoop",
-          "img": "https://m.media-amazon.com/images/I/41mbCuuR58L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41mbCuuR58L._SL500_.jpg",
+          "asin": "B0BB6C3ZG5"
         },
         {
           "id": "syrup-pumps",
@@ -1306,11 +1342,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BX9B4MQH?tag=ycnshopp-20"
+              "href": "https://link.amazon/B07y63lTW"
             }
           ],
           "win": "Chocolate and caramel drizzle, minus the drips",
-          "img": "https://m.media-amazon.com/images/I/41UtXZjxBEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41UtXZjxBEL._SL500_.jpg",
+          "asin": "B0BX9B4MQH"
         }
       ],
       "search": {
@@ -1348,11 +1385,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B01M4LQHAP?tag=ycnshopp-20"
+              "href": "https://link.amazon/B01Kthtu4"
             }
           ],
           "win": "More room on your closet rail",
-          "img": "https://m.media-amazon.com/images/I/41Ef+023xEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Ef+023xEL._SL500_.jpg",
+          "asin": "B01M4LQHAP"
         },
         {
           "id": "hanging-shelves",
@@ -1376,11 +1414,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B1HVFHP2?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fAYDrW4"
             }
           ],
           "win": "Shelves in a closet that only has a rod",
-          "img": "https://m.media-amazon.com/images/I/31UmJrLwA3L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31UmJrLwA3L._SL500_.jpg",
+          "asin": "B0B1HVFHP2"
         },
         {
           "id": "over-door",
@@ -1404,11 +1443,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C5N81V89?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0f77ICOY"
             }
           ],
           "win": "Your scarves and hats finally have a home",
-          "img": "https://m.media-amazon.com/images/I/41RyP3KY63L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41RyP3KY63L._SL500_.jpg",
+          "asin": "B0C5N81V89"
         },
         {
           "id": "vacuum-bags",
@@ -1432,11 +1472,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FJLVWHLX?tag=ycnshopp-20"
+              "href": "https://link.amazon/B095vZwws"
             }
           ],
           "win": "Bulky bedding shrunk down and out of sight",
-          "img": "https://m.media-amazon.com/images/I/41eHia8fq+L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41eHia8fq+L._SL500_.jpg",
+          "asin": "B0FJLVWHLX"
         },
         {
           "id": "shoe-rack",
@@ -1466,10 +1507,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B6GZ1DZY?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0esqLTwW"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/518a59xtKYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/518a59xtKYL._SL500_.jpg",
+          "asin": "B0B6GZ1DZY"
         },
         {
           "id": "pantry-door",
@@ -1494,11 +1536,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FCFDN1HD?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02FSSBjT"
             }
           ],
           "win": "A pantry, even in a kitchen without one",
-          "img": "https://m.media-amazon.com/images/I/51na+GusqPL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51na+GusqPL._SL500_.jpg",
+          "asin": "B0FCFDN1HD"
         },
         {
           "id": "containers",
@@ -1522,11 +1565,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08ZK5WDWN?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0gIPe7jq"
             }
           ],
           "win": "A pantry that looks calm every time you open it",
-          "img": "https://m.media-amazon.com/images/I/51X4dKUk6rL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51X4dKUk6rL._SL500_.jpg",
+          "asin": "B08ZK5WDWN"
         },
         {
           "id": "under-sink",
@@ -1550,11 +1594,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CHNL1JYB?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0b6OIrPW"
             }
           ],
           "win": "Find any spray under your sink in seconds",
-          "img": "https://m.media-amazon.com/images/I/51UP2kBushL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51UP2kBushL._SL500_.jpg",
+          "asin": "B0CHNL1JYB"
         },
         {
           "id": "cabinet-shelves",
@@ -1578,11 +1623,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CVVPFN5F?tag=ycnshopp-20"
+              "href": "https://link.amazon/B07f1ef29"
             }
           ],
           "win": "Plates and mugs you can reach without unstacking",
-          "img": "https://m.media-amazon.com/images/I/4148iKYb2EL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/4148iKYb2EL._SL500_.jpg",
+          "asin": "B0CVVPFN5F"
         },
         {
           "id": "shelf-risers",
@@ -1606,11 +1652,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07XMBSGKZ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04JqQfkd"
             }
           ],
           "win": "Use the empty space above your mugs",
-          "img": "https://m.media-amazon.com/images/I/41ERJyd9zJL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41ERJyd9zJL._SL500_.jpg",
+          "asin": "B07XMBSGKZ"
         },
         {
           "id": "lid-organizer",
@@ -1638,11 +1685,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0986VFBWQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0d4ckiLm"
             }
           ],
           "win": "Find the right lid on the first try",
-          "img": "https://m.media-amazon.com/images/I/41j-G3MdhOL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41j-G3MdhOL._SL500_.jpg",
+          "asin": "B0986VFBWQ"
         },
         {
           "id": "over-toilet",
@@ -1671,11 +1719,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FNCYB4HN?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06tkkNB4"
             }
           ],
           "win": "Bathroom clutter hidden behind closed doors",
-          "img": "https://m.media-amazon.com/images/I/51OFvjZdP6L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51OFvjZdP6L._SL500_.jpg",
+          "asin": "B0FNCYB4HN"
         },
         {
           "id": "tank-tray",
@@ -1699,11 +1748,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DFPWMZ2W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0h9ApuSJ"
             }
           ],
           "win": "A tidy tank top when no tower fits",
-          "img": "https://m.media-amazon.com/images/I/41KDef8fFnL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41KDef8fFnL._SL500_.jpg",
+          "asin": "B0DFPWMZ2W"
         }
       ],
       "search": {
@@ -1745,11 +1795,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D7HX5D98?tag=ycnshopp-20"
+              "href": "https://link.amazon/B025cqDEP"
             }
           ],
           "win": "Oils, salt and a plant in one styled spot",
-          "img": "https://m.media-amazon.com/images/I/41WKdxS5XRL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41WKdxS5XRL._SL500_.jpg",
+          "asin": "B0D7HX5D98"
         },
         {
           "id": "crock",
@@ -1777,11 +1828,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CKQNP26P?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0hDu0m4s"
             }
           ],
           "win": "Spatulas by the stove and a free drawer",
-          "img": "https://m.media-amazon.com/images/I/41W1j4Lru-L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41W1j4Lru-L._SL500_.jpg",
+          "asin": "B0CKQNP26P"
         },
         {
           "id": "oil",
@@ -1809,11 +1861,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DYKXNVWJ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00Rips1H"
             }
           ],
           "win": "A matching oil bottle instead of store labels",
-          "img": "https://m.media-amazon.com/images/I/416Yjn7NkdL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/416Yjn7NkdL._SL500_.jpg",
+          "asin": "B0DYKXNVWJ"
         },
         {
           "id": "carafe",
@@ -1841,11 +1894,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B088D2SZR3?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0i6OEefo"
             }
           ],
           "win": "Coffee that stays hot for hours, no hot plate",
-          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg",
+          "asin": "B088D2SZR3"
         },
         {
           "id": "candles",
@@ -1904,11 +1958,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FMFL8KLK?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03cCuGty"
             }
           ],
           "win": "Comfy feet while you cook and wash up",
-          "img": "https://m.media-amazon.com/images/I/51BO5fKnoTL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51BO5fKnoTL._SL500_.jpg",
+          "asin": "B0FMFL8KLK"
         }
       ],
       "search": {
@@ -1950,11 +2005,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FZSTSPL3?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0gXKlrYS"
             }
           ],
           "win": "One romantic focal point on your nightstand",
-          "img": "https://m.media-amazon.com/images/I/31hF8OYxe8L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31hF8OYxe8L._SL500_.jpg",
+          "asin": "B0FZSTSPL3"
         },
         {
           "id": "brass-tapers",
@@ -1982,11 +2038,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HC2DF77S?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04s4DHA1"
             }
           ],
           "win": "A candlelit cluster at different heights",
-          "img": "https://m.media-amazon.com/images/I/41KM1evFcTL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41KM1evFcTL._SL500_.jpg",
+          "asin": "B0HC2DF77S"
         },
         {
           "id": "hurricane",
@@ -2014,11 +2071,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HDT72RPM?tag=ycnshopp-20"
+              "href": "https://link.amazon/B09UhP3jM"
             }
           ],
           "win": "Candle glow near your curtains, kept safer",
-          "img": "https://m.media-amazon.com/images/I/41m3XHzm+DL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41m3XHzm+DL._SL500_.jpg",
+          "asin": "B0HDT72RPM"
         },
         {
           "id": "flameless",
@@ -2046,11 +2104,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08SM1N4NB?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0j8fcTYn"
             }
           ],
           "win": "All the romance, none of the fire worry",
-          "img": "https://m.media-amazon.com/images/I/51RafxDzmrL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51RafxDzmrL._SL500_.jpg",
+          "asin": "B08SM1N4NB"
         },
         {
           "id": "velvet-duvet",
@@ -2078,11 +2137,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09CT192W1?tag=ycnshopp-20"
+              "href": "https://link.amazon/B007QKlXz"
             }
           ],
           "win": "A darker, richer room without touching paint",
-          "img": "https://m.media-amazon.com/images/I/519V1wMbYqL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/519V1wMbYqL._SL500_.jpg",
+          "asin": "B09CT192W1"
         },
         {
           "id": "satin",
@@ -2110,11 +2170,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0G4SNKD9V?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06VzcmDC"
             }
           ],
           "win": "A soft, hotel-like finish on your bed",
-          "img": "https://m.media-amazon.com/images/I/41KPvOMBWFL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41KPvOMBWFL._SL500_.jpg",
+          "asin": "B0G4SNKD9V"
         }
       ],
       "search": {
@@ -2156,11 +2217,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FMJTSXMQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0bFtCrsq"
             }
           ],
           "win": "A living area that feels like its own room",
-          "img": "https://m.media-amazon.com/images/I/510Q62y68+L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/510Q62y68+L._SL500_.jpg",
+          "asin": "B0FMJTSXMQ"
         },
         {
           "id": "throw",
@@ -2188,11 +2250,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D8Q6FGNF?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06TM8WaM"
             }
           ],
           "win": "A plain sofa that suddenly looks styled",
-          "img": "https://m.media-amazon.com/images/I/51tQsLfCeOL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51tQsLfCeOL._SL500_.jpg",
+          "asin": "B0D8Q6FGNF"
         },
         {
           "id": "baskets",
@@ -2220,11 +2283,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0H7JY92VQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06cl7mxq"
             }
           ],
           "win": "Visible clutter gone in four baskets",
-          "img": "https://m.media-amazon.com/images/I/51uo7CigXLL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51uo7CigXLL._SL500_.jpg",
+          "asin": "B0H7JY92VQ"
         },
         {
           "id": "sconces",
@@ -2252,11 +2316,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09NVN4R6F?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0b00Tmz6"
             }
           ],
           "win": "Warm light in dark corners, no electrician",
-          "img": "https://m.media-amazon.com/images/I/41nQeZTz2IL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41nQeZTz2IL._SL500_.jpg",
+          "asin": "B09NVN4R6F"
         },
         {
           "id": "mirror",
@@ -2284,11 +2349,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HLDTP82H?tag=ycnshopp-20"
+              "href": "https://link.amazon/B008AHHLr"
             }
           ],
           "win": "A small room that feels bigger and brighter",
-          "img": "https://m.media-amazon.com/images/I/51i3nvMrSrL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51i3nvMrSrL._SL500_.jpg",
+          "asin": "B0HLDTP82H"
         },
         {
           "id": "pillow-covers",
@@ -2318,10 +2384,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D798MW38?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03wuL0ts"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51nhLGuNzDL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51nhLGuNzDL._SL500_.jpg",
+          "asin": "B0D798MW38"
         }
       ],
       "search": {
@@ -2363,11 +2430,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HGF6HGXG?tag=ycnshopp-20"
+              "href": "https://link.amazon/B062nRPAV"
             }
           ],
           "win": "Bathroom storage where you had none",
-          "img": "https://m.media-amazon.com/images/I/413EaLOHvlL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/413EaLOHvlL._SL500_.jpg",
+          "asin": "B0HGF6HGXG"
         },
         {
           "id": "tp-basket",
@@ -2395,11 +2463,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DFPWMZ2W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B046pSfig"
             }
           ],
           "win": "Spare rolls tidy and in reach",
-          "img": "https://m.media-amazon.com/images/I/41KDef8fFnL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41KDef8fFnL._SL500_.jpg",
+          "asin": "B0DFPWMZ2W"
         },
         {
           "id": "rug-set",
@@ -2427,11 +2496,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0GSVH2GWV?tag=ycnshopp-20"
+              "href": "https://link.amazon/B045pX6gT"
             }
           ],
           "win": "A matching, finished look around your tub",
-          "img": "https://m.media-amazon.com/images/I/51vd4stiYQL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51vd4stiYQL._SL500_.jpg",
+          "asin": "B0GSVH2GWV"
         },
         {
           "id": "single-rug",
@@ -2459,11 +2529,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07FPQ1Y7H?tag=ycnshopp-20"
+              "href": "https://link.amazon/B010a63vs"
             }
           ],
           "win": "Soft, non-slip steps out of your shower",
-          "img": "https://m.media-amazon.com/images/I/51cINytYULL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51cINytYULL._SL500_.jpg",
+          "asin": "B07FPQ1Y7H"
         },
         {
           "id": "boho-curtain",
@@ -2491,11 +2562,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CXPMJFGB?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06MnRheU"
             }
           ],
           "win": "A light, airy feel in a dark bathroom",
-          "img": "https://m.media-amazon.com/images/I/413HARMvs+L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/413HARMvs+L._SL500_.jpg",
+          "asin": "B0CXPMJFGB"
         },
         {
           "id": "ruffle-curtain",
@@ -2523,11 +2595,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C773ZS2D?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0a8qtm1O"
             }
           ],
           "win": "A soft cottage look in minutes",
-          "img": "https://m.media-amazon.com/images/I/41J8-6ZkFjL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41J8-6ZkFjL._SL500_.jpg",
+          "asin": "B0C773ZS2D"
         }
       ],
       "search": {
@@ -2569,11 +2642,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DRFMCH7T?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0hoooOiC"
             }
           ],
           "win": "That relaxed, rumpled linen bed you keep pinning",
-          "img": "https://m.media-amazon.com/images/I/41EDNyJeEML._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41EDNyJeEML._SL500_.jpg",
+          "asin": "B0DRFMCH7T"
         },
         {
           "id": "cotton-duvet",
@@ -2601,11 +2675,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07QK9CTXR?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dRhAIRU"
             }
           ],
           "win": "The relaxed linen look in washed cotton",
-          "img": "https://m.media-amazon.com/images/I/419wYndQlwL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/419wYndQlwL._SL500_.jpg",
+          "asin": "B07QK9CTXR"
         },
         {
           "id": "quilt",
@@ -2633,11 +2708,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BPSYQ4TH?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00QCWR5t"
             }
           ],
           "win": "A pop of spring color without replacing it all",
-          "img": "https://m.media-amazon.com/images/I/517Pp0LfAcL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/517Pp0LfAcL._SL500_.jpg",
+          "asin": "B0BPSYQ4TH"
         },
         {
           "id": "waffle",
@@ -2665,11 +2741,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07MHM248Q?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05rzlXNG"
             }
           ],
           "win": "Just-right warmth on cool spring nights",
-          "img": "https://m.media-amazon.com/images/I/41ifIpZ9vPL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41ifIpZ9vPL._SL500_.jpg",
+          "asin": "B07MHM248Q"
         },
         {
           "id": "sheets",
@@ -2697,11 +2774,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07RY59C3W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B08NjzN6U"
             }
           ],
           "win": "Cool, crisp sleep for hot sleepers",
-          "img": "https://m.media-amazon.com/images/I/41JF7AUnVIL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41JF7AUnVIL._SL500_.jpg",
+          "asin": "B07RY59C3W"
         },
         {
           "id": "shams",
@@ -2729,11 +2807,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C9QD8QHJ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0jfVndHD"
             }
           ],
           "win": "Linen texture without buying a full set",
-          "img": "https://m.media-amazon.com/images/I/51mnZ9aWDjL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51mnZ9aWDjL._SL500_.jpg",
+          "asin": "B0C9QD8QHJ"
         }
       ],
       "search": {
@@ -2775,11 +2854,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08R94QC6H?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fvBYec7"
             }
           ],
           "win": "Spring flowers that never droop or wilt",
-          "img": "https://m.media-amazon.com/images/I/41f7bOk-75L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41f7bOk-75L._SL500_.jpg",
+          "asin": "B08R94QC6H"
         },
         {
           "id": "vases",
@@ -2807,11 +2887,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09ZL23DWT?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0bazDHWe"
             }
           ],
           "win": "Styled shelves and a pretty table in minutes",
-          "img": "https://m.media-amazon.com/images/I/31XNmf7gzAL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31XNmf7gzAL._SL500_.jpg",
+          "asin": "B09ZL23DWT"
         },
         {
           "id": "wreath",
@@ -2839,11 +2920,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08QFBHYZC?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06EPQIj8"
             }
           ],
           "win": "A fresh front door from spring into summer",
-          "img": "https://m.media-amazon.com/images/I/51olwgxJENL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51olwgxJENL._SL500_.jpg",
+          "asin": "B08QFBHYZC"
         },
         {
           "id": "pillows",
@@ -2871,11 +2953,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FSKTN4HX?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0h2nFyPi"
             }
           ],
           "win": "A spring sofa in a five-minute swap",
-          "img": "https://m.media-amazon.com/images/I/5191VFqb2qL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/5191VFqb2qL._SL500_.jpg",
+          "asin": "B0FSKTN4HX"
         },
         {
           "id": "shower-linen",
@@ -2903,11 +2986,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D3PWZC7F?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0bNJyPq0"
             }
           ],
           "win": "A calm, neutral bathroom for the season",
-          "img": "https://m.media-amazon.com/images/I/41Srj1Sj1cL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Srj1Sj1cL._SL500_.jpg",
+          "asin": "B0D3PWZC7F"
         },
         {
           "id": "shower-washable",
@@ -2935,11 +3019,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BHS61H1N?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cXWUs2w"
             }
           ],
           "win": "A shower curtain you can just toss in the wash",
-          "img": "https://m.media-amazon.com/images/I/51wmCvu1H3L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51wmCvu1H3L._SL500_.jpg",
+          "asin": "B0BHS61H1N"
         }
       ],
       "search": {
@@ -2977,12 +3062,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07CZT7V58?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0iTIg8bE",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "That sugar cookie flavor, in your own syrup",
-          "img": "https://m.media-amazon.com/images/I/31MQr1Z38BL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31MQr1Z38BL._SL500_.jpg",
+          "asin": "B07CZT7V58"
         },
         {
           "id": "pump-bottle",
@@ -3006,12 +3092,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BZ4FHFV4?tag=ycnshopp-20",
+              "href": "https://link.amazon/B08DjAtuf",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Pour your latte syrup in one tidy pump",
-          "img": "https://m.media-amazon.com/images/I/41FQrGLY6wL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41FQrGLY6wL._SL500_.jpg",
+          "asin": "B0BZ4FHFV4"
         },
         {
           "id": "coffee",
@@ -3031,12 +3118,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07P9RGGS3?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0dhjwJve",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A strong latte base from the brewer you own",
-          "img": "https://m.media-amazon.com/images/I/41CcVmAbDsL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41CcVmAbDsL._SL500_.jpg",
+          "asin": "B07P9RGGS3"
         },
         {
           "id": "sprinkles",
@@ -3060,12 +3148,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CFRBGT2W?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0bjyyzbM",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A festive finish your latte deserves",
-          "img": "https://m.media-amazon.com/images/I/61tW5FYU-xL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/61tW5FYU-xL._SL500_.jpg",
+          "asin": "B0CFRBGT2W"
         },
         {
           "id": "oat-milk",
@@ -3089,12 +3178,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07PBFNYXV?tag=ycnshopp-20",
+              "href": "https://link.amazon/B06x7zz9B",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Your creamy dairy-free version, done right",
-          "img": "https://m.media-amazon.com/images/I/51sqOMwj6uL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51sqOMwj6uL._SL500_.jpg",
+          "asin": "B07PBFNYXV"
         },
         {
           "id": "frother",
@@ -3118,12 +3208,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HFNB6R1W?tag=ycnshopp-20",
+              "href": "https://link.amazon/B03OLaYgN",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Café-style foam without a steam wand",
-          "img": "https://m.media-amazon.com/images/I/4138x0gucvL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/4138x0gucvL._SL500_.jpg",
+          "asin": "B0HFNB6R1W"
         }
       ],
       "search": {
@@ -3161,11 +3252,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0G25LB76G?tag=ycnshopp-20",
+              "href": "https://link.amazon/B00feB3hp",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
-          "win": "Mugs and toppings without the counter crowding"
+          "win": "Mugs and toppings without the counter crowding",
+          "asin": "B0G25LB76G"
         },
         {
           "id": "carafe",
@@ -3189,12 +3281,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B088D2SZR3?tag=ycnshopp-20",
+              "href": "https://link.amazon/B02O5XRtc",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Serve cocoa now and coffee later from one pot",
-          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/218PqthaXYL._SL500_.jpg",
+          "asin": "B088D2SZR3"
         },
         {
           "id": "syrup-rack",
@@ -3218,12 +3311,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FB2JXGMR?tag=ycnshopp-20",
+              "href": "https://link.amazon/B0dXUOZGj",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "Toppings, syrups and pods each in their place",
-          "img": "https://m.media-amazon.com/images/I/51N02QLAOfL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51N02QLAOfL._SL500_.jpg",
+          "asin": "B0FB2JXGMR"
         },
         {
           "id": "cabinet",
@@ -3247,12 +3341,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HBPQV7HL?tag=ycnshopp-20",
+              "href": "https://link.amazon/B07XYqkL0",
               "attrs": " rel=\"nofollow sponsored noopener noreferrer\" target=\"_blank\""
             }
           ],
           "win": "A cocoa-and-coffee station off your kitchen counter",
-          "img": "https://m.media-amazon.com/images/I/517JDdYmNAL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/517JDdYmNAL._SL500_.jpg",
+          "asin": "B0HBPQV7HL"
         }
       ],
       "search": {
@@ -3294,11 +3389,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DJ6Q2F2W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B09734RQ9"
             }
           ],
           "win": "A front door your guests notice first",
-          "img": "https://m.media-amazon.com/images/I/51S57inWNzL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51S57inWNzL._SL500_.jpg",
+          "asin": "B0DJ6Q2F2W"
         },
         {
           "id": "door-sign",
@@ -3326,11 +3422,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CLCG31NY?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0hNmtbKZ"
             }
           ],
           "win": "A sweet door update for a small spend",
-          "img": "https://m.media-amazon.com/images/I/41O9qYMLNmL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41O9qYMLNmL._SL500_.jpg",
+          "asin": "B0CLCG31NY"
         },
         {
           "id": "porch-sign",
@@ -3358,11 +3455,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CNRHHNMW?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00KGiDgP"
             }
           ],
           "win": "The empty spot by your door, filled",
-          "img": "https://m.media-amazon.com/images/I/51qFOK+0J1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51qFOK+0J1L._SL500_.jpg",
+          "asin": "B0CNRHHNMW"
         },
         {
           "id": "doormat",
@@ -3390,11 +3488,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DM5QPTVN?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fBXNyLm"
             }
           ],
           "win": "A finished look right at your threshold",
-          "img": "https://m.media-amazon.com/images/I/51fGVPCJMWL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51fGVPCJMWL._SL500_.jpg",
+          "asin": "B0DM5QPTVN"
         },
         {
           "id": "garland",
@@ -3422,11 +3521,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CMZ9YC95?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cA6DZFz"
             }
           ],
           "win": "Your door framed in hearts and berries",
-          "img": "https://m.media-amazon.com/images/I/51fW8zcWxEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51fW8zcWxEL._SL500_.jpg",
+          "asin": "B0CMZ9YC95"
         },
         {
           "id": "pillows",
@@ -3454,11 +3554,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FYNYW479?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fY30UTY"
             }
           ],
           "win": "A Valentine bench or chair in a quick swap",
-          "img": "https://m.media-amazon.com/images/I/41ILj+pkXyL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41ILj+pkXyL._SL500_.jpg",
+          "asin": "B0FYNYW479"
         }
       ],
       "search": {
@@ -3501,11 +3602,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B5T1DJGK?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00gpQePd"
             }
           ],
           "win": "A sturdy base that shapes your whole wreath",
-          "img": "https://m.media-amazon.com/images/I/51DsTldqVnL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51DsTldqVnL._SL500_.jpg",
+          "asin": "B0B5T1DJGK"
         },
         {
           "id": "faux-stems",
@@ -3534,11 +3636,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0F87VB756?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0d57bOTP"
             }
           ],
           "win": "Halloween color without burying the vines",
-          "img": "https://m.media-amazon.com/images/I/51uX6blytwL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51uX6blytwL._SL500_.jpg",
+          "asin": "B0F87VB756"
         },
         {
           "id": "wired-ribbon",
@@ -3567,11 +3670,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CDKY2SRW?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0ednwXui"
             }
           ],
           "win": "A full bow that holds its loops",
-          "img": "https://m.media-amazon.com/images/I/51DUGurAJXL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51DUGurAJXL._SL500_.jpg",
+          "asin": "B0CDKY2SRW"
         },
         {
           "id": "floral-wire",
@@ -3600,11 +3704,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07C5PM8L4?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05ZCIw0s"
             }
           ],
           "win": "Clean cuts on stems and wire",
-          "img": "https://m.media-amazon.com/images/I/31MX-XCxPPL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31MX-XCxPPL._SL500_.jpg",
+          "asin": "B07C5PM8L4"
         },
         {
           "id": "accent",
@@ -3633,11 +3738,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0F6V5YMRL?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03o19usU"
             }
           ],
           "win": "One spooky detail that says Halloween",
-          "img": "https://m.media-amazon.com/images/I/51Ha3BVynLL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51Ha3BVynLL._SL500_.jpg",
+          "asin": "B0F6V5YMRL"
         }
       ],
       "search": {
@@ -3686,11 +3792,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B091FXLMS8?tag=ycnshopp-20"
+              "href": "https://link.amazon/B01VrqcUH"
             }
           ],
           "win": "Put your lamp on a schedule tonight",
-          "img": "https://m.media-amazon.com/images/I/41tyjDiDGgL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41tyjDiDGgL._SL500_.jpg",
+          "asin": "B091FXLMS8"
         },
         {
           "id": "smart-bulbs",
@@ -3719,11 +3826,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08TB6VXFL?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03OmPKgj"
             }
           ],
           "win": "Warm evening light from lamps you own",
-          "img": "https://m.media-amazon.com/images/I/41gux7pN6LL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41gux7pN6LL._SL500_.jpg",
+          "asin": "B08TB6VXFL"
         },
         {
           "id": "light-strip",
@@ -3752,11 +3860,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09BG9B2JQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04NW0cvl"
             }
           ],
           "win": "A soft glow under your shelves",
-          "img": "https://m.media-amazon.com/images/I/41hr451QYoL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41hr451QYoL._SL500_.jpg",
+          "asin": "B09BG9B2JQ"
         },
         {
           "id": "leak-sensors",
@@ -3785,11 +3894,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B084WYB8PM?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0f4VbNAT"
             }
           ],
           "win": "An early alert before a leak spreads",
-          "img": "https://m.media-amazon.com/images/I/41FyF5y65uL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41FyF5y65uL._SL500_.jpg",
+          "asin": "B084WYB8PM"
         },
         {
           "id": "smart-display",
@@ -3818,11 +3928,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09B2SBHQK?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fViQmWO"
             }
           ],
           "win": "Timers and recipes without touching your phone",
-          "img": "https://m.media-amazon.com/images/I/31qOIWagKNL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31qOIWagKNL._SL500_.jpg",
+          "asin": "B09B2SBHQK"
         },
         {
           "id": "robot-vacuum",
@@ -3851,11 +3962,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0GTLY9Z1K?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05ymsb4l"
             }
           ],
           "win": "Floors handled while you're out",
-          "img": "https://m.media-amazon.com/images/I/31chYQrBdFL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31chYQrBdFL._SL500_.jpg",
+          "asin": "B0GTLY9Z1K"
         },
         {
           "id": "echo-dot",
@@ -3884,11 +3996,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0D6SZKGT4?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0bgX9mQb"
             }
           ],
           "win": "Voice control once your basics work",
-          "img": "https://m.media-amazon.com/images/I/31aP4QtMDEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31aP4QtMDEL._SL500_.jpg",
+          "asin": "B0D6SZKGT4"
         },
         {
           "id": "multi-cooker",
@@ -3917,11 +4030,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0863JB424?tag=ycnshopp-20"
+              "href": "https://link.amazon/B08ggsYUW"
             }
           ],
           "win": "Dinner that waits on your schedule",
-          "img": "https://m.media-amazon.com/images/I/41lR3pmJiqL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41lR3pmJiqL._SL500_.jpg",
+          "asin": "B0863JB424"
         },
         {
           "id": "probe-thermometer",
@@ -3950,11 +4064,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08KZR4F23?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05AoHz89"
             }
           ],
           "win": "Know when dinner is done",
-          "img": "https://m.media-amazon.com/images/I/513hA7wzp1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/513hA7wzp1L._SL500_.jpg",
+          "asin": "B08KZR4F23"
         },
         {
           "id": "kitchen-scale",
@@ -3983,11 +4098,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09HLZV4H9?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00ntxGSR"
             }
           ],
           "win": "Measure your recipes by weight",
-          "img": "https://m.media-amazon.com/images/I/41kxKZefVsL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41kxKZefVsL._SL500_.jpg",
+          "asin": "B09HLZV4H9"
         },
         {
           "id": "air-fryer",
@@ -4016,11 +4132,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C33CHG99?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00uc6Lj3"
             }
           ],
           "win": "Weeknight presets that cut the guesswork",
-          "img": "https://m.media-amazon.com/images/I/413JPonrV1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/413JPonrV1L._SL500_.jpg",
+          "asin": "B0C33CHG99"
         },
         {
           "id": "combi-oven",
@@ -4049,11 +4166,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C8WN349L?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0eCzkvEZ"
             }
           ],
           "win": "One oven where three appliances lived",
-          "img": "https://m.media-amazon.com/images/I/417yWKKvxDL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/417yWKKvxDL._SL500_.jpg",
+          "asin": "B0C8WN349L"
         }
       ]
     },
@@ -4096,11 +4214,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B6GZQ7YM?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06D8XuOF"
             }
           ],
           "win": "Grab one pan without moving the rest",
-          "img": "https://m.media-amazon.com/images/I/4151s1qv3rL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/4151s1qv3rL._SL500_.jpg",
+          "asin": "B0B6GZQ7YM"
         },
         {
           "id": "cabinet-shelves",
@@ -4129,11 +4248,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CVVPFN5F?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fecaOV7"
             }
           ],
           "win": "Pots on the bottom, lids on top",
-          "img": "https://m.media-amazon.com/images/I/4148iKYb2EL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/4148iKYb2EL._SL500_.jpg",
+          "asin": "B0CVVPFN5F"
         },
         {
           "id": "pull-out",
@@ -4162,11 +4282,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CHNL1JYB?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0eEonAAa"
             }
           ],
           "win": "Bring the back of your cabinet forward",
-          "img": "https://m.media-amazon.com/images/I/51UP2kBushL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51UP2kBushL._SL500_.jpg",
+          "asin": "B0CHNL1JYB"
         },
         {
           "id": "cleanser",
@@ -4195,11 +4316,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07JGH35XZ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dDdROyW"
             }
           ],
           "win": "Clean pans worth giving a good spot",
-          "img": "https://m.media-amazon.com/images/I/51wuaxge2oL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51wuaxge2oL._SL500_.jpg",
+          "asin": "B07JGH35XZ"
         }
       ]
     },
@@ -4243,10 +4365,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0F5184VZ6?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06BHk9Tv"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51wISBY1vNL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51wISBY1vNL._SL500_.jpg",
+          "asin": "B0F5184VZ6"
         },
         {
           "id": "garland",
@@ -4276,10 +4399,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08R8XYJJR?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02ZMg7lu"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51htw3OpDRL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51htw3OpDRL._SL500_.jpg",
+          "asin": "B08R8XYJJR"
         },
         {
           "id": "dried-stems",
@@ -4309,10 +4433,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DK7CNW67?tag=ycnshopp-20"
+              "href": "https://link.amazon/B08gjgwuc"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/41LGOhSDS9L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41LGOhSDS9L._SL500_.jpg",
+          "asin": "B0DK7CNW67"
         },
         {
           "id": "faux-pumpkins",
@@ -4342,10 +4467,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0957BGTM1?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06s2gWvN"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/41sYS16gYJL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41sYS16gYJL._SL500_.jpg",
+          "asin": "B0957BGTM1"
         },
         {
           "id": "fairy-lights",
@@ -4375,10 +4501,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BVFJ2GMB?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0iWEe8n7"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51TLRTJ8BML._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51TLRTJ8BML._SL500_.jpg",
+          "asin": "B0BVFJ2GMB"
         },
         {
           "id": "blanket-basket",
@@ -4408,10 +4535,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FHKS8W5J?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fweYHaY"
             }
           ],
-          "img": "https://m.media-amazon.com/images/I/51WYalRJWeL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51WYalRJWeL._SL500_.jpg",
+          "asin": "B0FHKS8W5J"
         }
       ]
     },
@@ -4454,11 +4582,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0H2CLQS8M?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04r4LAsD"
             }
           ],
           "win": "One cozy casserole, sized for the two of you",
-          "img": "https://m.media-amazon.com/images/I/21AstrS4gQL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/21AstrS4gQL._SL500_.jpg",
+          "asin": "B0H2CLQS8M"
         },
         {
           "id": "individual-dishes",
@@ -4487,11 +4616,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0GXD2PWSN?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cGycRzq"
             }
           ],
           "win": "Your own crisp-topped portion, no sharing",
-          "img": "https://m.media-amazon.com/images/I/3113rlWooDL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/3113rlWooDL._SL500_.jpg",
+          "asin": "B0GXD2PWSN"
         },
         {
           "id": "thermometer",
@@ -4520,11 +4650,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DNMTK56N?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0fkfCqUs"
             }
           ],
           "win": "Know your casserole is done, no guessing",
-          "img": "https://m.media-amazon.com/images/I/41LNWV64LdL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41LNWV64LdL._SL500_.jpg",
+          "asin": "B0DNMTK56N"
         },
         {
           "id": "container",
@@ -4553,11 +4684,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B8DJKPG7?tag=ycnshopp-20"
+              "href": "https://link.amazon/B07I5XuTA"
             }
           ],
           "win": "Tomorrow's lunch, stored and ready",
-          "img": "https://m.media-amazon.com/images/I/41qzDhWeflL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41qzDhWeflL._SL500_.jpg",
+          "asin": "B0B8DJKPG7"
         }
       ]
     },
@@ -4600,11 +4732,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0F23B6KHT?tag=ycnshopp-20"
+              "href": "https://link.amazon/B080P8hrh"
             }
           ],
           "win": "The playful dot wall you pictured, tested first",
-          "img": "https://m.media-amazon.com/images/I/41UBjFUbMcL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41UBjFUbMcL._SL500_.jpg",
+          "asin": "B0F23B6KHT"
         },
         {
           "id": "micpolo",
@@ -4633,11 +4766,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0H1M8CBYC?tag=ycnshopp-20"
+              "href": "https://link.amazon/B09FklEcy"
             }
           ],
           "win": "A second roll to weigh before you commit",
-          "img": "https://m.media-amazon.com/images/I/51c6OB3b4RL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51c6OB3b4RL._SL500_.jpg",
+          "asin": "B0H1M8CBYC"
         },
         {
           "id": "squeegee",
@@ -4666,11 +4800,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CKL859RF?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dtwoIFM"
             }
           ],
           "win": "Smooth panels without pressing too hard",
-          "img": "https://m.media-amazon.com/images/I/412KrKDSW6L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/412KrKDSW6L._SL500_.jpg",
+          "asin": "B0CKL859RF"
         },
         {
           "id": "kit",
@@ -4699,11 +4834,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08D9RTHVQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B08UPkPsi"
             }
           ],
           "win": "Your install day tools, all in one kit",
-          "img": "https://m.media-amazon.com/images/I/31sUr2dd53L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31sUr2dd53L._SL500_.jpg",
+          "asin": "B08D9RTHVQ"
         }
       ]
     },
@@ -4724,7 +4860,7 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B010RLCCL6?tag=ycnshopp-20"
+              "href": "https://link.amazon/B01wu61Dy"
             }
           ],
           "more": {
@@ -4732,7 +4868,8 @@
             "href": "/coffee-bar/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/31l5DpUhn0L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31l5DpUhn0L._SL500_.jpg",
+          "asin": "B010RLCCL6"
         },
         {
           "id": "t-bella",
@@ -4749,7 +4886,7 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DPN7PQY5?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02C3MwVb"
             }
           ],
           "more": {
@@ -4757,7 +4894,8 @@
             "href": "/hot-cocoa-bar/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/31g+wfCIUHL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31g+wfCIUHL._SL500_.jpg",
+          "asin": "B0DPN7PQY5"
         },
         {
           "id": "t-bows",
@@ -4774,7 +4912,7 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FP16QMYR?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0gCk1nek"
             }
           ],
           "more": {
@@ -4782,7 +4920,8 @@
             "href": "/christmas-kitchen/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/51sSn24+-wL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51sSn24+-wL._SL500_.jpg",
+          "asin": "B0FP16QMYR"
         },
         {
           "id": "t-hangers",
@@ -4799,7 +4938,7 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B01M4LQHAP?tag=ycnshopp-20"
+              "href": "https://link.amazon/B01Kthtu4"
             }
           ],
           "more": {
@@ -4807,7 +4946,8 @@
             "href": "/january-reset/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/41Ef+023xEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Ef+023xEL._SL500_.jpg",
+          "asin": "B01M4LQHAP"
         },
         {
           "id": "t-over-toilet",
@@ -4824,7 +4964,7 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HGF6HGXG?tag=ycnshopp-20"
+              "href": "https://link.amazon/B062nRPAV"
             }
           ],
           "more": {
@@ -4832,7 +4972,8 @@
             "href": "/small-bathroom/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/413EaLOHvlL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/413EaLOHvlL._SL500_.jpg",
+          "asin": "B0HGF6HGXG"
         },
         {
           "id": "t-bow-candles",
@@ -4849,7 +4990,7 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FZSTSPL3?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0gXKlrYS"
             }
           ],
           "more": {
@@ -4857,7 +4998,8 @@
             "href": "/moody-bedroom/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/31hF8OYxe8L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31hF8OYxe8L._SL500_.jpg",
+          "asin": "B0FZSTSPL3"
         }
       ]
     },
@@ -4899,11 +5041,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CMB7XG4R?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dHdZr9E"
             }
           ],
           "win": "A fresh small floor in one weekend",
-          "top": true
+          "top": true,
+          "asin": "B0CMB7XG4R"
         },
         {
           "id": "click-lock",
@@ -4932,11 +5075,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0H82J49MY?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00RfnXx6"
             }
           ],
           "win": "A continuous wood look across your room",
-          "img": "https://m.media-amazon.com/images/I/415nLgFgLyL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/415nLgFgLyL._SL500_.jpg",
+          "asin": "B0H82J49MY"
         },
         {
           "id": "prep",
@@ -4965,11 +5109,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09VX8346H?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05wBXVxu"
             }
           ],
           "win": "Clean cuts at the edges without a big saw",
-          "img": "https://m.media-amazon.com/images/I/21AL+1aGkoL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/21AL+1aGkoL._SL500_.jpg",
+          "asin": "B09VX8346H"
         },
         {
           "id": "edit",
@@ -4998,11 +5143,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07H84NTFL?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03aPcVWS"
             }
           ],
           "win": "Tight click-lock seams without dinging your planks",
-          "img": "https://m.media-amazon.com/images/I/417eqIpAM-L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/417eqIpAM-L._SL500_.jpg",
+          "asin": "B07H84NTFL"
         }
       ]
     },
@@ -5044,12 +5190,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07D46QXG7?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05EoOz7A"
             }
           ],
           "win": "Your first herbs growing on your sill",
           "top": true,
-          "img": "https://m.media-amazon.com/images/I/51znfv385kL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51znfv385kL._SL500_.jpg",
+          "asin": "B07D46QXG7"
         },
         {
           "id": "plant-stand",
@@ -5078,11 +5225,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09234GQXV?tag=ycnshopp-20"
+              "href": "https://link.amazon/B08cxbMEB"
             }
           ],
           "win": "More plants without drilling your rental walls",
-          "img": "https://m.media-amazon.com/images/I/51HAxb3WY-L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51HAxb3WY-L._SL500_.jpg",
+          "asin": "B09234GQXV"
         },
         {
           "id": "grow-light",
@@ -5111,11 +5259,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B085CDPSMR?tag=ycnshopp-20"
+              "href": "https://link.amazon/B07Vy4vc1"
             }
           ],
           "win": "Grow herbs where sunlight doesn't reach",
-          "img": "https://m.media-amazon.com/images/I/51xzhkLzHGL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51xzhkLzHGL._SL500_.jpg",
+          "asin": "B085CDPSMR"
         },
         {
           "id": "saucers",
@@ -5144,11 +5293,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09QGCKMZS?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02TijcvG"
             }
           ],
           "win": "Protect your sill and floors from drips",
-          "img": "https://m.media-amazon.com/images/I/41Lht8yYemL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Lht8yYemL._SL500_.jpg",
+          "asin": "B09QGCKMZS"
         }
       ]
     },
@@ -5190,12 +5340,13 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08YK5KTKW?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04AMbrEQ"
             }
           ],
           "win": "Your prep surface right beside the grill",
           "top": true,
-          "img": "https://m.media-amazon.com/images/I/31FDqP0H-mL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31FDqP0H-mL._SL500_.jpg",
+          "asin": "B08YK5KTKW"
         },
         {
           "id": "rolling-cart",
@@ -5224,11 +5375,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07D6JD6LG?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02uWD5UF"
             }
           ],
           "win": "Prep space and storage that rolls in",
-          "img": "https://m.media-amazon.com/images/I/41oOwuSB1HL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41oOwuSB1HL._SL500_.jpg",
+          "asin": "B07D6JD6LG"
         },
         {
           "id": "tools",
@@ -5257,11 +5409,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B00NE5IF3W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B09J2gNf4"
             }
           ],
           "win": "Keep your hands farther from the heat",
-          "img": "https://m.media-amazon.com/images/I/5130M+325jL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/5130M+325jL._SL500_.jpg",
+          "asin": "B00NE5IF3W"
         },
         {
           "id": "cover",
@@ -5290,11 +5443,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B081GQ217K?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0au82D0X"
             }
           ],
           "win": "Your grill protected between cookouts",
-          "img": "https://m.media-amazon.com/images/I/316+LkK5T1L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/316+LkK5T1L._SL500_.jpg",
+          "asin": "B081GQ217K"
         },
         {
           "id": "lights",
@@ -5323,11 +5477,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B00RQHBZVS?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0aWxasgu"
             }
           ],
           "win": "Your patio glowing like an outdoor room",
-          "img": "https://m.media-amazon.com/images/I/318f65ZAU6L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/318f65ZAU6L._SL500_.jpg",
+          "asin": "B00RQHBZVS"
         }
       ]
     },
@@ -5364,11 +5519,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C13XYNZ7?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0baUtAUK"
             }
           ],
           "win": "A candlelit glow with no open flame",
-          "img": "https://m.media-amazon.com/images/I/61C3zp4rcbL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/61C3zp4rcbL._SL500_.jpg",
+          "asin": "B0C13XYNZ7"
         },
         {
           "id": "wreath",
@@ -5397,11 +5553,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0H282P5MC?tag=ycnshopp-20"
+              "href": "https://link.amazon/B008mlcNM"
             }
           ],
           "win": "A festive door that greets every guest",
-          "img": "https://m.media-amazon.com/images/I/51E6kXOFCFL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51E6kXOFCFL._SL500_.jpg",
+          "asin": "B0H282P5MC"
         },
         {
           "id": "pumpkins",
@@ -5430,11 +5587,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B6FRF7L5?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00R2YE8X"
             }
           ],
           "win": "Pumpkins you can restyle every fall",
-          "img": "https://m.media-amazon.com/images/I/41D0IS4e8tL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41D0IS4e8tL._SL500_.jpg",
+          "asin": "B0B6FRF7L5"
         },
         {
           "id": "table-runner",
@@ -5463,11 +5621,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C7KRQT1S?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00CghV3y"
             }
           ],
           "win": "A dressed table in under a minute",
-          "img": "https://m.media-amazon.com/images/I/51JKzFunbTL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51JKzFunbTL._SL500_.jpg",
+          "asin": "B0C7KRQT1S"
         },
         {
           "id": "serving-bowls",
@@ -5496,11 +5655,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B091HFNK8G?tag=ycnshopp-20"
+              "href": "https://link.amazon/B089JeFmL"
             }
           ],
           "win": "Snacks that look set out on purpose",
-          "img": "https://m.media-amazon.com/images/I/410KT3VEUNS._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/410KT3VEUNS._SL500_.jpg",
+          "asin": "B091HFNK8G"
         },
         {
           "id": "cardstock",
@@ -5529,11 +5689,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0DSH5V1TT?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0ik6iF9q"
             }
           ],
           "win": "Paper bats and prints for pennies each",
-          "img": "https://m.media-amazon.com/images/I/31TnAppdJ9L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/31TnAppdJ9L._SL500_.jpg",
+          "asin": "B0DSH5V1TT"
         },
         {
           "id": "storage",
@@ -5562,11 +5723,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0849NDD8H?tag=ycnshopp-20"
+              "href": "https://link.amazon/B030gRHKp"
             }
           ],
           "win": "Next year's setup in ten minutes",
-          "img": "https://m.media-amazon.com/images/I/41wcfG5ApyL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41wcfG5ApyL._SL500_.jpg",
+          "asin": "B0849NDD8H"
         }
       ],
       "search": {
@@ -5609,11 +5771,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CVN3CNCD?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03lqLHG1"
             }
           ],
           "win": "Porch lights that switch on at dusk",
-          "img": "https://m.media-amazon.com/images/I/41HfVRGSfEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41HfVRGSfEL._SL500_.jpg",
+          "asin": "B0CVN3CNCD"
         },
         {
           "id": "floodlights",
@@ -5642,11 +5805,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07T1B5S58?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02wsYYL6"
             }
           ],
           "win": "Amber in September, purple in October",
-          "img": "https://m.media-amazon.com/images/I/41k95JJEOaL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41k95JJEOaL._SL500_.jpg",
+          "asin": "B07T1B5S58"
         },
         {
           "id": "porch-sign",
@@ -5675,11 +5839,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FDQX31KR?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00JmsOpK"
             }
           ],
           "win": "One sign that covers both seasons",
-          "img": "https://m.media-amazon.com/images/I/51OSpnWh5DL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51OSpnWh5DL._SL500_.jpg",
+          "asin": "B0FDQX31KR"
         },
         {
           "id": "floating-candles",
@@ -5708,11 +5873,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0C13XYNZ7?tag=ycnshopp-20"
+              "href": "https://link.amazon/B02bIivhF"
             }
           ],
           "win": "A timed glow nobody has to remember",
-          "img": "https://m.media-amazon.com/images/I/61C3zp4rcbL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/61C3zp4rcbL._SL500_.jpg",
+          "asin": "B0C13XYNZ7"
         },
         {
           "id": "led-tree",
@@ -5741,11 +5907,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B08G8CWT7W?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03upwA3J"
             }
           ],
           "win": "A glowing focal point by your door",
-          "img": "https://m.media-amazon.com/images/I/51XnZ3rWXnL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51XnZ3rWXnL._SL500_.jpg",
+          "asin": "B08G8CWT7W"
         }
       ],
       "search": {
@@ -5788,11 +5955,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0B6FRF7L5?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0hiX9h2T"
             }
           ],
           "win": "A pumpkin base you can repaint every fall",
-          "img": "https://m.media-amazon.com/images/I/41D0IS4e8tL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41D0IS4e8tL._SL500_.jpg",
+          "asin": "B0B6FRF7L5"
         },
         {
           "id": "chalk-paint",
@@ -5821,11 +5989,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B00SB8FTLS?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0dl5L6YK"
             }
           ],
           "win": "Soft matte color that matches your room",
-          "img": "https://m.media-amazon.com/images/I/51NZDO1yDQL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51NZDO1yDQL._SL500_.jpg",
+          "asin": "B00SB8FTLS"
         },
         {
           "id": "detail-brushes",
@@ -5854,11 +6023,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B075L8LCTG?tag=ycnshopp-20"
+              "href": "https://link.amazon/B04LaVoGV"
             }
           ],
           "win": "Steady lines for your florals and dots",
-          "img": "https://m.media-amazon.com/images/I/41Yi6tzMtEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Yi6tzMtEL._SL500_.jpg",
+          "asin": "B075L8LCTG"
         },
         {
           "id": "sealer",
@@ -5887,11 +6057,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B003VYD9DM?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0h2fRMdZ"
             }
           ],
           "win": "The sheen you want, protected",
-          "img": "https://m.media-amazon.com/images/I/41CiVyMs6LL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41CiVyMs6LL._SL500_.jpg",
+          "asin": "B003VYD9DM"
         }
       ],
       "search": {
@@ -5940,11 +6111,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CJ8VMHGX?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0czXP39P"
             }
           ],
           "win": "Your doorway framed for fall in minutes",
-          "img": "https://m.media-amazon.com/images/I/51QbcVjZJoL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51QbcVjZJoL._SL500_.jpg",
+          "asin": "B0CJ8VMHGX"
         },
         {
           "id": "planters",
@@ -5973,11 +6145,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FXQ96NN8?tag=ycnshopp-20"
+              "href": "https://link.amazon/B03ghHBqX"
             }
           ],
           "win": "Mums that stand tall beside your door",
-          "img": "https://m.media-amazon.com/images/I/315rfE2wTuL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/315rfE2wTuL._SL500_.jpg",
+          "asin": "B0FXQ96NN8"
         },
         {
           "id": "lanterns",
@@ -6006,11 +6179,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0GDWN5M7K?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0g2BmOyc"
             }
           ],
           "win": "A warm glow by your door after dark",
-          "img": "https://m.media-amazon.com/images/I/51PcB7ASPEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51PcB7ASPEL._SL500_.jpg",
+          "asin": "B0GDWN5M7K"
         },
         {
           "id": "doormat",
@@ -6039,11 +6213,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B01CVP585I?tag=ycnshopp-20"
+              "href": "https://link.amazon/B06LazMM9"
             }
           ],
           "win": "A grounded, finished look at your threshold",
-          "img": "https://m.media-amazon.com/images/I/518vn0uQguL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/518vn0uQguL._SL500_.jpg",
+          "asin": "B01CVP585I"
         }
       ]
     },
@@ -6086,11 +6261,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0HCMWM69Q?tag=ycnshopp-20"
+              "href": "https://link.amazon/B080Cro0A"
             }
           ],
           "win": "A soft play spot you can wash after every spill",
-          "img": "https://m.media-amazon.com/images/I/41NqzrbYDYL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41NqzrbYDYL._SL500_.jpg",
+          "asin": "B0HCMWM69Q"
         },
         {
           "id": "budget-rug",
@@ -6119,11 +6295,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0FMJTSXMQ?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0cqIJWsX"
             }
           ],
           "win": "A washable rug that leaves room in your budget",
-          "img": "https://m.media-amazon.com/images/I/510Q62y68+L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/510Q62y68+L._SL500_.jpg",
+          "asin": "B0FMJTSXMQ"
         }
       ]
     },
@@ -6159,11 +6336,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BZR6YBHK?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0g5GlWFU"
             }
           ],
           "win": "A gift they reach for every night",
-          "img": "https://m.media-amazon.com/images/I/51HH3nDrCDL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51HH3nDrCDL._SL500_.jpg",
+          "asin": "B0BZR6YBHK"
         },
         {
           "id": "frother",
@@ -6191,11 +6369,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B07QZZG8XX?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0jeJ7N88"
             }
           ],
           "win": "Café lattes at home, gifted for less",
-          "img": "https://m.media-amazon.com/images/I/51qj59NtapL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51qj59NtapL._SL500_.jpg",
+          "asin": "B07QZZG8XX"
         },
         {
           "id": "heart-waffle",
@@ -6223,10 +6402,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BBK9XTNN?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00FZoqCE"
             }
           ],
-          "win": "A Valentine breakfast you make together"
+          "win": "A Valentine breakfast you make together",
+          "asin": "B0BBK9XTNN"
         },
         {
           "id": "bed-tray",
@@ -6254,11 +6434,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B09WMNMJL4?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0aWM2eZ8"
             }
           ],
           "win": "Breakfast in bed without the balancing act",
-          "img": "https://m.media-amazon.com/images/I/41p5Av7u3SL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41p5Av7u3SL._SL500_.jpg",
+          "asin": "B09WMNMJL4"
         },
         {
           "id": "mug-warmer",
@@ -6286,11 +6467,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CQ2JGJ4T?tag=ycnshopp-20"
+              "href": "https://link.amazon/B0j39qA1K"
             }
           ],
           "win": "Every coffee stays warm to the last sip",
-          "img": "https://m.media-amazon.com/images/I/41iYMwnLRUL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41iYMwnLRUL._SL500_.jpg",
+          "asin": "B0CQ2JGJ4T"
         },
         {
           "id": "candle-lamp",
@@ -6318,11 +6500,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0BWJRJYS7?tag=ycnshopp-20"
+              "href": "https://link.amazon/B00LMGEBD"
             }
           ],
           "win": "Candle glow and scent without the flame",
-          "img": "https://m.media-amazon.com/images/I/41BNE5ybIjL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41BNE5ybIjL._SL500_.jpg",
+          "asin": "B0BWJRJYS7"
         },
         {
           "id": "diffuser",
@@ -6350,11 +6533,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CMD15Q2Q?tag=ycnshopp-20"
+              "href": "https://link.amazon/B01UCYALi"
             }
           ],
           "win": "A soft-scented room for slow evenings",
-          "img": "https://m.media-amazon.com/images/I/41Cv4uLzPEL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/41Cv4uLzPEL._SL500_.jpg",
+          "asin": "B0CMD15Q2Q"
         },
         {
           "id": "couple-mugs",
@@ -6382,11 +6566,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B0CDH6HJG2?tag=ycnshopp-20"
+              "href": "https://link.amazon/B05UIc0j3"
             }
           ],
           "win": "Morning coffee that feels like the two of you",
-          "img": "https://m.media-amazon.com/images/I/21g1zxHJDDL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/21g1zxHJDDL._SL500_.jpg",
+          "asin": "B0CDH6HJG2"
         }
       ],
       "search": {
