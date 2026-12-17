@@ -346,7 +346,11 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
       tile.href = first0.href;
       tile.target = '_blank';
       tile.rel = first0.rel || 'nofollow sponsored noopener noreferrer';
-      tile.setAttribute('aria-label', first0.textContent.trim());
+      // Every button reads the same, so screen readers also get the product name.
+      var pname = h3.textContent.trim();
+      p.setAttribute('data-name', pname);
+      [].forEach.call(btns, function (b) { b.setAttribute('aria-label', b.textContent.trim() + ': ' + pname); });
+      tile.setAttribute('aria-label', first0.textContent.trim() + ': ' + pname);
       tile.style.setProperty('--tint', TINTS[n++ % TINTS.length]);
       var photo = p.getAttribute('data-img');
       if (photo) {
@@ -588,7 +592,13 @@ document.querySelectorAll('.cards[data-per-page]').forEach(function (grid) {
     a.href = topBtn.href;
     a.rel = topBtn.rel || 'sponsored nofollow noopener';
     a.target = '_blank';
-    a.innerHTML = '<span>' + topBtn.textContent.trim() + '</span><small>Top pick · ' + whereTo(topBtn.href) + '</small>';
+    // The button text is the same on every pick, so the small line carries the benefit and
+    // data-product tells analytics which product was tapped.
+    a.setAttribute('data-product', (top.getAttribute('data-name') || (top.querySelector('h3') || {}).textContent || '').trim());
+    var big = document.createElement('span'), small = document.createElement('small');
+    big.textContent = topBtn.textContent.trim();
+    small.textContent = 'Top pick · ' + (t ? t.textContent.trim() : whereTo(topBtn.href));
+    a.appendChild(big); a.appendChild(small);
     if (t) a.setAttribute('aria-label', topBtn.textContent.trim() + ': ' + t.textContent.trim() + ' (' + whereTo(topBtn.href).toLowerCase() + ')');
     sticky.appendChild(a);
     sticky.classList.add('is-one');

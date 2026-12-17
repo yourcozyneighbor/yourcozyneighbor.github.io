@@ -13,7 +13,7 @@ Static GitHub Pages site: affiliate Quick Shop landing pages for Pinterest traff
 
 ## Copy rules (owner's standing rules)
 - The reader is the hero of their success story; products are the tool. Lead every pick with `win`: the reader's outcome (solve a problem, reach a goal, feel good), then the product name.
-- Buttons speak to the reader with "your", one specific button per product ("Clear your counter", "Start your latte mornings"). Never "my", never generic ("Browse", "Shop now").
+- Product buttons say where the tap goes: "Shop Now on Amazon" (or "Shop Now at Gevi"), same text on every pick (owner's choice, Dec 2026; "See Price on Amazon" is allowed for a test period). The benefit goes in `win` above the button, not in the button. Never "my", never a bare "Shop now" or "Browse".
 - Every pick has a label (Top Pick on the first). Keep the honest "Skip it if" fact.
 - No invented prices, discounts, urgency, ratings or hands-on testing claims. Crossed-out prices only for real Amazon deals.
 

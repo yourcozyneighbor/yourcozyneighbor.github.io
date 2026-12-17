@@ -209,6 +209,7 @@ def build_index(data):
 
 AMAZON = re.compile(r"^https://(link\.amazon/\w+|urlgeni\.us/amazon/\w+|www\.amazon\.com/.*[?&]tag=[\w-]+-20)")
 TRACKING_IDS = {"conradotropaj-20", "ycnstorefront-20", "ycnblog-20", "ycnpinterest-20", "ycnshopp-20"}
+AMAZON_CTAS = {"Shop Now on Amazon", "See Price on Amazon"}  # owner's choice, Dec 2026; the second is for an A/B period
 SHOP_TAG = "ycnshopp-20"  # every Quick Shop Amazon link uses this ID
 
 
@@ -234,10 +235,12 @@ def lint(data):
                     problems.append(f"{where}: unknown tracking ID {tag.group(1)}")
                 elif tag and tag.group(1) != SHOP_TAG and "amazon.com" in href:
                     problems.append(f"{where}: shop Amazon links use {SHOP_TAG}, not {tag.group(1)}: {href}")
+                if "amazon" in href and t not in AMAZON_CTAS:
+                    problems.append(f"{where}: Amazon button '{t}' should be one of {sorted(AMAZON_CTAS)}; put the benefit in win")
                 if re.search(r"\b(my|mine)\b", t, re.I):
                     problems.append(f"{where}: button '{t}' should speak to the reader ('your'), not 'my'")
                 if t.lower() in {"browse", "shop now", "click here", "buy now"}:
-                    problems.append(f"{where}: button '{t}' is generic; name the reader's win")
+                    problems.append(f"{where}: button '{t}' is generic; say where it goes ('Shop Now on Amazon')")
     return problems
 
 

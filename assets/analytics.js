@@ -29,7 +29,7 @@
       var placement = !card ? 'inline' : card.matches('.prime-box') ? 'prime' : card.matches('.sticky') ? 'sticky_bar' : card.matches('article.product') ? 'product' : 'other';
       gtag('event', 'amazon_click', {
         shop: slug,
-        product: clean(title ? title.textContent : a.textContent),
+        product: clean(a.getAttribute('data-product') || (title ? title.textContent : a.textContent)),
         product_id: card && card.id ? card.id : '',
         placement: placement,
         link_text: clean(a.textContent),
