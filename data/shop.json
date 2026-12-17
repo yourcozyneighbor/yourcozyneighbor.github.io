@@ -2166,7 +2166,7 @@
           "id": "throw",
           "num": "02",
           "label": "Cozy Layer",
-          "name": "HOMFINE Fluffy Faux Fur Throw",
+          "name": "PLUUSHUU Fluffy Faux Fur Bubble Throw",
           "facts": [
             [
               "Best for:",
@@ -2178,7 +2178,7 @@
             ],
             [
               "Check before you buy:",
-              "Color and size (50x60 and up)."
+              "Color and size on the listing, against the width of your sofa."
             ],
             [
               "Skip it if:",
@@ -2188,11 +2188,11 @@
           "buttons": [
             {
               "text": "Cozy up your sofa",
-              "href": "https://www.amazon.com/dp/B0H6PW12SB?tag=ycnshopp-20"
+              "href": "https://www.amazon.com/dp/B0D8Q6FGNF?tag=ycnshopp-20"
             }
           ],
           "win": "A plain sofa that suddenly looks styled",
-          "img": "https://m.media-amazon.com/images/I/51xAkznEoXL._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51tQsLfCeOL._SL500_.jpg"
         },
         {
           "id": "baskets",
@@ -3544,7 +3544,7 @@
           "id": "wired-ribbon",
           "num": "03",
           "label": "Focal Bow",
-          "name": "TONIFUL Wired Ribbon",
+          "name": "Estivaux Wired Edge Fall Ribbon (Orange Buffalo Plaid)",
           "icon": "ribbon",
           "facts": [
             [
@@ -3553,25 +3553,25 @@
             ],
             [
               "Why it works:",
-              "The wire edge lets you reshape full loops after the wreath goes up, and soft ribbon balances the rough grapevine."
+              "The wire edge lets you reshape full loops after the wreath goes up, and the orange plaid carries from fall into Halloween."
             ],
             [
               "Check before you buy:",
-              "Width, material and spool length. Pick a color that goes with your stems."
+              "Width and spool length, and that orange plaid goes with your stems."
             ],
             [
               "Skip it if:",
-              "You're using a premade bow."
+              "You're using a premade bow or a black-and-white color scheme."
             ]
           ],
           "buttons": [
             {
               "text": "Tie your statement bow",
-              "href": "https://www.amazon.com/dp/B0CBMTRDKZ?tag=ycnshopp-20"
+              "href": "https://www.amazon.com/dp/B0CDKY2SRW?tag=ycnshopp-20"
             }
           ],
           "win": "A full bow that holds its loops",
-          "img": "https://m.media-amazon.com/images/I/515OvArCO8L._SL500_.jpg"
+          "img": "https://m.media-amazon.com/images/I/51DUGurAJXL._SL500_.jpg"
         },
         {
           "id": "floral-wire",
