@@ -6582,6 +6582,190 @@
         "d": "8 cozy at-home gifts they will use every day.",
         "i": "https://images.unsplash.com/photo-1581368853306-f270786cf1b1?auto=format&fit=crop&w=160&q=75"
       }
+    },
+    "dish-drying": {
+      "eyebrow": "Dish Rack Alternatives Quick Shop · 5 Picks",
+      "h1": "Clean Dishes Drying and Your Counter Back",
+      "lede": "The picks behind <a href=\"https://www.yourcozyneighbor.com/2026/12/dish-rack-alternatives-small-kitchen.html\" rel=\"noopener\" target=\"_blank\">dish rack alternatives for a tiny counter</a>. Measure your sink first, then pick the one that matches how many dishes you wash.",
+      "picks": [
+        {
+          "id": "roll-up",
+          "icon": "plate",
+          "win": "Dishes drying over your sink, not your counter",
+          "asin": "B07F85GVWS",
+          "img": "https://m.media-amazon.com/images/I/51bNHCLgZoL._SL500_.jpg",
+          "num": "01",
+          "label": "Top Pick",
+          "top": true,
+          "name": "Tomorotec Roll-Up Dish Drying Rack, 17.7 x 15.5 in",
+          "facts": [
+            [
+              "Best for:",
+              "A single-bowl sink and a counter with no room for a standing rack."
+            ],
+            [
+              "Why it works:",
+              "Silicone-wrapped 304 stainless steel bars sit across the sink, so plates and cups drip straight into the basin. It rolls up into a drawer when you're done."
+            ],
+            [
+              "Check before you buy:",
+              "Measure your sink's inside width. The rack needs to rest on both edges, and a 21-inch version is listed for wider sinks."
+            ],
+            [
+              "Skip it if:",
+              "You hand-wash a big pile of plates every night. Plates lie flat, so a full load won't fit at once."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Shop Now on Amazon",
+              "href": "https://www.amazon.com/dp/B07F85GVWS?tag=ycnshopp-20"
+            }
+          ]
+        },
+        {
+          "id": "drying-mat",
+          "icon": "sponge",
+          "win": "A drying spot you fold away after dinner",
+          "asin": "B07N9JTJ6K",
+          "img": "https://m.media-amazon.com/images/I/41KW58yhGGL._SL500_.jpg",
+          "num": "02",
+          "label": "Budget Pick",
+          "name": "S&T INC. XL Microfiber Dish Drying Mat, 18 x 24 in",
+          "facts": [
+            [
+              "Best for:",
+              "Renters who want the counter back the minute the dishes are dry."
+            ],
+            [
+              "Why it works:",
+              "An absorbent microfiber mat soaks up drips under glasses and pots, then folds into a drawer. It comes in several colors to match your kitchen."
+            ],
+            [
+              "Check before you buy:",
+              "How much counter you can give up for an hour. At 18 x 24 inches it covers about the same spot as a small rack."
+            ],
+            [
+              "Skip it if:",
+              "You leave dishes out overnight. A damp mat needs to hang dry and go in the wash often."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Shop Now on Amazon",
+              "href": "https://www.amazon.com/dp/B07N9JTJ6K?tag=ycnshopp-20"
+            }
+          ]
+        },
+        {
+          "id": "over-sink",
+          "icon": "file-cabinet",
+          "win": "Your whole dinner load off the counter",
+          "asin": "B0CMQMPSDK",
+          "img": "https://m.media-amazon.com/images/I/51eTccaDqVL._SL500_.jpg",
+          "num": "03",
+          "label": "Most Space",
+          "name": "Sakugi 2-Tier Over-the-Sink Dish Drying Rack, Expandable",
+          "facts": [
+            [
+              "Best for:",
+              "Families or batch cooks who wash a lot of dishes in a tiny kitchen."
+            ],
+            [
+              "Why it works:",
+              "It stands over the sink and stretches from about 30 to 33.9 inches long, so two tiers of plates, bowls and utensils drip into the basin instead of onto the counter."
+            ],
+            [
+              "Check before you buy:",
+              "Sink length including the counter on each side, the height up to your cabinets or window, and whether your faucet still has room to swing."
+            ],
+            [
+              "Skip it if:",
+              "A window or a low cabinet sits right above your sink."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Shop Now on Amazon",
+              "href": "https://www.amazon.com/dp/B0CMQMPSDK?tag=ycnshopp-20"
+            }
+          ]
+        },
+        {
+          "id": "in-sink",
+          "icon": "cutlery",
+          "win": "Dishes drain inside your sink, counter stays clear",
+          "asin": "B0DQ4NP8MY",
+          "img": "https://m.media-amazon.com/images/I/51-7vJp8I9L._SL500_.jpg",
+          "num": "04",
+          "label": "Double Sink",
+          "name": "Sakugi Expandable In-Sink Dish Drying Rack, Stainless Steel",
+          "facts": [
+            [
+              "Best for:",
+              "A double sink where one side can stay a drying zone."
+            ],
+            [
+              "Why it works:",
+              "It sits inside the basin at about 15.4 x 9.8 x 3 inches and expands to fit, so drips stay in the sink and nothing lives on the counter."
+            ],
+            [
+              "Check before you buy:",
+              "The inside width and depth of the basin you'll give up."
+            ],
+            [
+              "Skip it if:",
+              "You have one small sink you need free for washing."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Shop Now on Amazon",
+              "href": "https://www.amazon.com/dp/B0DQ4NP8MY?tag=ycnshopp-20"
+            }
+          ]
+        },
+        {
+          "id": "collapsible",
+          "icon": "package",
+          "win": "A real rack that flattens when you're done",
+          "asin": "B08PF21KKL",
+          "img": "https://m.media-amazon.com/images/I/41xfv-7lSwL._SL500_.jpg",
+          "num": "05",
+          "label": "Pop-Up Pick",
+          "name": "THANSTAR Collapsible Dish Drying Rack",
+          "facts": [
+            [
+              "Best for:",
+              "Anyone who still wants a classic upright rack, just not all day."
+            ],
+            [
+              "Why it works:",
+              "It pops up for plates and cups, then folds flat so you can tuck it in a cabinet or by the fridge. It's also listed for RVs and campers."
+            ],
+            [
+              "Check before you buy:",
+              "The open size against your clear counter space, and whether it fits the cabinet you plan to store it in."
+            ],
+            [
+              "Skip it if:",
+              "You'd rather not set up and fold a rack every evening."
+            ]
+          ],
+          "buttons": [
+            {
+              "text": "Shop Now on Amazon",
+              "href": "https://www.amazon.com/dp/B08PF21KKL?tag=ycnshopp-20"
+            }
+          ]
+        }
+      ],
+      "search": {
+        "n": "Dish Rack Alternatives",
+        "s": "Kitchen",
+        "d": "Roll-up and over-sink racks, a drying mat and a pop-up rack for tiny counters.",
+        "i": "https://images.unsplash.com/photo-1789835015072-47b9482e8749?auto=format&fit=crop&w=160&q=75"
+      }
     }
   }
 }
