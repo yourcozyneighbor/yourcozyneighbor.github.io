@@ -1204,7 +1204,7 @@
           "id": "magnifique-slow-cooker",
           "num": "02",
           "label": "Size-Up Pick",
-          "name": "MAGNIFIQUE 4-Quart Clay Pot Slow Cooker",
+          "name": "Hamilton Beach 4-Quart Slow Cooker",
           "facts": [
             [
               "Best for:",
@@ -1212,26 +1212,26 @@
             ],
             [
               "Why it works:",
-              "Low, High and Warm settings, plus a timer that switches to Keep Warm on its own. The dishwasher-safe clay pot comes in Oatmeal or Olive and looks nice left out."
+              "Low, High and Warm settings on a simple dial, a glass lid so you can check the cocoa, and a removable stoneware crock that goes in the dishwasher."
             ],
             [
               "Bonus use:",
               "After the party it can hold a simmer pot on Low. Follow the manual, keep the water topped up and don't leave it unattended."
             ],
             [
-              "Drawback to know:",
-              "Clay needs gentle handling, so don't set the hot pot on a cold, wet surface."
+              "Skip it if:",
+              "You want a timer. This one is manual, so you switch it to Warm yourself once the cocoa is hot."
             ]
           ],
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://link.amazon/B0cMFd7MO"
+              "href": "https://www.amazon.com/dp/B002G74US8?tag=ycnshopp-20"
             }
           ],
           "win": "Enough cocoa for 10 mugs in one batch",
-          "img": "https://m.media-amazon.com/images/I/31-LJjY96tL._SL500_.jpg",
-          "asin": "B0HFNDF5GT"
+          "img": "https://m.media-amazon.com/images/I/41+iKsoi86L._SL500_.jpg",
+          "asin": "B002G74US8"
         },
         {
           "id": "mugs",
