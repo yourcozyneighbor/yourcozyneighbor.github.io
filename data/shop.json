@@ -5497,7 +5497,7 @@
           "num": "01",
           "label": "Top Pick",
           "top": true,
-          "name": "Flameless Halloween Candles",
+          "name": "Vinkor Real Wax Flameless Pillar Candles With Remote",
           "icon": "candle",
           "facts": [
             [
@@ -5506,7 +5506,7 @@
             ],
             [
               "Why it works:",
-              "Battery candles give you soft, low light without a flame near throws, kids or paper decor."
+              "Real wax pillars with a battery flicker give you soft, low light without a flame near throws, kids or paper decor, and the remote saves you from switching each one by hand."
             ],
             [
               "Check before you buy:",
@@ -5520,12 +5520,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://link.amazon/B0baUtAUK"
+              "href": "https://www.amazon.com/dp/B07D266SGW?tag=ycnshopp-20"
             }
           ],
           "win": "A candlelit glow with no open flame",
-          "img": "https://m.media-amazon.com/images/I/61C3zp4rcbL._SL500_.jpg",
-          "asin": "B0C13XYNZ7"
+          "img": "https://m.media-amazon.com/images/I/41gahjB+DTL._SL500_.jpg",
+          "asin": "B07D266SGW"
         },
         {
           "id": "wreath",
@@ -5851,7 +5851,7 @@
           "id": "floating-candles",
           "num": "04",
           "label": "After Dark",
-          "name": "Waterproof LED Floating Candles With Timer",
+          "name": "20-Piece Floating LED Candles With Wand Remote and Timer",
           "icon": "candle",
           "facts": [
             [
@@ -5874,12 +5874,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://link.amazon/B02bIivhF"
+              "href": "https://www.amazon.com/dp/B0H6FVJSXY?tag=ycnshopp-20"
             }
           ],
           "win": "A timed glow nobody has to remember",
-          "img": "https://m.media-amazon.com/images/I/61C3zp4rcbL._SL500_.jpg",
-          "asin": "B0C13XYNZ7"
+          "img": "https://m.media-amazon.com/images/I/51KsQsfaWML._SL500_.jpg",
+          "asin": "B0H6FVJSXY"
         },
         {
           "id": "led-tree",
