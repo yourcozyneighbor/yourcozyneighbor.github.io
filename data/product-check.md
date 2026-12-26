@@ -1,6 +1,6 @@
 # Amazon product check
 
-Checked 186 picks on 2026-12-25 (161 found on Amazon).
+Checked 186 picks on 2026-12-26 (161 found on Amazon).
 
 | Shop | Pick | Product | ASIN | Problem |
 |---|---|---|---|---|
@@ -10,5 +10,3 @@ Checked 186 picks on 2026-12-25 (161 found on Amazon).
 | renter-flooring | floorpops | FloorPops Peel-and-Stick Vinyl Floor Tiles | B0CMB7XG4R | The API can't see this product (it may still be for sale). Tap its link to confirm |
 | renter-flooring | click-lock | Smartpublic Click-Lock Vinyl Flooring | B0H82J49MY | The API can't see this product (it may still be for sale). Tap its link to confirm |
 | valentine-gifts | heart-waffle | Dash Multi Mini Heart Waffle Maker | B0BBK9XTNN | The API can't see this product (it may still be for sale). Tap its link to confirm |
-
-Updated 1 product photos.
