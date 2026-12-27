@@ -2329,7 +2329,7 @@
           "id": "mirror",
           "num": "05",
           "label": "Space Trick",
-          "name": "DUMOS Arched Full-Length Mirror With Stand",
+          "name": "OLIXIS Arched Full-Length Mirror With Stand",
           "facts": [
             [
               "Best for:",
@@ -2351,12 +2351,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://link.amazon/B008AHHLr"
+              "href": "https://www.amazon.com/dp/B0GSZ2R8PN?tag=ycnshopp-20"
             }
           ],
           "win": "A small room that feels bigger and brighter",
-          "img": "https://m.media-amazon.com/images/I/51nQ4yHViFL._SL500_.jpg",
-          "asin": "B0HLDTP82H"
+          "img": "https://m.media-amazon.com/images/I/41eX-hwc7OL._SL500_.jpg"
         },
         {
           "id": "pillow-covers",
@@ -4145,7 +4144,7 @@
           "id": "combi-oven",
           "num": "12",
           "label": "Space Reclaimer",
-          "name": "App-Connected Countertop Combi Oven",
+          "name": "CIARRA 12-in-1 Countertop Steam Oven With Air Fryer",
           "icon": "custard",
           "facts": [
             [
@@ -4154,7 +4153,7 @@
             ],
             [
               "Why it works:",
-              "One unit covers several cooking modes, so you can donate the single-use boxes and get a shelf back."
+              "Steam, air fry, bake and more in one unit, so you can donate the single-use boxes and get a shelf back."
             ],
             [
               "Check before you buy:",
@@ -4168,12 +4167,11 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://link.amazon/B0eCzkvEZ"
+              "href": "https://www.amazon.com/dp/B0DZX56NYT?tag=ycnshopp-20"
             }
           ],
           "win": "One oven where three appliances lived",
-          "img": "https://m.media-amazon.com/images/I/417yWKKvxDL._SL500_.jpg",
-          "asin": "B0C8WN349L"
+          "img": "https://m.media-amazon.com/images/I/41aGLbVESZL._SL500_.jpg"
         }
       ]
     },
