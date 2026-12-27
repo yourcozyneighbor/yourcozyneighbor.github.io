@@ -1,6 +1,6 @@
 # Amazon product check
 
-Checked 186 picks on 2026-12-26 (161 found on Amazon).
+Checked 186 picks on 2026-12-27 (161 found on Amazon).
 
 | Shop | Pick | Product | ASIN | Problem |
 |---|---|---|---|---|
