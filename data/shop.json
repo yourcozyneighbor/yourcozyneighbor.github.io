@@ -1389,7 +1389,7 @@
             }
           ],
           "win": "More room on your closet rail",
-          "img": "https://m.media-amazon.com/images/I/41Ef+023xEL._SL500_.jpg",
+          "img": "https://m.media-amazon.com/images/I/41vKWPEhHLL._SL500_.jpg",
           "asin": "B01M4LQHAP"
         },
         {
@@ -4945,7 +4945,7 @@
             "href": "/january-reset/"
           },
           "inline_facts": true,
-          "img": "https://m.media-amazon.com/images/I/41Ef+023xEL._SL500_.jpg",
+          "img": "https://m.media-amazon.com/images/I/41vKWPEhHLL._SL500_.jpg",
           "asin": "B01M4LQHAP"
         },
         {
@@ -5078,7 +5078,8 @@
             }
           ],
           "win": "A continuous wood look across your room",
-          "asin": "B0H82J49MY"
+          "asin": "B0H82J49MY",
+          "img": "https://m.media-amazon.com/images/I/415nLgFgLyL._SL500_.jpg"
         },
         {
           "id": "prep",
