@@ -1204,7 +1204,7 @@
           "id": "magnifique-slow-cooker",
           "num": "02",
           "label": "Size-Up Pick",
-          "name": "Hamilton Beach 4-Quart Slow Cooker",
+          "name": "Hamilton Beach 4-Quart Slow Cooker With 3 Cooking Settings",
           "facts": [
             [
               "Best for:",
@@ -1212,7 +1212,7 @@
             ],
             [
               "Why it works:",
-              "Low, High and Warm settings on a simple dial, a glass lid so you can check the cocoa, and a removable stoneware crock that goes in the dishwasher."
+              "Three cooking settings and a removable stoneware crock that goes in the dishwasher, so cleanup after the party is quick."
             ],
             [
               "Bonus use:",
@@ -1226,12 +1226,12 @@
           "buttons": [
             {
               "text": "Shop Now on Amazon",
-              "href": "https://www.amazon.com/dp/B002G74US8?tag=ycnshopp-20"
+              "href": "https://www.amazon.com/dp/B0CT92R7S5?tag=ycnshopp-20"
             }
           ],
           "win": "Enough cocoa for 10 mugs in one batch",
-          "img": "https://m.media-amazon.com/images/I/41+iKsoi86L._SL500_.jpg",
-          "asin": "B002G74US8"
+          "img": "https://m.media-amazon.com/images/I/41lglM0if3L._SL500_.jpg",
+          "asin": "B0CT92R7S5"
         },
         {
           "id": "mugs",
