@@ -1,6 +1,6 @@
 # Amazon product check
 
-Checked 186 picks on 2026-12-29 (162 found on Amazon).
+Checked 186 picks on 2026-12-30 (162 found on Amazon).
 
 | Shop | Pick | Product | ASIN | Problem |
 |---|---|---|---|---|
@@ -9,5 +9,3 @@ Checked 186 picks on 2026-12-29 (162 found on Amazon).
 | two-season-coffee-bar | organizer | BeeCoAoo 2-Tier Coffee Station Organizer | B0G25LB76G | The API can't see this product (it may still be for sale). Tap its link to confirm |
 | renter-flooring | floorpops | FloorPops Peel-and-Stick Vinyl Floor Tiles | B0CMB7XG4R | The API can't see this product (it may still be for sale). Tap its link to confirm |
 | valentine-gifts | heart-waffle | Dash Multi Mini Heart Waffle Maker | B0BBK9XTNN | The API can't see this product (it may still be for sale). Tap its link to confirm |
-
-Updated 3 product photos.
